@@ -1,0 +1,53 @@
+.include TSMC_180nm.txt
+.include cla4_lib.sp
+VDD vdd 0 1.8
+
+.param T=1n
+VCLK clk 0 PULSE(0 1.8 0.5n 20p 20p {T/2-20p} {T})
+VDs ds 0 PWL(0 0 0.25n 0 0.27n 1.8 1.25n 1.8 1.27n 0 2.25n 0 2.27n 1.8 4.25n 1.8 4.27n 0 6.25n 0 6.27n 1.8 7.25n 1.8 7.27n 0 8.25n 0 8.27n 1.8 11.25n 1.8 11.27n 0)
+XD1 ds dn vdd 0 inv
+XD2 dn d vdd 0 inv wp=12 wn=6
+XFF d clk q qb vdd 0 tspc
+XLQ q lq vdd 0 inv wp=20 wn=10
+.control
+set color0=white
+set color1=black
+set color2=red
+set color3=blue
+set color4=maroon
+set color5=magenta
+set color6=orange
+set color7=brown
+set color8=violet
+set color9=turquoise
+set color10=coral
+set color11=sienna
+set xbrushwidth=2
+tran 2p 13n
+set curplottitle="Vishesh Khemka-2025102035-Q3-a-TSPC-DFF"
+plot v(clk) v(d)+2 v(q)+4 v(qb)+6 ylabel 'clk, D+2, Q+4, Qbar+6 (V)' xlabel 'time (s)'
+linearize v(d) v(q) v(qb) v(clk)
+set curplottitle="Vishesh Khemka-2025102035-Q3-a-TSPC-DFF"
+let nerr = 0
+let k = 0
+echo "edge   D(before)  Q(after)  Qbar   result"
+while k < 12
+  let tdd = (k+1)*1e-9 + 0.4e-9
+  let tq  = (k+1)*1e-9 + 0.9e-9
+  let i1 = floor(tdd/2e-12)
+  let i2 = floor(tq/2e-12)
+  let dv = v(d)[i1] gt 0.9
+  let qv = v(q)[i2] gt 0.9
+  let qbv = v(qb)[i2] gt 0.9
+  let ok = (dv eq qv) and (qbv ne qv)
+  if ok
+    echo "  $&k        $&dv          $&qv        $&qbv     PASS"
+  else
+    echo "  $&k        $&dv          $&qv        $&qbv     FAIL"
+    let nerr = nerr + 1
+  end
+  let k = k + 1
+end
+echo "Q3-a TSPC DFF: $&nerr errors out of 12 clock edges"
+.endc
+.end

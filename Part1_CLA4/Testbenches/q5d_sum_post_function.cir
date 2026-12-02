@@ -1,0 +1,118 @@
+* Q5 (d): POST-LAYOUT sum block + carry-out gate (extracted from MAGIC), exhaustive functional verification
+.include TSMC_180nm.txt
+.include cla4_lib.sp
+.include sum_post.spice
+VDD vdd 0 1.8
+.param T=1n
+VCLK clk 0 PULSE(0 1.8 0 20p 20p {T/2-20p} {T})
+Xphi clk phi vdd 0 inv wp=48 wn=24
+VSc0 sc0 0 PULSE(0 1.8 {1*T+20p} 20p 20p {1*T-20p} {2*T})
+VSc0b sc0b 0 PULSE(1.8 0 {1*T+20p} 20p 20p {1*T-20p} {2*T})
+Xc0_1 sc0 c0_n vdd 0 inv wp=8 wn=4
+Xc0_2 c0_n c0 vdd 0 inv wp=16 wn=8
+Xc0b_1 sc0b c0b_n vdd 0 inv wp=8 wn=4
+Xc0b_2 c0b_n c0b vdd 0 inv wp=16 wn=8
+VSa0 sa0 0 PULSE(0 1.8 {2*T+20p} 20p 20p {2*T-20p} {4*T})
+VSa0b sa0b 0 PULSE(1.8 0 {2*T+20p} 20p 20p {2*T-20p} {4*T})
+Xa0_1 sa0 a0_n vdd 0 inv wp=8 wn=4
+Xa0_2 a0_n a0 vdd 0 inv wp=16 wn=8
+Xab0_1 sa0b ab0_n vdd 0 inv wp=8 wn=4
+Xab0_2 ab0_n ab0 vdd 0 inv wp=16 wn=8
+VSb0 sb0 0 PULSE(0 1.8 {4*T+20p} 20p 20p {4*T-20p} {8*T})
+VSb0b sb0b 0 PULSE(1.8 0 {4*T+20p} 20p 20p {4*T-20p} {8*T})
+Xb0_1 sb0 b0_n vdd 0 inv wp=8 wn=4
+Xb0_2 b0_n b0 vdd 0 inv wp=16 wn=8
+Xbb0_1 sb0b bb0_n vdd 0 inv wp=8 wn=4
+Xbb0_2 bb0_n bb0 vdd 0 inv wp=16 wn=8
+VSa1 sa1 0 PULSE(0 1.8 {8*T+20p} 20p 20p {8*T-20p} {16*T})
+VSa1b sa1b 0 PULSE(1.8 0 {8*T+20p} 20p 20p {8*T-20p} {16*T})
+Xa1_1 sa1 a1_n vdd 0 inv wp=8 wn=4
+Xa1_2 a1_n a1 vdd 0 inv wp=16 wn=8
+Xab1_1 sa1b ab1_n vdd 0 inv wp=8 wn=4
+Xab1_2 ab1_n ab1 vdd 0 inv wp=16 wn=8
+VSb1 sb1 0 PULSE(0 1.8 {16*T+20p} 20p 20p {16*T-20p} {32*T})
+VSb1b sb1b 0 PULSE(1.8 0 {16*T+20p} 20p 20p {16*T-20p} {32*T})
+Xb1_1 sb1 b1_n vdd 0 inv wp=8 wn=4
+Xb1_2 b1_n b1 vdd 0 inv wp=16 wn=8
+Xbb1_1 sb1b bb1_n vdd 0 inv wp=8 wn=4
+Xbb1_2 bb1_n bb1 vdd 0 inv wp=16 wn=8
+VSa2 sa2 0 PULSE(0 1.8 {32*T+20p} 20p 20p {32*T-20p} {64*T})
+VSa2b sa2b 0 PULSE(1.8 0 {32*T+20p} 20p 20p {32*T-20p} {64*T})
+Xa2_1 sa2 a2_n vdd 0 inv wp=8 wn=4
+Xa2_2 a2_n a2 vdd 0 inv wp=16 wn=8
+Xab2_1 sa2b ab2_n vdd 0 inv wp=8 wn=4
+Xab2_2 ab2_n ab2 vdd 0 inv wp=16 wn=8
+VSb2 sb2 0 PULSE(0 1.8 {64*T+20p} 20p 20p {64*T-20p} {128*T})
+VSb2b sb2b 0 PULSE(1.8 0 {64*T+20p} 20p 20p {64*T-20p} {128*T})
+Xb2_1 sb2 b2_n vdd 0 inv wp=8 wn=4
+Xb2_2 b2_n b2 vdd 0 inv wp=16 wn=8
+Xbb2_1 sb2b bb2_n vdd 0 inv wp=8 wn=4
+Xbb2_2 bb2_n bb2 vdd 0 inv wp=16 wn=8
+VSa3 sa3 0 PULSE(0 1.8 {128*T+20p} 20p 20p {128*T-20p} {256*T})
+VSa3b sa3b 0 PULSE(1.8 0 {128*T+20p} 20p 20p {128*T-20p} {256*T})
+Xa3_1 sa3 a3_n vdd 0 inv wp=8 wn=4
+Xa3_2 a3_n a3 vdd 0 inv wp=16 wn=8
+Xab3_1 sa3b ab3_n vdd 0 inv wp=8 wn=4
+Xab3_2 ab3_n ab3 vdd 0 inv wp=16 wn=8
+VSb3 sb3 0 PULSE(0 1.8 {256*T+20p} 20p 20p {256*T-20p} {512*T})
+VSb3b sb3b 0 PULSE(1.8 0 {256*T+20p} 20p 20p {256*T-20p} {512*T})
+Xb3_1 sb3 b3_n vdd 0 inv wp=8 wn=4
+Xb3_2 b3_n b3 vdd 0 inv wp=16 wn=8
+Xbb3_1 sb3b bb3_n vdd 0 inv wp=8 wn=4
+Xbb3_2 bb3_n bb3 vdd 0 inv wp=16 wn=8
+XPG a0 a1 a2 a3 ab0 ab1 ab2 ab3 b0 b1 b2 b3 bb0 bb1 bb2 bb3
++ g0 GG1 GG2 GG3 PP1 PP2 PP3 p0 p1 p2 p3 pbs0 x1 x2 x3 tb3 vdd 0 cla4_pg
+XCY c0 phi g0 GG1 GG2 GG3 PP1 PP2 PP3 nh0 nh1 nh2 nh3 h0 h1 h2 vdd 0 cla4_carry
+XSM c0 c0b p0 p1 p2 p3 pbs0 x1 x2 x3 h0 h1 h2 nh0 nh1 nh2 nh3 tb3
++ s0 s1 s2 s3 c4 vdd 0 cla4_sum_post
+XL0 s0 ls0 vdd 0 inv wp=20 wn=10
+XL1 s1 ls1 vdd 0 inv wp=20 wn=10
+XL2 s2 ls2 vdd 0 inv wp=20 wn=10
+XL3 s3 ls3 vdd 0 inv wp=20 wn=10
+XLC c4 lc4 vdd 0 inv wp=8 wn=4
+.control
+set color0=white
+set color1=black
+set color2=red
+set color3=blue
+set color4=maroon
+set color5=magenta
+set color6=orange
+set color7=brown
+set color8=violet
+set color9=turquoise
+set color10=coral
+set color11=sienna
+set xbrushwidth=2
+tran 5p 512n
+set curplottitle="Vishesh Khemka-2025102035-Q5-d-sum-postlayout"
+plot v(clk) v(c0)+2 v(a0)+4 v(b0)+6 v(s0)+8 v(s1)+10 v(s2)+12 v(s3)+14 v(c4)+16 xlimit 0 16n ylabel 'clk C0 A0 B0 S0 S1 S2 S3 C4 (stacked, V)'
+plot v(clk) v(c0)+2 v(a3)+4 v(b3)+6 v(s0)+8 v(s1)+10 v(s2)+12 v(s3)+14 v(c4)+16 xlimit 480n 512n ylabel 'clk C0 A3 B3 S0 S1 S2 S3 C4 (stacked, V)'
+linearize v(s0) v(s1) v(s2) v(s3) v(c4)
+set curplottitle="Vishesh Khemka-2025102035-Q5-d-sum-postlayout"
+let nerr = 0
+let k = 0
+while k < 512
+  let q_c0 = floor(k/1) - 2*floor(k/2)
+  let q_a0 = floor(k/2) - 2*floor(k/4)
+  let q_b0 = floor(k/4) - 2*floor(k/8)
+  let q_a1 = floor(k/8) - 2*floor(k/16)
+  let q_b1 = floor(k/16) - 2*floor(k/32)
+  let q_a2 = floor(k/32) - 2*floor(k/64)
+  let q_b2 = floor(k/64) - 2*floor(k/128)
+  let q_a3 = floor(k/128) - 2*floor(k/256)
+  let q_b3 = floor(k/256) - 2*floor(k/512)
+  let av = q_a0 + 2*q_a1 + 4*q_a2 + 8*q_a3
+  let bv = q_b0 + 2*q_b1 + 4*q_b2 + 8*q_b3
+  let ev = av + bv + q_c0
+  let ie = floor((k+0.95)*1e-9/5e-12)
+  let gv = (v(s0)[ie] gt 0.9) + 2*(v(s1)[ie] gt 0.9) + 4*(v(s2)[ie] gt 0.9) + 8*(v(s3)[ie] gt 0.9) + 16*(v(c4)[ie] gt 0.9)
+  if gv ne ev
+    echo "FAIL: $&av + $&bv + $&q_c0 = $&ev but adder gives $&gv"
+    let nerr = nerr + 1
+  end
+  let k = k + 1
+end
+echo "Q5 POST-LAYOUT sum block: $&nerr failing additions out of 512 (S0..S3 and C4 checked)"
+.endc
+.end

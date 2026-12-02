@@ -1,0 +1,496 @@
+timestamp 1794347478
+version 8.3
+tech scmos
+style TSMC0.18um(tsmc18)from:t11b
+scale 1000 1 9
+resistclasses 6700 7500 929000 929000 1 7700 7700 80 80 80 70 70 40
+use inv_20_5 inv_20_5_0 1 0 56 0 1 0
+use pmos_vdd_16 pmos_vdd_16_0 1 0 0 0 1 0
+use pmos_vdd_3 pmos_vdd_3_0 1 0 28 0 1 0
+use nmos_14 nmos_14_0 1 0 84 0 1 0
+use nmos_16 nmos_16_0 1 0 128 0 1 0
+use nmos_gnd_20 nmos_gnd_20_0 1 0 172 0 1 0
+use pmos_vdd_16 pmos_vdd_16_1 1 0 200 0 1 0
+use inv_20_5 inv_20_5_1 1 0 284 0 1 0
+use pmos_vdd_3 pmos_vdd_3_2 1 0 256 0 1 0
+use pmos_vdd_3 pmos_vdd_3_1 1 0 228 0 1 0
+use nmos_8 nmos_8_0 1 0 312 0 1 0
+use nmos_18 nmos_18_0 1 0 356 0 1 0
+use nmos_18 nmos_18_1 1 0 444 0 1 0
+use nmos_16 nmos_16_1 1 0 400 0 1 0
+use nmos_gnd_20 nmos_gnd_20_1 1 0 488 0 1 0
+use pmos_vdd_16 pmos_vdd_16_3 1 0 544 0 1 0
+use pmos_vdd_16 pmos_vdd_16_2 1 0 516 0 1 0
+use inv_20_5 inv_20_5_2 1 0 600 0 1 0
+use pmos_vdd_3 pmos_vdd_3_3 1 0 572 0 1 0
+use nmos_18 nmos_18_2 1 0 628 0 1 0
+use nmos_16 nmos_16_2 1 0 672 0 1 0
+use nmos_8 nmos_8_1 1 0 716 0 1 0
+use nmos_gnd_20 nmos_gnd_20_2 1 0 760 0 1 0
+use pmos_vdd_16 pmos_vdd_16_4 1 0 788 0 1 0
+use pmos_vdd_3 pmos_vdd_3_5 1 0 844 0 1 0
+use pmos_vdd_3 pmos_vdd_3_4 1 0 816 0 1 0
+use pmos_vdd_3 pmos_vdd_3_6 1 0 872 0 1 0
+use inv_10_3 inv_10_3_0 1 0 900 0 1 0
+use nmos_8 nmos_8_2 1 0 928 0 1 0
+use nmos_20 nmos_20_0 1 0 972 0 1 0
+use nmos_16 nmos_16_3 1 0 1016 0 1 0
+use nmos_22 nmos_22_0 1 0 1060 0 1 0
+use nmos_24 nmos_24_0 1 0 1104 0 1 0
+use nmos_gnd_24 nmos_gnd_24_0 1 0 1148 0 1 0
+port "gnd" 18 0 0 4 6 m1
+port "PP3" 9 1007 -87 1012 -82 v1
+port "GG3" 6 963 -87 968 -82 v1
+port "nh3" 13 806 -33 811 -28 v1
+port "GG1" 4 751 -60 756 -55 v1
+port "PP1" 7 707 -24 712 -19 v1
+port "nh1" 11 562 -33 567 -28 v1
+port "h1" 15 576 -42 581 -37 v1
+port "PP2" 8 391 -69 396 -64 v1
+port "GG2" 5 347 -69 352 -64 v1
+port "nh2" 12 218 -24 223 -19 v1
+port "h2" 16 260 -60 265 -55 v1
+port "c0" 1 163 -51 168 -46 v1
+port "g0" 3 119 -42 124 -37 v1
+port "nh0" 10 18 -24 23 -19 v1
+port "h0" 14 32 -33 37 -28 v1
+port "phi" 2 4 -15 9 -10 v1
+port "vdd" 17 0 94 4 100 m1
+node "gnd" 0 27.6216 0 0 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 24 20 0 0 0 0 0 0 0 0 0 0
+node "vgo3" 13 5585.71 941 -78 v1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1250 550 2460 1024 0 0 0 0 0 0 0 0
+node "mpc3" 11 4262.32 862 -69 v1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1440 616 1710 714 0 0 0 0 0 0 0 0
+node "mpp3" 11 4404.58 834 -42 v1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1385 604 1740 736 0 0 0 0 0 0 0 0
+node "vgo1" 8 3109.1 641 -42 v1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 785 354 1305 552 0 0 0 0 0 0 0 0
+node "xb" 7 2834.2 534 -24 v1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 855 382 1035 444 0 0 0 0 0 0 0 0
+node "vge2" 11 4733.05 325 -60 v1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1030 462 2100 880 0 0 0 0 0 0 0 0
+node "mpp2" 10 4124.89 246 -33 v1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1245 548 1560 664 0 0 0 0 0 0 0 0
+node "vge0" 6 2816.92 97 -33 v1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 565 266 1170 498 0 0 0 0 0 0 0 0
+node "PP3" 3 1299.8 1007 -87 v1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 50 40 710 294 0 0 0 0 0 0 0 0
+node "GG3" 3 1243.75 963 -87 v1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 50 40 710 294 0 0 0 0 0 0 0 0
+node "nh3" 12 4765.75 806 -33 v1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1130 514 1990 846 0 0 0 0 0 0 0 0
+node "h3" 6 2378.52 876 -78 v1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 285 144 1290 536 0 0 0 0 0 0 0 0
+node "GG1" 9 3325.48 751 -60 v1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1575 660 1150 480 0 0 0 0 0 0 0 0
+node "PP1" 9 3170.03 707 -24 v1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2015 836 790 336 0 0 0 0 0 0 0 0
+node "nh1" 11 4778.79 562 -33 v1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1070 490 1990 846 0 0 0 0 0 0 0 0
+node "h1" 4 2019.81 576 -42 v1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 285 144 930 392 0 0 0 0 0 0 0 0
+node "PP2" 2 1210.12 391 -69 v1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 50 40 620 258 0 0 0 0 0 0 0 0
+node "GG2" 2 1154.07 347 -69 v1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 50 40 620 258 0 0 0 0 0 0 0 0
+node "nh2" 10 4441.22 218 -24 v1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 990 458 1765 756 0 0 0 0 0 0 0 0
+node "h2" 5 2199.16 260 -60 v1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 285 144 1110 464 0 0 0 0 0 0 0 0
+node "c0" 24 7907 163 -51 v1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 5005 2052 2120 888 0 0 0 0 0 0 0 0
+node "g0" 9 3147.41 119 -42 v1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1655 692 970 408 0 0 0 0 0 0 0 0
+node "nh0" 10 4340.88 18 -24 v1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 850 402 1765 756 0 0 0 0 0 0 0 0
+node "h0" 4 1930.14 32 -33 v1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 285 144 840 356 0 0 0 0 0 0 0 0
+node "phi" 37 14000.9 4 -15 v1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 6065 2556 4280 1832 0 0 0 0 0 0 0 0
+node "vdd" 0 27.6216 0 94 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 24 20 0 0 0 0 0 0 0 0 0 0
+cap "h3" "nh3" 216.585
+cap "vge0" "phi" 324.877
+cap "PP1" "nh3" 2572.43
+cap "h3" "mpp3" 216.585
+cap "vge2" "GG2" 159.84
+cap "c0" "GG3" 108.293
+cap "PP1" "mpp3" 613.26
+cap "h3" "GG1" 216.585
+cap "h2" "c0" 701.132
+cap "PP1" "GG1" 216.585
+cap "nh3" "PP3" 203.58
+cap "vgo1" "GG1" 108.293
+cap "mpp3" "PP3" 108.293
+cap "vge2" "mpp2" 324.877
+cap "GG1" "PP3" 108.293
+cap "h1" "c0" 484.547
+cap "g0" "nh0" 288.382
+cap "h3" "c0" 216.585
+cap "vge2" "c0" 2350.74
+cap "vgo1" "c0" 1572.24
+cap "xb" "c0" 288.382
+cap "nh1" "GG1" 203.58
+cap "PP3" "c0" 108.293
+cap "mpc3" "nh3" 108.293
+cap "mpc3" "mpp3" 216.585
+cap "mpc3" "GG1" 2108.34
+cap "nh2" "h2" 216.585
+cap "PP2" "vge2" 159.84
+cap "nh1" "c0" 108.293
+cap "g0" "h2" 216.585
+cap "nh3" "phi" 541.462
+cap "mpp3" "phi" 433.17
+cap "GG2" "phi" 108.293
+cap "mpc3" "c0" 575.437
+cap "phi" "GG1" 216.585
+cap "vge2" "nh2" 108.293
+cap "vgo3" "GG3" 159.84
+cap "vge0" "c0" 108.293
+cap "phi" "mpp2" 433.17
+cap "vge2" "g0" 216.585
+cap "phi" "c0" 433.17
+cap "PP1" "vgo3" 216.585
+cap "vgo3" "PP3" 159.84
+cap "h0" "phi" 216.585
+cap "mpp3" "nh3" 1958.89
+cap "PP2" "phi" 108.293
+cap "PP1" "GG3" 108.293
+cap "mpp3" "GG1" 335.362
+cap "vge0" "nh0" 855.774
+cap "GG2" "mpp2" 108.293
+cap "g0" "vge0" 891.814
+cap "h1" "xb" 216.585
+cap "nh2" "phi" 2283.77
+cap "nh0" "phi" 1995.1
+cap "mpc3" "vgo3" 2324.92
+cap "mpp3" "c0" 2649.54
+cap "GG2" "c0" 108.293
+cap "h3" "PP1" 216.585
+cap "GG1" "c0" 3360.98
+cap "g0" "phi" 216.585
+cap "PP1" "vgo1" 216.585
+cap "xb" "vgo1" 108.293
+cap "c0" "mpp2" 203.58
+cap "PP1" "PP3" 108.293
+cap "mpc3" "GG3" 108.293
+cap "h1" "nh1" 701.132
+cap "vgo3" "phi" 324.877
+cap "gnd" "phi" 60.48
+cap "PP1" "nh1" 700.762
+cap "vgo1" "nh1" 1309.39
+cap "PP2" "mpp2" 108.293
+cap "xb" "nh1" 1644.49
+cap "phi" "GG3" 108.293
+cap "mpc3" "h3" 701.132
+cap "mpc3" "PP1" 216.585
+cap "GG2" "nh2" 288.382
+cap "h2" "phi" 216.585
+cap "mpc3" "PP3" 108.293
+cap "PP2" "c0" 108.293
+cap "h1" "phi" 216.585
+cap "nh2" "mpp2" 1670.22
+cap "g0" "GG2" 108.293
+cap "g0" "mpp2" 2311.92
+cap "h3" "phi" 216.585
+cap "vge2" "phi" 433.17
+cap "PP1" "phi" 4268.22
+cap "vgo1" "phi" 324.877
+cap "xb" "phi" 1933.16
+cap "vgo3" "nh3" 108.293
+cap "vgo3" "mpp3" 216.585
+cap "nh0" "c0" 180.09
+cap "phi" "PP3" 108.293
+cap "vgo3" "GG1" 216.585
+cap "g0" "c0" 2964.02
+cap "nh3" "GG3" 311.872
+cap "mpp3" "GG3" 108.293
+cap "GG1" "GG3" 108.293
+cap "PP2" "nh2" 180.09
+cap "nh0" "h0" 701.132
+cap "phi" "nh1" 541.462
+cap "vgo3" "c0" 324.877
+cap "h2" "mpp2" 216.585
+cap "mpc3" "phi" 324.877
+cap "PP2" "g0" 108.293
+subcap "vge0" -2855.53
+subcap "nh0" -3273.51
+subcap "h0" -1105.55
+subcap "phi" -13431.9
+cap "phi" "inv_20_5_0/gnd" 59.391
+cap "h0" "inv_20_5_0/gnd" 239.742
+cap "inv_20_5_0/out" "h0" 40.0044
+cap "inv_20_5_0/gnd" "nh0" 404.413
+subcap "vge0" -1661.22
+subcap "c0" -7313.36
+subcap "g0" -2496.98
+cap "nmos_14_0/gnd" "vge0" 302.375
+cap "nmos_16_0/s" "vge0" 40.0044
+cap "nh0" "nmos_14_0/d" 40.0044
+cap "g0" "nmos_14_0/gnd" 119.871
+cap "nh0" "nmos_14_0/gnd" 239.742
+cap "nmos_14_0/s" "vge0" 40.0044
+cap "nmos_gnd_20_0/d" "vge0" 40.0044
+cap "nmos_14_0/gnd" "c0" 119.871
+cap "nh0" "nmos_16_0/d" 40.0044
+cap "nmos_14_0/gnd" "phi" 196.725
+subcap "mpp2" -3615.43
+subcap "nh2" -3373.85
+subcap "h2" -1709.11
+cap "nmos_gnd_20_0/gnd" "mpp2" 119.871
+cap "nmos_gnd_20_0/gnd" "phi" 239.742
+cap "nmos_gnd_20_0/gnd" "h2" 119.871
+cap "vge0" "nmos_gnd_20_0/d" -21.664
+cap "vge0" "nmos_gnd_20_0/gnd" -154.442
+cap "nmos_gnd_20_0/gnd" "nh2" 404.413
+subcap "vge2" -4031.33
+subcap "PP2" -808.337
+subcap "GG2" -588.862
+cap "nmos_8_0/s" "vge2" 40.0044
+cap "mpp2" "inv_20_5_1/gnd" 119.871
+cap "inv_20_5_1/gnd" "GG2" 119.871
+cap "inv_20_5_1/gnd" "nh2" 149.022
+cap "nmos_8_0/d" "nh2" 40.0044
+cap "inv_20_5_1/gnd" "h2" 119.871
+cap "nh2" "nmos_18_0/d" 40.0044
+cap "nmos_18_0/s" "mpp2" 40.0044
+cap "inv_20_5_1/gnd" "vge2" 119.871
+cap "PP2" "inv_20_5_1/gnd" 35.6346
+cap "inv_20_5_1/out" "h2" 40.0044
+subcap "PP2" -766.185
+cap "nmos_18_1/gnd" "c0" 119.871
+cap "vge2" "nmos_18_1/s" 40.0044
+cap "mpp2" "nmos_16_1/d" 40.0044
+cap "phi" "nmos_18_1/gnd" -22.7316
+cap "vge2" "nmos_18_1/gnd" 239.742
+cap "PP2" "nmos_18_1/gnd" -82.0836
+cap "mpp2" "nmos_18_1/d" 40.0044
+cap "g0" "nmos_18_1/gnd" 119.871
+cap "mpp2" "nmos_18_1/gnd" 239.742
+cap "vge2" "nmos_16_1/s" 40.0044
+subcap "xb" -2326.58
+subcap "nh1" -4130.16
+subcap "h1" -1574.25
+cap "nmos_gnd_20_1/d" "vge2" 40.0044
+cap "nmos_18_1/gnd" "xb" 119.871
+cap "nmos_18_1/gnd" "h1" 119.871
+cap "vge2" "nmos_18_1/gnd" 119.871
+cap "nmos_18_1/gnd" "phi" 261.51
+cap "nh1" "nmos_18_1/gnd" 182.504
+subcap "vgo1" -2554.4
+cap "xb" "nmos_18_2/d" 40.0044
+cap "inv_20_5_2/out" "h1" 40.0044
+cap "inv_20_5_2/gnd" "c0" 119.871
+cap "xb" "nmos_16_2/s" 40.0044
+cap "inv_20_5_2/gnd" "nh1" 10.2288
+cap "inv_20_5_2/gnd" "xb" 239.742
+cap "inv_20_5_2/gnd" "vgo1" 119.871
+cap "inv_20_5_2/gnd" "h1" 119.871
+cap "nmos_18_2/s" "vgo1" 40.0044
+subcap "GG1" -2643.99
+subcap "PP1" -2566.27
+cap "nmos_16_2/gnd" "vgo1" 239.742
+cap "GG1" "nmos_16_2/gnd" 119.871
+cap "PP1" "nmos_16_2/gnd" 119.871
+cap "nmos_8_1/d" "nh1" 40.0044
+cap "nmos_16_2/d" "nh1" 40.0044
+cap "phi" "nmos_16_2/gnd" 205.361
+cap "nh1" "nmos_16_2/gnd" 239.742
+cap "nmos_gnd_20_2/d" "vgo1" 40.0044
+cap "nmos_8_1/s" "vgo1" 40.0044
+subcap "mpc3" -3630.85
+subcap "mpp3" -3807.28
+subcap "nh3" -3916.44
+subcap "h3" -1753.61
+cap "phi" "nmos_gnd_20_2/gnd" 184.657
+cap "mpc3" "nmos_gnd_20_2/gnd" 119.871
+cap "nmos_gnd_20_2/gnd" "mpp3" 119.871
+cap "h3" "nmos_gnd_20_2/gnd" 119.871
+cap "nmos_gnd_20_2/gnd" "nh3" 182.504
+subcap "vgo3" -4851.65
+subcap "GG3" -588.862
+cap "h3" "pmos_vdd_3_6/gnd" 119.871
+cap "nmos_8_2/d" "nh3" 40.0044
+cap "h3" "inv_10_3_0/out" 40.0044
+cap "pmos_vdd_3_6/gnd" "nh3" 130.1
+cap "GG3" "pmos_vdd_3_6/gnd" 119.871
+cap "pmos_vdd_3_6/gnd" "mpp3" 119.871
+cap "vgo3" "nmos_8_2/s" 40.0044
+cap "nmos_20_0/s" "mpp3" 40.0044
+cap "pmos_vdd_3_6/gnd" "vgo3" 119.871
+subcap "PP3" -588.862
+cap "nh3" "nmos_20_0/d" 40.0044
+cap "nmos_20_0/gnd" "vgo3" 119.871
+cap "nmos_16_3/d" "mpp3" 40.0044
+cap "nmos_20_0/gnd" "GG1" 119.871
+cap "mpc3" "nmos_20_0/gnd" 119.871
+cap "mpc3" "nmos_22_0/s" 40.0044
+cap "mpp3" "nmos_22_0/d" 40.0044
+cap "vgo3" "nmos_16_3/s" 40.0044
+cap "nmos_20_0/gnd" "PP3" 119.871
+cap "nh3" "nmos_20_0/gnd" 119.871
+cap "nmos_20_0/gnd" "mpp3" 239.742
+cap "nmos_22_0/gnd" "vgo3" 119.871
+cap "nmos_22_0/gnd" "c0" 119.871
+cap "mpc3" "nmos_22_0/gnd" 119.871
+cap "nmos_22_0/gnd" "phi" 196.725
+cap "vgo3" "nmos_22_0/gnd" 119.871
+cap "mpc3" "nmos_24_0/d" 40.0044
+cap "nmos_22_0/gnd" "PP1" 119.871
+cap "vgo3" "nmos_24_0/s" 40.0044
+cap "vgo3" "nmos_gnd_24_0/d" 40.0044
+cap "pmos_vdd_3_0/d" "inv_20_5_0/vdd" 1.42109e-14
+cap "inv_20_5_0/in" "pmos_vdd_16_0/gnd" 27.7668
+cap "inv_20_5_0/vdd" "pmos_vdd_3_0/g" -2.84217e-14
+cap "nmos_14_0/gnd" "nmos_gnd_20_0/g" 39.5071
+cap "nmos_16_0/d" "nmos_16_0/g" 8.2476
+cap "nmos_14_0/g" "nmos_14_0/d" 8.2476
+cap "nmos_gnd_20_0/gnd" "inv_20_5_1/in" 27.7668
+cap "pmos_vdd_3_1/g" "nmos_gnd_20_0/vdd" -2.84217e-14
+cap "pmos_vdd_3_1/d" "nmos_gnd_20_0/vdd" 1.42109e-14
+cap "nmos_8_0/g" "nmos_8_0/d" 8.2476
+cap "nmos_18_0/g" "nmos_18_0/d" 8.2476
+cap "nmos_18_0/gnd" "nmos_gnd_20_1/g" -17.376
+cap "nmos_16_1/d" "nmos_16_1/g" 8.2476
+cap "nmos_18_1/d" "nmos_18_1/g" 8.2476
+cap "pmos_vdd_3_3/g" "nmos_18_1/vdd" -2.84217e-14
+cap "nmos_gnd_20_1/g" "nmos_18_1/gnd" 39.5071
+cap "nmos_18_1/vdd" "pmos_vdd_3_3/d" 1.42109e-14
+cap "inv_20_5_2/gnd" "inv_20_5_2/in" 27.7668
+cap "nmos_18_2/g" "nmos_18_2/d" 8.2476
+cap "nmos_16_2/d" "nmos_16_2/g" 8.2476
+cap "nmos_16_2/gnd" "nmos_gnd_20_2/g" 39.5071
+cap "nmos_8_1/g" "nmos_8_1/d" 8.2476
+cap "nmos_gnd_20_2/vdd" "pmos_vdd_3_4/d" 1.42109e-14
+cap "nmos_gnd_20_2/vdd" "pmos_vdd_3_4/g" -2.84217e-14
+cap "pmos_vdd_3_6/gnd" "inv_10_3_0/in" 26.3988
+cap "nmos_8_2/d" "nmos_8_2/g" 8.2476
+cap "nmos_16_3/g" "nmos_16_3/d" 8.2476
+cap "nmos_22_0/d" "nmos_22_0/g" 8.2476
+cap "nmos_20_0/d" "nmos_20_0/g" 8.2476
+cap "nmos_gnd_24_0/g" "nmos_22_0/gnd" 42.8591
+cap "nmos_24_0/d" "nmos_24_0/g" 8.2476
+merge "nmos_8_2/g" "GG3" -45.234 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -20 -18 0 0 0 0 0 0 0 0 0 0
+merge "nmos_16_1/g" "nmos_14_0/g" -90.468 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -40 -36 0 0 0 0 0 0 0 0 0 0
+merge "nmos_14_0/g" "g0"
+merge "nmos_18_0/d" "nmos_8_0/d" -296.94 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -56 -88 0 0 0 0 0 0 0 0 0 0
+merge "nmos_8_0/d" "pmos_vdd_3_2/d"
+merge "pmos_vdd_3_2/d" "inv_20_5_1/in"
+merge "inv_20_5_1/in" "pmos_vdd_16_1/d"
+merge "pmos_vdd_16_1/d" "nh2"
+merge "nmos_gnd_20_2/d" "nmos_8_1/s" -316.066 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -60 -54 0 0 0 0 0 0 0 0 0 0
+merge "nmos_8_1/s" "nmos_18_2/s"
+merge "nmos_18_2/s" "vgo1"
+merge "nmos_gnd_24_0/vdd" "nmos_24_0/vdd" -4864.68 0 0 0 0 -4872 -1164 0 0 0 0 0 0 0 0 72 -120 0 0 0 0 0 0 0 0 0 0
+merge "nmos_24_0/vdd" "nmos_22_0/vdd"
+merge "nmos_22_0/vdd" "nmos_16_3/vdd"
+merge "nmos_16_3/vdd" "nmos_20_0/vdd"
+merge "nmos_20_0/vdd" "nmos_8_2/vdd"
+merge "nmos_8_2/vdd" "inv_10_3_0/vdd"
+merge "inv_10_3_0/vdd" "pmos_vdd_3_6/vdd"
+merge "pmos_vdd_3_6/vdd" "pmos_vdd_3_4/vdd"
+merge "pmos_vdd_3_4/vdd" "pmos_vdd_16_4/vdd"
+merge "pmos_vdd_16_4/vdd" "nmos_gnd_20_2/vdd"
+merge "nmos_gnd_20_2/vdd" "nmos_8_1/vdd"
+merge "nmos_8_1/vdd" "nmos_16_2/vdd"
+merge "nmos_16_2/vdd" "nmos_18_2/vdd"
+merge "nmos_18_2/vdd" "pmos_vdd_3_3/vdd"
+merge "pmos_vdd_3_3/vdd" "pmos_vdd_16_2/vdd"
+merge "pmos_vdd_16_2/vdd" "nmos_gnd_20_1/vdd"
+merge "nmos_gnd_20_1/vdd" "nmos_16_1/vdd"
+merge "nmos_16_1/vdd" "nmos_18_0/vdd"
+merge "nmos_18_0/vdd" "nmos_8_0/vdd"
+merge "nmos_8_0/vdd" "pmos_vdd_3_1/vdd"
+merge "pmos_vdd_3_1/vdd" "pmos_vdd_16_1/vdd"
+merge "pmos_vdd_16_1/vdd" "nmos_gnd_20_0/vdd"
+merge "nmos_gnd_20_0/vdd" "nmos_16_0/vdd"
+merge "nmos_16_0/vdd" "nmos_14_0/vdd"
+merge "nmos_14_0/vdd" "pmos_vdd_3_0/vdd"
+merge "pmos_vdd_3_0/vdd" "pmos_vdd_16_0/vdd"
+merge "pmos_vdd_16_0/vdd" "vdd"
+merge "vdd" "inv_20_5_0/vdd"
+merge "inv_20_5_0/vdd" "pmos_vdd_3_2/vdd"
+merge "pmos_vdd_3_2/vdd" "inv_20_5_1/vdd"
+merge "inv_20_5_1/vdd" "nmos_18_1/vdd"
+merge "nmos_18_1/vdd" "pmos_vdd_16_3/vdd"
+merge "pmos_vdd_16_3/vdd" "inv_20_5_2/vdd"
+merge "inv_20_5_2/vdd" "pmos_vdd_3_5/vdd"
+merge "nmos_gnd_24_0/d" "nmos_24_0/s" -477.101 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -80 -72 0 0 0 0 0 0 0 0 0 0
+merge "nmos_24_0/s" "nmos_16_3/s"
+merge "nmos_16_3/s" "nmos_8_2/s"
+merge "nmos_8_2/s" "vgo3"
+merge "nmos_gnd_24_0/gnd" "nmos_24_0/gnd" -274.399 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -488 -120 0 0 0 0 0 0 0 0 0 0
+merge "nmos_24_0/gnd" "nmos_22_0/gnd"
+merge "nmos_22_0/gnd" "nmos_16_3/gnd"
+merge "nmos_16_3/gnd" "nmos_20_0/gnd"
+merge "nmos_20_0/gnd" "nmos_8_2/gnd"
+merge "nmos_8_2/gnd" "inv_10_3_0/gnd"
+merge "inv_10_3_0/gnd" "pmos_vdd_3_6/gnd"
+merge "pmos_vdd_3_6/gnd" "pmos_vdd_3_4/gnd"
+merge "pmos_vdd_3_4/gnd" "pmos_vdd_16_4/gnd"
+merge "pmos_vdd_16_4/gnd" "nmos_gnd_20_2/gnd"
+merge "nmos_gnd_20_2/gnd" "nmos_8_1/gnd"
+merge "nmos_8_1/gnd" "nmos_16_2/gnd"
+merge "nmos_16_2/gnd" "nmos_18_2/gnd"
+merge "nmos_18_2/gnd" "pmos_vdd_3_3/gnd"
+merge "pmos_vdd_3_3/gnd" "pmos_vdd_16_2/gnd"
+merge "pmos_vdd_16_2/gnd" "nmos_gnd_20_1/gnd"
+merge "nmos_gnd_20_1/gnd" "nmos_16_1/gnd"
+merge "nmos_16_1/gnd" "nmos_18_0/gnd"
+merge "nmos_18_0/gnd" "nmos_8_0/gnd"
+merge "nmos_8_0/gnd" "pmos_vdd_3_1/gnd"
+merge "pmos_vdd_3_1/gnd" "pmos_vdd_16_1/gnd"
+merge "pmos_vdd_16_1/gnd" "nmos_gnd_20_0/gnd"
+merge "nmos_gnd_20_0/gnd" "nmos_16_0/gnd"
+merge "nmos_16_0/gnd" "nmos_14_0/gnd"
+merge "nmos_14_0/gnd" "pmos_vdd_3_0/gnd"
+merge "pmos_vdd_3_0/gnd" "pmos_vdd_16_0/gnd"
+merge "pmos_vdd_16_0/gnd" "gnd"
+merge "gnd" "inv_20_5_0/gnd"
+merge "inv_20_5_0/gnd" "pmos_vdd_3_2/gnd"
+merge "pmos_vdd_3_2/gnd" "inv_20_5_1/gnd"
+merge "inv_20_5_1/gnd" "nmos_18_1/gnd"
+merge "nmos_18_1/gnd" "pmos_vdd_16_3/gnd"
+merge "pmos_vdd_16_3/gnd" "inv_20_5_2/gnd"
+merge "inv_20_5_2/gnd" "pmos_vdd_3_5/gnd"
+merge "inv_20_5_2/out" "pmos_vdd_3_3/g" -117.529 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -40 -36 0 0 0 0 0 0 0 0 0 0
+merge "pmos_vdd_3_3/g" "h1"
+merge "nmos_20_0/d" "nmos_8_2/d" -307.652 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -76 -93 0 0 0 0 0 0 0 0 0 0
+merge "nmos_8_2/d" "inv_10_3_0/in"
+merge "inv_10_3_0/in" "pmos_vdd_3_6/d"
+merge "pmos_vdd_3_6/d" "pmos_vdd_16_4/d"
+merge "pmos_vdd_16_4/d" "nh3"
+merge "nmos_16_1/d" "nmos_18_1/d" -392.62 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -80 -72 0 0 0 0 0 0 0 0 0 0
+merge "nmos_18_1/d" "nmos_18_0/s"
+merge "nmos_18_0/s" "pmos_vdd_3_1/d"
+merge "pmos_vdd_3_1/d" "mpp2"
+merge "nmos_gnd_24_0/g" "pmos_vdd_3_4/g" -881.172 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -264 -216 0 0 0 0 0 0 0 0 0 0
+merge "pmos_vdd_3_4/g" "pmos_vdd_3_5/g"
+merge "pmos_vdd_3_5/g" "pmos_vdd_16_4/g"
+merge "pmos_vdd_16_4/g" "nmos_gnd_20_2/g"
+merge "nmos_gnd_20_2/g" "pmos_vdd_16_2/g"
+merge "pmos_vdd_16_2/g" "pmos_vdd_16_3/g"
+merge "pmos_vdd_16_3/g" "nmos_gnd_20_1/g"
+merge "nmos_gnd_20_1/g" "pmos_vdd_3_1/g"
+merge "pmos_vdd_3_1/g" "pmos_vdd_16_1/g"
+merge "pmos_vdd_16_1/g" "nmos_gnd_20_0/g"
+merge "nmos_gnd_20_0/g" "pmos_vdd_16_0/g"
+merge "pmos_vdd_16_0/g" "phi"
+merge "pmos_vdd_3_2/g" "inv_20_5_1/out" -104.893 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36 0 0 0 0 0 0 0 0 0 0
+merge "inv_20_5_1/out" "h2"
+merge "nmos_8_0/g" "GG2" -45.234 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -20 -18 0 0 0 0 0 0 0 0 0 0
+merge "nmos_16_2/s" "nmos_18_2/d" -267.026 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -40 -54 0 0 0 0 0 0 0 0 0 0
+merge "nmos_18_2/d" "pmos_vdd_16_2/d"
+merge "pmos_vdd_16_2/d" "xb"
+merge "nmos_gnd_20_1/d" "nmos_16_1/s" -424.901 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -80 -72 0 0 0 0 0 0 0 0 0 0
+merge "nmos_16_1/s" "nmos_18_1/s"
+merge "nmos_18_1/s" "nmos_8_0/s"
+merge "nmos_8_0/s" "vge2"
+merge "nmos_8_1/d" "nmos_16_2/d" -297.828 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -76 -93 0 0 0 0 0 0 0 0 0 0
+merge "nmos_16_2/d" "inv_20_5_2/in"
+merge "inv_20_5_2/in" "pmos_vdd_3_3/d"
+merge "pmos_vdd_3_3/d" "pmos_vdd_16_3/d"
+merge "pmos_vdd_16_3/d" "nh1"
+merge "nmos_22_0/d" "nmos_16_3/d" -411.304 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -40 -72 0 0 0 0 0 0 0 0 0 0
+merge "nmos_16_3/d" "nmos_20_0/s"
+merge "nmos_20_0/s" "pmos_vdd_3_4/d"
+merge "pmos_vdd_3_4/d" "mpp3"
+merge "nmos_24_0/g" "nmos_18_2/g" -180.936 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -80 -72 0 0 0 0 0 0 0 0 0 0
+merge "nmos_18_2/g" "nmos_18_1/g"
+merge "nmos_18_1/g" "nmos_16_0/g"
+merge "nmos_16_0/g" "c0"
+merge "nmos_16_0/d" "nmos_14_0/d" -330.456 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -96 -88 0 0 0 0 0 0 0 0 0 0
+merge "nmos_14_0/d" "pmos_vdd_3_0/d"
+merge "pmos_vdd_3_0/d" "pmos_vdd_16_0/d"
+merge "pmos_vdd_16_0/d" "inv_20_5_0/in"
+merge "inv_20_5_0/in" "nh0"
+merge "nmos_22_0/g" "nmos_16_2/g" -90.468 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -40 -36 0 0 0 0 0 0 0 0 0 0
+merge "nmos_16_2/g" "PP1"
+merge "nmos_gnd_20_0/d" "nmos_16_0/s" -252.118 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -40 -59 0 0 0 0 0 0 0 0 0 0
+merge "nmos_16_0/s" "nmos_14_0/s"
+merge "nmos_14_0/s" "vge0"
+merge "pmos_vdd_3_0/g" "inv_20_5_0/out" -117.529 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -40 -36 0 0 0 0 0 0 0 0 0 0
+merge "inv_20_5_0/out" "h0"
+merge "inv_10_3_0/out" "pmos_vdd_3_6/g" -107.089 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -40 -36 0 0 0 0 0 0 0 0 0 0
+merge "pmos_vdd_3_6/g" "h3"
+merge "nmos_16_3/g" "nmos_8_1/g" -90.468 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -40 -36 0 0 0 0 0 0 0 0 0 0
+merge "nmos_8_1/g" "GG1"
+merge "nmos_24_0/d" "nmos_22_0/s" -335.984 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -60 -54 0 0 0 0 0 0 0 0 0 0
+merge "nmos_22_0/s" "pmos_vdd_3_5/d"
+merge "pmos_vdd_3_5/d" "mpc3"
+merge "nmos_18_0/g" "PP2" -49.0248 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -32 -18 0 0 0 0 0 0 0 0 0 0
+merge "nmos_20_0/g" "PP3" -45.234 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -20 -18 0 0 0 0 0 0 0 0 0 0

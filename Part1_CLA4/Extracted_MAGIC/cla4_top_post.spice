@@ -1,0 +1,2046 @@
+* POST-LAYOUT netlist of the complete circuit cla4_top (MAGIC, SCN6M_DEEP), Vishesh Khemka 2025102035
+* NGSPICE file created from cla4_top.ext - technology: scmos
+
+* .global removed (it disconnects ground in ngspice)
+
+.subckt tspc_cell d clk q qb vdd gnd a_53_82# a_88_10# a_27_10# a_96_10#
+M1000 a_53_82# clk vdd vdd CMOSP w=0.72u l=0.18u
++  ad=1.0368p pd=4.32u as=3.2238p ps=16.38u
+M1001 q a_96_10# gnd Gnd CMOSN w=0.72u l=0.18u
++  ad=0.4536p pd=2.7u as=2.0412p ps=12.78u
+M1002 a_19_82# d vdd vdd CMOSP w=0.72u l=0.18u
++  ad=0.3888p pd=2.52u as=0p ps=0u
+M1003 a_53_10# clk gnd Gnd CMOSN w=0.72u l=0.18u
++  ad=0.3888p pd=2.52u as=0p ps=0u
+M1004 a_96_10# a_53_82# vdd vdd CMOSP w=0.9u l=0.18u
++  ad=0.567p pd=3.06u as=0p ps=0u
+M1005 a_88_10# a_53_82# gnd Gnd CMOSN w=0.9u l=0.18u
++  ad=0.486p pd=2.88u as=0p ps=0u
+M1006 qb q gnd Gnd CMOSN w=0.54u l=0.18u
++  ad=0.3402p pd=2.34u as=0p ps=0u
+M1007 a_27_10# clk a_19_82# vdd CMOSP w=0.72u l=0.18u
++  ad=0.4536p pd=2.7u as=0p ps=0u
+M1008 a_53_82# a_27_10# a_53_10# Gnd CMOSN w=0.72u l=0.18u
++  ad=0.5184p pd=2.88u as=0p ps=0u
+M1009 a_27_10# d gnd Gnd CMOSN w=0.36u l=0.18u
++  ad=0.2268p pd=1.98u as=0p ps=0u
+M1010 a_96_10# clk a_88_10# Gnd CMOSN w=0.9u l=0.18u
++  ad=0.567p pd=3.06u as=0p ps=0u
+M1011 q a_96_10# vdd vdd CMOSP w=1.44u l=0.18u
++  ad=0.9072p pd=4.14u as=0p ps=0u
+M1012 qb q vdd vdd CMOSP w=1.08u l=0.18u
++  ad=0.6804p pd=3.42u as=0p ps=0u
+C0 a_53_82# vdd 0.19fF
+C1 vdd q 0.15fF
+C2 d clk 0.19fF
+C3 vdd qb 0.05fF
+C4 a_53_82# a_27_10# 0.18fF
+C5 vdd d 0.16fF
+C6 a_27_10# d 0.05fF
+C7 a_96_10# clk 0.05fF
+C8 q qb 0.05fF
+C9 a_96_10# vdd 0.29fF
+C10 vdd clk 0.44fF
+C11 a_27_10# gnd 0.04fF
+C12 a_53_82# a_96_10# 0.07fF
+C13 a_27_10# clk 0.25fF
+C14 a_96_10# q 0.05fF
+C15 a_53_82# clk 0.29fF
+C16 a_27_10# vdd 0.06fF
+C17 qb gnd 0.03fF
+C18 gnd Gnd 0.11fF
+C19 qb Gnd 0.02fF
+C20 q Gnd 0.02fF
+C21 clk Gnd 0.69fF
+C22 d Gnd 0.49fF
+* C23 vdd Gnd -6.43fF   (negative well-cap artifact removed)
+C24 a_27_10# Gnd 0.69fF
+C25 a_96_10# Gnd 0.52fF
+C26 a_53_82# Gnd 0.77fF
+.ends
+
+.subckt inv_6_3 in out vdd gnd
+M1000 out in gnd Gnd CMOSN w=0.27u l=0.18u
++  ad=0.2025p pd=1.98u as=0.2025p ps=1.98u
+M1001 out in vdd vdd CMOSP w=0.54u l=0.18u
++  ad=0.3402p pd=2.34u as=0.3402p ps=2.34u
+C0 vdd out 0.10fF
+C1 out gnd 0.04fF
+C2 in out 0.05fF
+C3 vdd in 0.15fF
+C4 gnd Gnd 0.11fF
+C5 out Gnd 0.17fF
+C6 in Gnd 0.35fF
+* C7 vdd Gnd -0.86fF   (negative well-cap artifact removed)
+.ends
+
+.subckt nor3_20_6 a b c out vdd gnd
+M1000 a_15_70# a vdd vdd CMOSP w=1.8u l=0.18u
++  ad=1.62p pd=5.4u as=1.134p ps=4.86u
+M1001 a_27_70# b a_15_70# vdd CMOSP w=1.8u l=0.18u
++  ad=1.62p pd=5.4u as=0p ps=0u
+M1002 out a gnd Gnd CMOSN w=0.54u l=0.18u
++  ad=0.8262p pd=5.22u as=0.8262p ps=5.22u
+M1003 out c a_27_70# vdd CMOSP w=1.8u l=0.18u
++  ad=1.134p pd=4.86u as=0p ps=0u
+M1004 gnd b out Gnd CMOSN w=0.54u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1005 out c gnd Gnd CMOSN w=0.54u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+C0 vdd c 0.06fF
+C1 vdd a 0.06fF
+C2 out gnd 0.11fF
+C3 b out 0.08fF
+C4 vdd out 0.02fF
+C5 vdd b 0.06fF
+C6 c out 0.16fF
+C7 gnd Gnd 0.20fF
+C8 out Gnd 0.25fF
+C9 c Gnd 0.34fF
+C10 b Gnd 0.34fF
+C11 a Gnd 0.34fF
+* C12 vdd Gnd -0.98fF   (negative well-cap artifact removed)
+.ends
+
+.subckt inv_14_7 in out vdd gnd
+M1000 out in vdd vdd CMOSP w=1.26u l=0.18u
++  ad=0.7938p pd=3.78u as=0.7938p ps=3.78u
+M1001 out in gnd Gnd CMOSN w=0.63u l=0.18u
++  ad=0.3969p pd=2.52u as=0.3969p ps=2.52u
+C0 vdd out 0.04fF
+C1 out gnd 0.04fF
+C2 in out 0.05fF
+C3 vdd in 0.10fF
+C4 gnd Gnd 0.11fF
+C5 out Gnd 0.16fF
+C6 in Gnd 0.33fF
+* C7 vdd Gnd -0.86fF   (negative well-cap artifact removed)
+.ends
+
+.subckt nand2_8_8 a b out vdd gnd a_15_10#
+M1000 out a vdd vdd CMOSP w=0.72u l=0.18u
++  ad=0.648p pd=3.24u as=0.9072p ps=5.4u
+M1001 vdd b out vdd CMOSP w=0.72u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1002 a_15_10# a out Gnd CMOSN w=0.72u l=0.18u
++  ad=0.648p pd=3.24u as=0.4536p ps=2.7u
+M1003 gnd b a_15_10# Gnd CMOSN w=0.72u l=0.18u
++  ad=0.4536p pd=2.7u as=0p ps=0u
+C0 out gnd 0.04fF
+C1 b out 0.05fF
+C2 vdd out 0.06fF
+C3 vdd a 0.13fF
+C4 a out 0.13fF
+C5 vdd b 0.13fF
+C6 gnd Gnd 0.12fF
+C7 out Gnd 0.20fF
+C8 b Gnd 0.32fF
+C9 a Gnd 0.32fF
+* C10 vdd Gnd -1.11fF   (negative well-cap artifact removed)
+.ends
+
+.subckt nor2_12_3 a b out vdd gnd
+M1000 a_15_78# a vdd vdd CMOSP w=1.08u l=0.18u
++  ad=0.972p pd=3.96u as=0.6804p ps=3.42u
+M1001 out b a_15_78# vdd CMOSP w=1.08u l=0.18u
++  ad=0.6804p pd=3.42u as=0p ps=0u
+M1002 out a gnd Gnd CMOSN w=0.27u l=0.18u
++  ad=0.2754p pd=2.52u as=0.405p ps=3.96u
+M1003 gnd b out Gnd CMOSN w=0.27u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+C0 out gnd 0.04fF
+C1 b out 0.13fF
+C2 vdd out 0.05fF
+C3 vdd a 0.11fF
+C4 vdd b 0.11fF
+C5 gnd Gnd 0.17fF
+C6 out Gnd 0.20fF
+C7 b Gnd 0.35fF
+C8 a Gnd 0.35fF
+* C9 vdd Gnd -0.92fF   (negative well-cap artifact removed)
+.ends
+
+.subckt aoi22_16_8 a b c d out vdd gnd a_6_74# a_15_10# a_39_10#
+M1000 gnd d a_39_10# Gnd CMOSN w=0.72u l=0.18u
++  ad=0.9072p pd=5.4u as=0.648p ps=3.24u
+M1001 vdd b a_6_74# vdd CMOSP w=1.44u l=0.18u
++  ad=1.296p pd=4.68u as=3.1104p ps=12.96u
+M1002 a_6_74# a vdd vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1003 out c a_6_74# vdd CMOSP w=1.44u l=0.18u
++  ad=1.296p pd=4.68u as=0p ps=0u
+M1004 a_6_74# d out vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1005 a_15_10# b gnd Gnd CMOSN w=0.72u l=0.18u
++  ad=0.648p pd=3.24u as=0p ps=0u
+M1006 out a a_15_10# Gnd CMOSN w=0.72u l=0.18u
++  ad=0.648p pd=3.24u as=0p ps=0u
+M1007 a_39_10# c out Gnd CMOSN w=0.72u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+C0 vdd c 0.09fF
+C1 vdd d 0.09fF
+C2 vdd b 0.09fF
+C3 a_6_74# out 0.13fF
+C4 a_6_74# a 0.01fF
+C5 a_6_74# vdd 0.57fF
+C6 vdd out 0.03fF
+C7 vdd a 0.09fF
+C8 a_6_74# c 0.01fF
+C9 out gnd 0.04fF
+C10 a_6_74# d 0.01fF
+C11 c out 0.16fF
+C12 a_6_74# b 0.01fF
+C13 d out 0.05fF
+C14 gnd Gnd 0.22fF
+C15 out Gnd 0.19fF
+C16 d Gnd 0.32fF
+C17 c Gnd 0.32fF
+C18 a Gnd 0.32fF
+C19 b Gnd 0.32fF
+* C20 vdd Gnd -1.23fF   (negative well-cap artifact removed)
+* C21 a_6_74# Gnd -0.00fF   (negative well-cap artifact removed)
+.ends
+
+.subckt nor2_16_6 a b out vdd gnd
+M1000 a_15_74# a vdd vdd CMOSP w=1.44u l=0.18u
++  ad=1.296p pd=4.68u as=0.9072p ps=4.14u
+M1001 out b a_15_74# vdd CMOSP w=1.44u l=0.18u
++  ad=0.9072p pd=4.14u as=0p ps=0u
+M1002 out a gnd Gnd CMOSN w=0.54u l=0.18u
++  ad=0.486p pd=2.88u as=0.6804p ps=4.68u
+M1003 gnd b out Gnd CMOSN w=0.54u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+C0 out gnd 0.04fF
+C1 b out 0.13fF
+C2 vdd out 0.04fF
+C3 vdd a 0.09fF
+C4 vdd b 0.09fF
+C5 gnd Gnd 0.16fF
+C6 out Gnd 0.19fF
+C7 b Gnd 0.34fF
+C8 a Gnd 0.34fF
+* C9 vdd Gnd -0.92fF   (negative well-cap artifact removed)
+.ends
+
+.subckt aoi22_12_6 a b c d out vdd gnd a_6_78# a_15_10# a_39_10#
+M1000 gnd d a_39_10# Gnd CMOSN w=0.54u l=0.18u
++  ad=0.6804p pd=4.68u as=0.486p ps=2.88u
+M1001 vdd b a_6_78# vdd CMOSP w=1.08u l=0.18u
++  ad=0.972p pd=3.96u as=2.3328p ps=10.8u
+M1002 a_6_78# a vdd vdd CMOSP w=1.08u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1003 out c a_6_78# vdd CMOSP w=1.08u l=0.18u
++  ad=0.972p pd=3.96u as=0p ps=0u
+M1004 a_6_78# d out vdd CMOSP w=1.08u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1005 a_15_10# b gnd Gnd CMOSN w=0.54u l=0.18u
++  ad=0.486p pd=2.88u as=0p ps=0u
+M1006 out a a_15_10# Gnd CMOSN w=0.54u l=0.18u
++  ad=0.486p pd=2.88u as=0p ps=0u
+M1007 a_39_10# c out Gnd CMOSN w=0.54u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+C0 vdd c 0.11fF
+C1 vdd d 0.11fF
+C2 vdd b 0.11fF
+C3 a_6_78# out 0.13fF
+C4 a_6_78# a 0.01fF
+C5 a_6_78# vdd 0.61fF
+C6 vdd out 0.05fF
+C7 vdd a 0.11fF
+C8 a_6_78# c 0.01fF
+C9 out gnd 0.04fF
+C10 a_6_78# d 0.01fF
+C11 c out 0.16fF
+C12 a_6_78# b 0.01fF
+C13 d out 0.05fF
+C14 gnd Gnd 0.22fF
+C15 out Gnd 0.19fF
+C16 d Gnd 0.34fF
+C17 c Gnd 0.34fF
+C18 a Gnd 0.34fF
+C19 b Gnd 0.34fF
+* C20 vdd Gnd -1.23fF   (negative well-cap artifact removed)
+C21 a_6_78# Gnd 0.00fF
+.ends
+
+.subckt inv_8_4 in out vdd gnd
+M1000 out in vdd vdd CMOSP w=0.72u l=0.18u
++  ad=0.4536p pd=2.7u as=0.4536p ps=2.7u
+M1001 out in gnd Gnd CMOSN w=0.36u l=0.18u
++  ad=0.2268p pd=1.98u as=0.2268p ps=1.98u
+C0 vdd out 0.06fF
+C1 out gnd 0.04fF
+C2 in out 0.05fF
+C3 vdd in 0.13fF
+C4 gnd Gnd 0.11fF
+C5 out Gnd 0.17fF
+C6 in Gnd 0.35fF
+* C7 vdd Gnd -0.86fF   (negative well-cap artifact removed)
+.ends
+
+.subckt nand2_6_6 a b out vdd gnd a_15_10#
+M1000 vdd b out vdd CMOSP w=0.54u l=0.18u
++  ad=0.6804p pd=4.68u as=0.486p ps=2.88u
+M1001 a_15_10# a out Gnd CMOSN w=0.54u l=0.18u
++  ad=0.486p pd=2.88u as=0.3402p ps=2.34u
+M1002 gnd b a_15_10# Gnd CMOSN w=0.54u l=0.18u
++  ad=0.3402p pd=2.34u as=0p ps=0u
+M1003 out a vdd vdd CMOSP w=0.54u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+C0 out gnd 0.04fF
+C1 b out 0.05fF
+C2 vdd out 0.09fF
+C3 vdd a 0.15fF
+C4 a out 0.13fF
+C5 vdd b 0.15fF
+C6 gnd Gnd 0.12fF
+C7 out Gnd 0.20fF
+C8 b Gnd 0.34fF
+C9 a Gnd 0.34fF
+* C10 vdd Gnd -1.11fF   (negative well-cap artifact removed)
+.ends
+
+.subckt pg_block a0 a1 a2 a3 ab0 ab1 ab2 ab3 b0 b1 b2 b3 bb0 bb1 bb2 bb3 g0 GG1 GG2
++ GG3 PP1 PP2 PP3 p0 p1 p2 p3 pbs0 x1 x2 x3 tb3 vdd gnd nab1 pb1 nab2 aoi22_16_8_2/a_6_74#
++ nab3 tb1 tb0 aoi22_16_8_1/a_6_74# pb2 tb2 nand2_6_6_3/a_15_10# nab0 aoi22_16_8_0/a_6_74#
++ pb3 pb0 aoi22_16_8_3/a_6_74#
+Xnor3_20_6_0 tb1 pb2 pb3 PP3 vdd gnd nor3_20_6
+Xinv_14_7_0 pb3 p3 vdd gnd inv_14_7
+Xnor3_20_6_1 tb0 pb1 pb2 PP2 vdd gnd nor3_20_6
+Xinv_14_7_1 pb2 p2 vdd gnd inv_14_7
+Xinv_14_7_2 pb0 p0 vdd gnd inv_14_7
+Xnand2_8_8_0 nab3 nab2 GG3 vdd gnd nand2_8_8_0/a_15_10# nand2_8_8
+Xinv_14_7_3 pb1 p1 vdd gnd inv_14_7
+Xnor2_12_3_0 a3 b3 tb3 vdd gnd nor2_12_3
+Xnand2_8_8_1 nab2 nab1 GG2 vdd gnd nand2_8_8_1/a_15_10# nand2_8_8
+Xnor2_12_3_1 a2 b2 tb2 vdd gnd nor2_12_3
+Xnand2_8_8_2 nab1 nab0 GG1 vdd gnd nand2_8_8_2/a_15_10# nand2_8_8
+Xnor2_12_3_2 a1 b1 tb1 vdd gnd nor2_12_3
+Xnor2_12_3_3 a0 b0 tb0 vdd gnd nor2_12_3
+Xaoi22_16_8_0 a3 bb3 ab3 b3 pb3 vdd gnd aoi22_16_8_0/a_6_74# aoi22_16_8_0/a_15_10#
++ aoi22_16_8_0/a_39_10# aoi22_16_8
+Xnor2_16_6_0 pb1 pb0 PP1 vdd gnd nor2_16_6
+Xaoi22_16_8_1 a2 bb2 ab2 b2 pb2 vdd gnd aoi22_16_8_1/a_6_74# aoi22_16_8_1/a_15_10#
++ aoi22_16_8_1/a_39_10# aoi22_16_8
+Xaoi22_16_8_2 a1 bb1 ab1 b1 pb1 vdd gnd aoi22_16_8_2/a_6_74# aoi22_16_8_2/a_15_10#
++ aoi22_16_8_2/a_39_10# aoi22_16_8
+Xaoi22_16_8_3 a0 bb0 ab0 b0 pb0 vdd gnd aoi22_16_8_3/a_6_74# aoi22_16_8_3/a_15_10#
++ aoi22_16_8_3/a_39_10# aoi22_16_8
+Xaoi22_12_6_0 p3 tb2 pbs3 t2 x3 vdd gnd aoi22_12_6_0/a_6_78# aoi22_12_6_0/a_15_10#
++ aoi22_12_6_0/a_39_10# aoi22_12_6
+Xaoi22_12_6_1 p2 tb1 pbs2 t1 x2 vdd gnd aoi22_12_6_1/a_6_78# aoi22_12_6_1/a_15_10#
++ aoi22_12_6_1/a_39_10# aoi22_12_6
+Xaoi22_12_6_2 p1 tb0 pbs1 t0 x1 vdd gnd aoi22_12_6_2/a_6_78# aoi22_12_6_2/a_15_10#
++ aoi22_12_6_2/a_39_10# aoi22_12_6
+Xinv_8_4_0 p3 pbs3 vdd gnd inv_8_4
+Xinv_8_4_2 nab0 g0 vdd gnd inv_8_4
+Xinv_8_4_1 p2 pbs2 vdd gnd inv_8_4
+Xinv_8_4_3 p0 pbs0 vdd gnd inv_8_4
+Xinv_8_4_4 p1 pbs1 vdd gnd inv_8_4
+Xnand2_6_6_0 a3 b3 nab3 vdd gnd nand2_6_6_0/a_15_10# nand2_6_6
+Xinv_6_3_0 tb2 t2 vdd gnd inv_6_3
+Xnand2_6_6_1 a2 b2 nab2 vdd gnd nand2_6_6_1/a_15_10# nand2_6_6
+Xinv_6_3_1 tb1 t1 vdd gnd inv_6_3
+Xnand2_6_6_2 a1 b1 nab1 vdd gnd nand2_6_6_2/a_15_10# nand2_6_6
+Xnand2_6_6_3 a0 b0 nab0 vdd gnd nand2_6_6_3/a_15_10# nand2_6_6
+Xinv_6_3_2 tb0 t0 vdd gnd inv_6_3
+C0 pbs2 nab2 0.22fF
+C1 nab3 b2 0.82fF
+C2 vdd tb1 0.00fF
+C3 GG1 pb2 0.05fF
+C4 pb1 bb0 0.05fF
+C5 x3 a3 0.11fF
+C6 p2 pb2 0.94fF
+C7 gnd PP2 0.12fF
+C8 pb3 ab2 0.05fF
+C9 pb3 nab3 0.22fF
+C10 bb0 gnd 0.18fF
+C11 pb2 a1 2.85fF
+C12 a0 tb0 0.22fF
+C13 b0 pb2 0.11fF
+C14 tb1 PP3 0.05fF
+C15 nand2_8_8_0/a_15_10# nab3 0.01fF
+C16 gnd p1 0.20fF
+C17 aoi22_12_6_0/a_6_78# t2 0.04fF
+C18 pb2 ab1 0.11fF
+C19 pbs3 x3 0.20fF
+C20 bb3 b3 0.16fF
+C21 aoi22_16_8_3/a_15_10# a0 0.01fF
+C22 pb3 x3 0.16fF
+C23 ab2 gnd 0.12fF
+C24 gnd nab3 0.24fF
+C25 pb2 GG2 0.11fF
+C26 nand2_8_8_1/a_15_10# nab2 0.01fF
+C27 pbs1 gnd 0.24fF
+C28 pb2 x2 0.16fF
+C29 t1 gnd 0.33fF
+C30 a3 b2 0.11fF
+C31 pb2 nab0 0.48fF
+C32 pb2 tb1 0.54fF
+C33 a2 nab2 0.23fF
+C34 a3 tb3 0.16fF
+C35 vdd tb0 0.00fF
+C36 nab1 pb2 0.32fF
+C37 pbs3 a3 0.22fF
+C38 nab2 PP3 0.11fF
+C39 aoi22_12_6_1/a_39_10# x2 0.01fF
+C40 x3 gnd 0.12fF
+C41 aoi22_16_8_0/a_15_10# a3 0.01fF
+C42 pb3 bb2 0.05fF
+C43 pb3 a3 0.22fF
+C44 nand2_6_6_3/a_15_10# a0 0.01fF
+C45 t2 b3 0.22fF
+C46 pb2 bb1 0.11fF
+C47 b1 pb1 0.29fF
+C48 pb3 b2 0.32fF
+C49 pb3 pbs3 0.22fF
+C50 ab0 a0 0.08fF
+C51 nand2_6_6_0/a_15_10# a3 0.01fF
+C52 bb2 gnd 0.18fF
+C53 gnd a3 0.41fF
+C54 pb2 nab2 3.27fF
+C55 b1 gnd 0.63fF
+C56 pb2 pbs2 0.22fF
+C57 ab0 pb0 0.21fF
+C58 pb2 a0 1.34fF
+C59 pb2 g0 0.11fF
+C60 pb2 tb0 0.11fF
+C61 gnd b2 0.63fF
+* C62 vdd b3 -0.00fF   (negative well-cap artifact removed)
+C63 tb2 a3 0.32fF
+C64 gnd tb3 0.12fF
+C65 pbs3 gnd 0.15fF
+C66 ab3 a3 0.19fF
+C67 t1 tb1 0.44fF
+C68 pb3 gnd 0.47fF
+C69 a2 b3 0.11fF
+C70 b1 a1 2.57fF
+C71 a0 PP2 0.16fF
+C72 tb2 b2 0.02fF
+C73 b1 b0 0.82fF
+C74 tb2 pbs3 0.41fF
+C75 aoi22_12_6_0/a_39_10# x3 0.01fF
+C76 b1 ab1 0.11fF
+C77 aoi22_16_8_0/a_6_74# b3 0.04fF
+C78 pb1 gnd 0.59fF
+C79 pb3 tb2 0.32fF
+C80 bb0 a0 0.25fF
+C81 ab2 nab2 0.16fF
+C82 nab3 nab2 0.07fF
+C83 ab3 pb3 0.23fF
+C84 nab3 GG3 0.02fF
+C85 p3 b3 0.32fF
+C86 p1 tb0 0.20fF
+C87 b1 GG2 0.16fF
+C88 t1 nab2 0.22fF
+C89 aoi22_16_8_1/a_15_10# a2 0.01fF
+C90 aoi22_16_8_1/a_6_74# b2 0.04fF
+C91 b0 aoi22_16_8_3/a_6_74# 0.04fF
+C92 pb2 PP3 0.29fF
+C93 pbs1 tb0 0.11fF
+C94 b1 tb1 0.02fF
+C95 nab1 b1 1.08fF
+C96 GG1 gnd 0.12fF
+C97 aoi22_16_8_2/a_15_10# a1 0.01fF
+C98 tb2 gnd 0.46fF
+C99 p2 gnd 0.41fF
+C100 bb3 a3 0.20fF
+C101 b0 pb1 0.22fF
+C102 ab3 gnd 0.12fF
+C103 ab1 pb1 0.23fF
+C104 nand2_6_6_1/a_15_10# a2 0.01fF
+C105 gnd a1 0.41fF
+C106 gnd pbs0 0.12fF
+C107 b0 gnd 0.63fF
+C108 b1 bb1 0.11fF
+C109 ab1 gnd 0.12fF
+C110 pb3 tb1 0.41fF
+C111 vdd nab3 0.00fF
+C112 PP1 pb1 0.05fF
+C113 bb2 nab2 0.16fF
+C114 t0 gnd 0.33fF
+C115 b1 nab2 0.11fF
+C116 gnd GG2 0.12fF
+C117 aoi22_16_8_3/a_39_10# pb0 0.01fF
+C118 PP1 gnd 0.12fF
+C119 x2 gnd 0.12fF
+C120 ab2 a2 0.10fF
+C121 nab3 a2 0.22fF
+C122 b2 nab2 0.22fF
+C123 nab3 b3 0.11fF
+C124 b1 a0 0.11fF
+C125 b0 a1 0.11fF
+C126 gnd tb1 0.55fF
+C127 gnd nab0 0.50fF
+C128 pb2 PP2 0.14fF
+C129 b1 g0 0.16fF
+C130 t2 a3 0.22fF
+C131 nab1 gnd 0.45fF
+C132 ab1 a1 0.11fF
+C133 b0 ab1 0.16fF
+C134 bb3 gnd 0.18fF
+C135 pb3 nab2 0.11fF
+C136 p2 aoi22_12_6_1/a_15_10# 0.01fF
+C137 aoi22_12_6_2/a_15_10# p1 0.01fF
+C138 a1 GG2 0.11fF
+C139 nab1 GG1 0.02fF
+C140 p2 tb1 0.85fF
+C141 x3 b3 0.11fF
+C142 bb1 gnd 0.18fF
+C143 pb3 t2 0.55fF
+C144 vdd a3 0.00fF
+C145 ab2 pb2 0.23fF
+C146 a1 tb1 0.29fF
+C147 aoi22_12_6_2/a_6_78# t0 0.04fF
+C148 aoi22_16_8_0/a_39_10# pb3 0.01fF
+C149 nab1 a1 0.34fF
+C150 b1 vdd 0.00fF
+C151 pbs1 x1 0.23fF
+C152 aoi22_12_6_0/a_15_10# p3 0.01fF
+C153 gnd nab2 0.45fF
+C154 gnd GG3 0.12fF
+C155 pb1 a0 0.22fF
+C156 pb1 tb0 2.98fF
+C157 pb2 t1 0.55fF
+C158 pbs2 gnd 0.24fF
+C159 bb2 a2 0.11fF
+C160 nand2_6_6_2/a_15_10# a1 0.01fF
+C161 a3 a2 0.11fF
+C162 vdd b2 0.00fF
+C163 a3 b3 3.22fF
+C164 gnd a0 0.41fF
+C165 gnd g0 0.12fF
+C166 gnd tb0 0.64fF
+C167 pb1 pb0 0.11fF
+C168 bb1 a1 0.23fF
+C169 p2 nab2 0.32fF
+C170 t2 gnd 0.33fF
+C171 b0 bb1 0.16fF
+C172 x2 tb1 0.05fF
+C173 aoi22_16_8_2/a_39_10# pb1 0.01fF
+C174 p2 pbs2 0.22fF
+C175 a2 b2 1.88fF
+C176 pb0 gnd 0.50fF
+C177 p3 a3 0.32fF
+C178 a1 nab2 0.11fF
+C179 b2 b3 0.11fF
+C180 nab1 nab0 0.07fF
+C181 pbs1 p1 0.52fF
+C182 b3 tb3 0.02fF
+C183 pbs3 b3 0.22fF
+C184 b1 aoi22_16_8_2/a_6_74# 0.04fF
+C185 tb2 t2 0.11fF
+C186 pb3 a2 2.15fF
+C187 pb3 b3 2.75fF
+C188 pb3 PP3 0.14fF
+C189 a1 a0 0.11fF
+C190 g0 a1 0.11fF
+C191 b0 a0 0.28fF
+C192 b1 pb2 0.32fF
+C193 nab2 GG2 0.13fF
+C194 b0 tb0 1.75fF
+C195 pbs3 p3 0.56fF
+C196 p0 gnd 0.29fF
+C197 ab1 a0 0.11fF
+C198 pb3 p3 0.94fF
+C199 x2 nab2 0.11fF
+C200 b0 pb0 0.11fF
+C201 pb2 b2 0.11fF
+C202 gnd a2 0.20fF
+C203 nab2 tb1 0.43fF
+C204 t0 tb0 0.11fF
+C205 nab1 nab2 0.07fF
+C206 tb2 vdd 0.00fF
+C207 aoi22_12_6_1/a_6_78# t1 0.04fF
+C208 gnd b3 0.63fF
+C209 gnd PP3 0.12fF
+C210 pb1 ab0 0.05fF
+C211 pbs2 x2 0.23fF
+C212 pb3 pb2 0.77fF
+C213 pbs2 tb1 0.67fF
+C214 ab0 gnd 0.03fF
+C215 a0 nab0 0.02fF
+* C216 vdd pbs0 -0.00fF   (negative well-cap artifact removed)
+C217 g0 nab0 0.11fF
+C218 nand2_8_8_2/a_15_10# nab1 0.01fF
+* C219 b0 vdd -0.00fF   (negative well-cap artifact removed)
+C220 tb2 a2 0.11fF
+C221 gnd p3 0.41fF
+C222 tb2 b3 0.32fF
+C223 pb2 pb1 0.88fF
+C224 PP1 pb0 0.18fF
+C225 ab3 b3 0.16fF
+C226 aoi22_16_8_1/a_39_10# pb2 0.01fF
+C227 a3 nab3 0.13fF
+C228 aoi22_12_6_2/a_39_10# x1 0.01fF
+C229 pb2 gnd 0.38fF
+C230 x1 gnd 0.12fF
+C231 tb2 p3 0.24fF
+C232 bb1 a0 0.11fF
+C233 pb1 PP2 0.20fF
+C234 nab0 Gnd 0.36fF
+C235 a0 Gnd 0.62fF
+C236 a1 Gnd 0.67fF
+C237 b2 Gnd 0.84fF
+C238 a2 Gnd 0.80fF
+C239 nab3 Gnd 1.88fF
+C240 a3 Gnd 1.28fF
+C241 pbs0 Gnd 0.65fF
+C242 g0 Gnd 0.83fF
+C243 p3 Gnd 2.29fF
+C244 gnd Gnd 0.03fF
+C245 x1 Gnd 0.61fF
+C246 t0 Gnd 0.41fF
+C247 pbs1 Gnd 0.74fF
+C248 vdd Gnd 0.03fF
+C249 x2 Gnd 0.70fF
+C250 t1 Gnd 0.41fF
+C251 pbs2 Gnd 0.85fF
+* C252 x3 Gnd -0.32fF   (negative well-cap artifact removed)
+C253 t2 Gnd 0.41fF
+C254 pbs3 Gnd 1.55fF
+C255 tb2 Gnd 0.99fF
+* C256 pb0 Gnd -0.46fF   (negative well-cap artifact removed)
+C257 ab0 Gnd 0.21fF
+C258 bb0 Gnd 0.73fF
+C259 pb1 Gnd 1.31fF
+C260 ab1 Gnd 0.94fF
+C261 bb1 Gnd 0.91fF
+C262 pb2 Gnd 1.11fF
+C263 ab2 Gnd 0.70fF
+C264 bb2 Gnd 0.73fF
+C265 PP1 Gnd 0.64fF
+C266 pb3 Gnd 0.66fF
+C267 ab3 Gnd 0.75fF
+C268 bb3 Gnd 0.77fF
+* C269 b0 Gnd -2.68fF   (negative well-cap artifact removed)
+C270 b1 Gnd 1.72fF
+* C271 GG1 Gnd -0.19fF   (negative well-cap artifact removed)
+C272 nab1 Gnd 0.36fF
+C273 GG2 Gnd 0.77fF
+C274 nab2 Gnd 0.36fF
+C275 tb3 Gnd 0.68fF
+C276 b3 Gnd 0.87fF
+C277 p1 Gnd 1.69fF
+C278 GG3 Gnd 0.59fF
+C279 p0 Gnd 0.62fF
+C280 p2 Gnd 1.45fF
+C281 PP2 Gnd 0.69fF
+C282 tb0 Gnd 0.90fF
+C283 PP3 Gnd 0.78fF
+C284 tb1 Gnd 0.87fF
+.ends
+
+.subckt sumaoi_cell h xb nh pb out vdd gnd a_6_66# a_15_10# a_39_10#
+M1000 gnd pb a_39_10# Gnd CMOSN w=0.9u l=0.18u
++  ad=1.701p pd=7.92u as=0.81p ps=3.6u
+M1001 a_6_66# h vdd vdd CMOSP w=0.72u l=0.18u
++  ad=3.3696p pd=14.4u as=1.5552p ps=6.12u
+M1002 out nh a_6_66# vdd CMOSP w=2.16u l=0.18u
++  ad=1.5552p pd=6.12u as=0p ps=0u
+M1003 a_6_66# pb out vdd CMOSP w=0.72u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1004 a_15_10# xb gnd Gnd CMOSN w=1.8u l=0.18u
++  ad=1.62p pd=5.4u as=0p ps=0u
+M1005 out h a_15_10# Gnd CMOSN w=1.8u l=0.18u
++  ad=1.377p pd=5.4u as=0p ps=0u
+M1006 a_39_10# nh out Gnd CMOSN w=0.9u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1007 vdd xb a_6_66# vdd CMOSP w=2.16u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+C0 vdd xb 0.08fF
+C1 h vdd 0.17fF
+C2 out nh 0.17fF
+C3 nh a_6_66# 0.01fF
+C4 vdd pb 0.17fF
+C5 out vdd 0.03fF
+C6 vdd a_6_66# 0.29fF
+C7 a_6_66# xb 0.01fF
+C8 h a_6_66# 0.01fF
+C9 nh vdd 0.08fF
+C10 out pb 0.05fF
+C11 a_6_66# pb 0.01fF
+C12 out a_6_66# 0.13fF
+C13 out gnd 0.04fF
+C14 gnd Gnd 0.22fF
+C15 pb Gnd 0.28fF
+C16 out Gnd 0.14fF
+C17 nh Gnd 0.28fF
+C18 h Gnd 0.22fF
+C19 xb Gnd 0.22fF
+* C20 vdd Gnd -1.37fF   (negative well-cap artifact removed)
+C21 a_6_66# Gnd 0.26fF
+.ends
+
+.subckt aoi22_24_18 a b c d out vdd gnd a_6_66# a_15_10# a_39_10#
+M1000 gnd d a_39_10# Gnd CMOSN w=1.62u l=0.18u
++  ad=2.0412p pd=9u as=1.458p ps=5.04u
+M1001 a_6_66# a vdd vdd CMOSP w=2.16u l=0.18u
++  ad=4.6656p pd=17.28u as=1.944p ps=6.12u
+M1002 out c a_6_66# vdd CMOSP w=2.16u l=0.18u
++  ad=1.944p pd=6.12u as=0p ps=0u
+M1003 a_6_66# d out vdd CMOSP w=2.16u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1004 a_15_10# b gnd Gnd CMOSN w=1.62u l=0.18u
++  ad=1.458p pd=5.04u as=0p ps=0u
+M1005 out a a_15_10# Gnd CMOSN w=1.62u l=0.18u
++  ad=1.458p pd=5.04u as=0p ps=0u
+M1006 a_39_10# c out Gnd CMOSN w=1.62u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1007 vdd b a_6_66# vdd CMOSP w=2.16u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+C0 c out 0.17fF
+C1 vdd b 0.08fF
+C2 a vdd 0.08fF
+C3 c a_6_66# 0.01fF
+C4 vdd out 0.03fF
+C5 d vdd 0.08fF
+C6 vdd a_6_66# 0.29fF
+C7 a_6_66# b 0.01fF
+C8 a a_6_66# 0.01fF
+C9 c vdd 0.08fF
+C10 d out 0.05fF
+C11 a_6_66# out 0.13fF
+C12 gnd out 0.04fF
+C13 d a_6_66# 0.01fF
+C14 gnd Gnd 0.22fF
+C15 out Gnd 0.13fF
+C16 d Gnd 0.23fF
+C17 c Gnd 0.23fF
+C18 a Gnd 0.23fF
+C19 b Gnd 0.23fF
+* C20 vdd Gnd -1.37fF   (negative well-cap artifact removed)
+C21 a_6_66# Gnd 0.26fF
+.ends
+
+.subckt nor2_16_4 a b out vdd gnd a_15_74#
+M1000 a_15_74# a vdd vdd CMOSP w=1.44u l=0.18u
++  ad=1.296p pd=4.68u as=0.9072p ps=4.14u
+M1001 out b a_15_74# vdd CMOSP w=1.44u l=0.18u
++  ad=0.9072p pd=4.14u as=0p ps=0u
+M1002 out a gnd Gnd CMOSN w=0.36u l=0.18u
++  ad=0.324p pd=2.52u as=0.4536p ps=3.96u
+M1003 gnd b out Gnd CMOSN w=0.36u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+C0 b out 0.13fF
+C1 gnd out 0.04fF
+C2 b vdd 0.09fF
+C3 vdd out 0.04fF
+C4 a vdd 0.09fF
+C5 gnd Gnd 0.17fF
+C6 out Gnd 0.20fF
+C7 b Gnd 0.35fF
+C8 a Gnd 0.35fF
+* C9 vdd Gnd -0.92fF   (negative well-cap artifact removed)
+.ends
+
+.subckt sum_block c0 c0b p0 p1 p2 p3 pbs0 x1 x2 x3 h0 h1 h2 nh0 nh1 nh2 nh3 tb3 s0
++ s1 s2 s3 c4 vdd gnd aoi22_24_18_0/a_39_10# sumaoi_1/a_6_66# sumaoi_2/a_39_10# sumaoi_0/a_6_66#
++ sumaoi_1/a_39_10# sumaoi_0/a_39_10# aoi22_24_18_0/a_6_66# sumaoi_2/a_6_66# pbs1
++ pbs2 nor2_16_4_0/a_15_74# pbs3
+Xsumaoi_0 h0 x1 nh0 pbs1 s1 vdd gnd sumaoi_0/a_6_66# sumaoi_0/a_15_10# sumaoi_0/a_39_10#
++ sumaoi_cell
+Xsumaoi_1 h1 x2 nh1 pbs2 s2 vdd gnd sumaoi_1/a_6_66# sumaoi_1/a_15_10# sumaoi_1/a_39_10#
++ sumaoi_cell
+Xsumaoi_2 h2 x3 nh2 pbs3 s3 vdd gnd sumaoi_2/a_6_66# sumaoi_2/a_15_10# sumaoi_2/a_39_10#
++ sumaoi_cell
+Xaoi22_24_18_0 c0 p0 c0b pbs0 s0 vdd gnd aoi22_24_18_0/a_6_66# aoi22_24_18_0/a_15_10#
++ aoi22_24_18_0/a_39_10# aoi22_24_18
+Xnor2_16_4_0 tb3 nh3 c4 vdd gnd nor2_16_4_0/a_15_74# nor2_16_4
+Xinv_8_4_0 p1 pbs1 vdd gnd inv_8_4
+Xinv_8_4_1 p2 pbs2 vdd gnd inv_8_4
+Xinv_8_4_2 p3 pbs3 vdd gnd inv_8_4
+C0 vdd pbs1 0.01fF
+C1 nh0 gnd 0.12fF
+C2 sumaoi_2/a_6_66# pbs3 0.05fF
+C3 pbs1 x1 0.16fF
+C4 pbs3 gnd 0.33fF
+C5 s3 gnd 0.12fF
+C6 h0 pbs1 0.16fF
+C7 vdd s0 0.00fF
+C8 s1 nh0 0.38fF
+C9 pbs2 nh1 0.11fF
+C10 pbs0 gnd 0.22fF
+C11 x3 gnd 0.19fF
+C12 pbs3 h2 0.16fF
+C13 nh2 gnd 0.12fF
+C14 pbs2 gnd 0.33fF
+C15 h1 sumaoi_1/a_6_66# 0.01fF
+C16 x1 gnd 0.19fF
+C17 nh3 c4 0.02fF
+C18 s3 sumaoi_2/a_39_10# 0.02fF
+C19 s2 pbs2 0.16fF
+C20 c0 gnd 0.12fF
+C21 pbs1 gnd 0.33fF
+C22 pbs2 x2 0.16fF
+C23 nh2 h2 0.10fF
+C24 h0 gnd 0.12fF
+C25 vdd s2 0.00fF
+C26 vdd s1 0.00fF
+C27 s0 gnd 0.12fF
+C28 pbs1 s1 0.16fF
+C29 pbs1 sumaoi_0/a_6_66# 0.05fF
+C30 c4 gnd 0.12fF
+C31 h1 pbs2 0.16fF
+C32 h0 sumaoi_0/a_6_66# 0.01fF
+C33 nh3 gnd 0.21fF
+C34 s3 pbs3 0.16fF
+C35 aoi22_24_18_0/a_39_10# s0 0.03fF
+C36 gnd nh1 0.12fF
+C37 s2 sumaoi_1/a_39_10# 0.02fF
+C38 s1 sumaoi_0/a_39_10# 0.02fF
+C39 aoi22_24_18_0/a_15_10# c0 0.03fF
+C40 sumaoi_2/a_15_10# h2 0.03fF
+C41 pbs0 aoi22_24_18_0/a_6_66# 0.05fF
+C42 sumaoi_1/a_6_66# pbs2 0.05fF
+C43 s2 nh1 0.38fF
+C44 x3 pbs3 0.16fF
+C45 h0 sumaoi_0/a_15_10# 0.03fF
+C46 p3 gnd 0.17fF
+C47 c0b c0 0.09fF
+C48 nh2 pbs3 0.11fF
+C49 h1 sumaoi_1/a_15_10# 0.03fF
+C50 p2 gnd 0.17fF
+C51 s3 nh2 0.38fF
+C52 s2 gnd 0.12fF
+C53 s1 gnd 0.12fF
+C54 sumaoi_2/a_6_66# h2 0.01fF
+C55 pbs1 nh0 0.11fF
+C56 vdd pbs3 0.01fF
+C57 x2 gnd 0.10fF
+C58 c0 aoi22_24_18_0/a_6_66# 0.01fF
+C59 h2 gnd 0.12fF
+C60 c0b s0 0.37fF
+C61 vdd s3 0.00fF
+C62 h0 nh0 0.10fF
+C63 h1 nh1 0.10fF
+C64 tb3 gnd 0.17fF
+C65 h1 gnd 0.12fF
+C66 p0 gnd 0.19fF
+C67 vdd pbs2 0.01fF
+C68 p1 gnd 0.17fF
+C69 c0b gnd 0.12fF
+C70 pbs3 Gnd 0.84fF
+C71 p3 Gnd 0.86fF
+C72 vdd Gnd 0.03fF
+C73 pbs2 Gnd 0.81fF
+C74 p2 Gnd 0.86fF
+C75 pbs1 Gnd 0.78fF
+C76 p1 Gnd 0.86fF
+C77 c4 Gnd 0.68fF
+C78 nh3 Gnd 0.59fF
+C79 tb3 Gnd 0.88fF
+C80 s0 Gnd 0.52fF
+C81 pbs0 Gnd 0.84fF
+C82 c0b Gnd 0.78fF
+C83 c0 Gnd 0.77fF
+C84 p0 Gnd 0.77fF
+C85 gnd Gnd 0.03fF
+C86 s3 Gnd 0.66fF
+C87 nh2 Gnd 0.90fF
+C88 h2 Gnd 0.11fF
+C89 x3 Gnd 0.81fF
+C90 s2 Gnd 0.66fF
+C91 nh1 Gnd 0.90fF
+* C92 h1 Gnd -0.22fF   (negative well-cap artifact removed)
+C93 x2 Gnd 0.29fF
+C94 s1 Gnd 0.66fF
+C95 nh0 Gnd 0.90fF
+C96 h0 Gnd 0.77fF
+* C97 x1 Gnd -0.05fF   (negative well-cap artifact removed)
+.ends
+
+.subckt inv_20_5 in out vdd gnd
+M1000 out in vdd vdd CMOSP w=1.8u l=0.18u
++  ad=1.134p pd=4.86u as=1.134p ps=4.86u
+M1001 out in gnd Gnd CMOSN w=0.45u l=0.18u
++  ad=0.2835p pd=2.16u as=0.2835p ps=2.16u
+C0 in out 0.05fF
+C1 vdd out 0.02fF
+C2 gnd out 0.04fF
+C3 vdd in 0.06fF
+C4 gnd Gnd 0.11fF
+C5 out Gnd 0.17fF
+C6 in Gnd 0.34fF
+* C7 vdd Gnd -0.86fF   (negative well-cap artifact removed)
+.ends
+
+.subckt pmos_vdd_3 g d vdd gnd
+M1000 d g vdd vdd CMOSP w=0.27u l=0.18u
++  ad=0.2025p pd=1.98u as=0.2025p ps=1.98u
+C0 d vdd 0.12fF
+C1 g vdd 0.16fF
+C2 g d 0.05fF
+C3 gnd 0 0.09fF
+C4 d 0 0.08fF
+C5 g 0 0.13fF
+* C6 vdd 0 -0.86fF   (negative well-cap artifact removed)
+.ends
+
+.subckt nmos_24 s d g vdd gnd
+M1000 d g s Gnd CMOSN w=2.16u l=0.18u
++  ad=1.3608p pd=5.58u as=1.3608p ps=5.58u
+C0 d gnd 0.04fF
+C1 g d 0.03fF
+C2 gnd s 0.04fF
+C3 gnd Gnd 0.12fF
+C4 d Gnd 0.07fF
+C5 s Gnd 0.07fF
+C6 g Gnd 0.20fF
+* C7 vdd Gnd -1.24fF   (negative well-cap artifact removed)
+.ends
+
+.subckt nmos_22 s d g vdd gnd
+M1000 d g s Gnd CMOSN w=1.98u l=0.18u
++  ad=1.2474p pd=5.22u as=1.2474p ps=5.22u
+C0 d gnd 0.04fF
+C1 g d 0.03fF
+C2 gnd s 0.04fF
+C3 gnd Gnd 0.12fF
+C4 d Gnd 0.07fF
+C5 s Gnd 0.07fF
+C6 g Gnd 0.21fF
+* C7 vdd Gnd -1.24fF   (negative well-cap artifact removed)
+.ends
+
+.subckt nmos_20 s d g vdd gnd
+M1000 d g s Gnd CMOSN w=1.8u l=0.18u
++  ad=1.134p pd=4.86u as=1.134p ps=4.86u
+C0 d gnd 0.04fF
+C1 g d 0.03fF
+C2 gnd s 0.04fF
+C3 gnd Gnd 0.12fF
+C4 d Gnd 0.08fF
+C5 s Gnd 0.08fF
+C6 g Gnd 0.23fF
+* C7 vdd Gnd -1.24fF   (negative well-cap artifact removed)
+.ends
+
+.subckt pmos_vdd_16 g d vdd gnd
+M1000 d g vdd vdd CMOSP w=1.44u l=0.18u
++  ad=0.9072p pd=4.14u as=0.9072p ps=4.14u
+C0 d vdd 0.04fF
+C1 g vdd 0.09fF
+C2 g d 0.05fF
+C3 gnd 0 0.09fF
+C4 d 0 0.08fF
+C5 g 0 0.13fF
+* C6 vdd 0 -0.86fF   (negative well-cap artifact removed)
+.ends
+
+.subckt inv_10_3 in out vdd gnd
+M1000 out in vdd vdd CMOSP w=0.9u l=0.18u
++  ad=0.567p pd=3.06u as=0.567p ps=3.06u
+M1001 out in gnd Gnd CMOSN w=0.27u l=0.18u
++  ad=0.2025p pd=1.98u as=0.2025p ps=1.98u
+C0 in out 0.05fF
+C1 vdd out 0.06fF
+C2 gnd out 0.04fF
+C3 vdd in 0.12fF
+C4 gnd Gnd 0.11fF
+C5 out Gnd 0.17fF
+C6 in Gnd 0.35fF
+* C7 vdd Gnd -0.86fF   (negative well-cap artifact removed)
+.ends
+
+.subckt nmos_18 s d g vdd gnd
+M1000 d g s Gnd CMOSN w=1.62u l=0.18u
++  ad=1.0206p pd=4.5u as=1.0206p ps=4.5u
+C0 d gnd 0.04fF
+C1 g d 0.03fF
+C2 gnd s 0.04fF
+C3 gnd Gnd 0.12fF
+C4 d Gnd 0.08fF
+C5 s Gnd 0.08fF
+C6 g Gnd 0.24fF
+* C7 vdd Gnd -1.24fF   (negative well-cap artifact removed)
+.ends
+
+.subckt nmos_16 s d g vdd gnd
+M1000 d g s Gnd CMOSN w=1.44u l=0.18u
++  ad=0.9072p pd=4.14u as=0.9072p ps=4.14u
+C0 d gnd 0.04fF
+C1 g d 0.03fF
+C2 gnd s 0.04fF
+C3 gnd Gnd 0.12fF
+C4 d Gnd 0.09fF
+C5 s Gnd 0.09fF
+C6 g Gnd 0.25fF
+* C7 vdd Gnd -1.24fF   (negative well-cap artifact removed)
+.ends
+
+.subckt nmos_8 s d g vdd gnd
+M1000 d g s Gnd CMOSN w=0.72u l=0.18u
++  ad=0.4536p pd=2.7u as=0.4536p ps=2.7u
+C0 d gnd 0.04fF
+C1 g d 0.03fF
+C2 gnd s 0.04fF
+C3 gnd Gnd 0.12fF
+C4 d Gnd 0.10fF
+C5 s Gnd 0.10fF
+C6 g Gnd 0.30fF
+* C7 vdd Gnd -1.24fF   (negative well-cap artifact removed)
+.ends
+
+.subckt nmos_14 s d g vdd gnd
+M1000 d g s Gnd CMOSN w=1.26u l=0.18u
++  ad=0.7938p pd=3.78u as=0.7938p ps=3.78u
+C0 d gnd 0.04fF
+C1 g d 0.03fF
+C2 gnd s 0.04fF
+C3 gnd Gnd 0.12fF
+C4 d Gnd 0.09fF
+C5 s Gnd 0.09fF
+C6 g Gnd 0.26fF
+* C7 vdd Gnd -1.24fF   (negative well-cap artifact removed)
+.ends
+
+.subckt nmos_gnd_24 g d vdd gnd
+M1000 d g gnd Gnd CMOSN w=2.16u l=0.18u
++  ad=1.3608p pd=5.58u as=1.3608p ps=5.58u
+C0 d gnd 0.04fF
+C1 d Gnd 0.07fF
+C2 gnd Gnd 0.11fF
+C3 g Gnd 0.20fF
+* C4 vdd Gnd -0.86fF   (negative well-cap artifact removed)
+.ends
+
+.subckt nmos_gnd_20 g d vdd gnd
+M1000 d g gnd Gnd CMOSN w=1.8u l=0.18u
++  ad=1.134p pd=4.86u as=1.134p ps=4.86u
+C0 d gnd 0.04fF
+C1 d Gnd 0.08fF
+C2 gnd Gnd 0.11fF
+C3 g Gnd 0.23fF
+* C4 vdd Gnd -0.86fF   (negative well-cap artifact removed)
+.ends
+
+.subckt carry_block c0 phi g0 GG1 GG2 GG3 PP1 PP2 PP3 nh0 nh1 nh2 nh3 h0 h1 h2 vdd
++ gnd vgo1
+Xinv_20_5_0 nh0 h0 vdd gnd inv_20_5
+Xinv_20_5_2 nh1 h1 vdd gnd inv_20_5
+Xinv_20_5_1 nh2 h2 vdd gnd inv_20_5
+Xpmos_vdd_3_0 h0 nh0 vdd gnd pmos_vdd_3
+Xnmos_24_0 vgo3 mpc3 c0 vdd gnd nmos_24
+Xpmos_vdd_3_1 phi mpp2 vdd gnd pmos_vdd_3
+Xpmos_vdd_3_3 h1 nh1 vdd gnd pmos_vdd_3
+Xpmos_vdd_3_2 h2 nh2 vdd gnd pmos_vdd_3
+Xnmos_22_0 mpc3 mpp3 PP1 vdd gnd nmos_22
+Xpmos_vdd_3_4 phi mpp3 vdd gnd pmos_vdd_3
+Xpmos_vdd_3_5 phi mpc3 vdd gnd pmos_vdd_3
+Xpmos_vdd_3_6 h3 nh3 vdd gnd pmos_vdd_3
+Xnmos_20_0 mpp3 nh3 PP3 vdd gnd nmos_20
+Xpmos_vdd_16_0 phi nh0 vdd gnd pmos_vdd_16
+Xpmos_vdd_16_1 phi nh2 vdd gnd pmos_vdd_16
+Xpmos_vdd_16_2 phi xb vdd gnd pmos_vdd_16
+Xpmos_vdd_16_4 phi nh3 vdd gnd pmos_vdd_16
+Xpmos_vdd_16_3 phi nh1 vdd gnd pmos_vdd_16
+Xinv_10_3_0 nh3 h3 vdd gnd inv_10_3
+Xnmos_18_0 mpp2 nh2 PP2 vdd gnd nmos_18
+Xnmos_18_1 vge2 mpp2 c0 vdd gnd nmos_18
+Xnmos_18_2 vgo1 xb c0 vdd gnd nmos_18
+Xnmos_16_0 vge0 nh0 c0 vdd gnd nmos_16
+Xnmos_8_1 vgo1 nh1 GG1 vdd gnd nmos_8
+Xnmos_8_0 vge2 nh2 GG2 vdd gnd nmos_8
+Xnmos_16_1 vge2 mpp2 g0 vdd gnd nmos_16
+Xnmos_8_2 vgo3 nh3 GG3 vdd gnd nmos_8
+Xnmos_16_2 xb nh1 PP1 vdd gnd nmos_16
+Xnmos_14_0 vge0 nh0 g0 vdd gnd nmos_14
+Xnmos_16_3 vgo3 mpp3 GG1 vdd gnd nmos_16
+Xnmos_gnd_24_0 phi vgo3 vdd gnd nmos_gnd_24
+Xnmos_gnd_20_0 phi vge0 vdd gnd nmos_gnd_20
+Xnmos_gnd_20_2 phi vgo1 vdd gnd nmos_gnd_20
+Xnmos_gnd_20_1 phi vge2 vdd gnd nmos_gnd_20
+C0 nh1 gnd 0.46fF
+C1 h2 gnd 0.24fF
+C2 gnd g0 0.24fF
+C3 GG3 gnd 0.12fF
+C4 nh0 h0 0.70fF
+C5 vge2 g0 0.22fF
+C6 PP1 gnd 0.24fF
+C7 mpp2 nh2 1.67fF
+C8 mpc3 GG3 0.11fF
+C9 xb gnd 0.36fF
+C10 h3 GG1 0.22fF
+C11 h3 c0 0.22fF
+C12 PP3 PP1 0.11fF
+C13 mpp3 GG3 0.11fF
+* C14 PP2 gnd -0.05fF   (negative well-cap artifact removed)
+C15 mpc3 PP1 0.22fF
+C16 PP2 vge2 0.16fF
+C17 phi vgo1 0.32fF
+C18 mpp3 PP1 0.62fF
+C19 GG2 c0 0.11fF
+C20 nh1 vdd 0.00fF
+C21 phi nh2 2.28fF
+C22 h3 gnd 0.24fF
+C23 phi h0 0.22fF
+C24 nh0 g0 0.30fF
+C25 mpc3 h3 0.70fF
+C26 mpp2 h2 0.22fF
+C27 mpp2 g0 2.32fF
+C28 c0 GG1 3.36fF
+C29 vgo3 c0 0.32fF
+C30 vgo3 GG1 0.22fF
+C31 GG2 gnd 0.12fF
+C32 mpp3 h3 0.22fF
+C33 GG2 vge2 0.16fF
+C34 nh1 h1 0.70fF
+C35 nh3 GG3 0.32fF
+C36 mpp2 PP2 0.11fF
+C37 nh1 phi 0.54fF
+C38 nh3 PP1 2.57fF
+C39 phi h2 0.22fF
+C40 phi GG3 0.11fF
+C41 phi g0 0.22fF
+C42 vge0 g0 0.89fF
+C43 gnd GG1 0.24fF
+C44 c0 gnd 0.48fF
+C45 xb h1 0.22fF
+C46 vgo3 gnd 0.48fF
+C47 vge2 c0 2.35fF
+C48 phi PP1 4.27fF
+C49 PP3 GG1 0.11fF
+C50 PP3 c0 0.11fF
+C51 vgo3 PP3 0.16fF
+C52 xb phi 1.93fF
+C53 mpc3 c0 0.58fF
+C54 mpc3 GG1 2.11fF
+C55 vgo3 mpc3 2.32fF
+C56 PP2 phi 0.11fF
+C57 mpp3 c0 2.65fF
+C58 mpp3 GG1 0.34fF
+C59 vgo3 mpp3 0.22fF
+C60 GG2 mpp2 0.11fF
+C61 nh3 h3 0.22fF
+C62 vge2 gnd 0.48fF
+C63 PP3 gnd 0.12fF
+C64 nh1 vgo1 1.31fF
+C65 phi h3 0.22fF
+C66 mpc3 gnd 0.36fF
+C67 mpp3 gnd 0.48fF
+C68 mpc3 PP3 0.11fF
+C69 nh0 c0 0.19fF
+C70 vgo1 PP1 0.22fF
+C71 xb vgo1 0.11fF
+C72 mpp3 PP3 0.11fF
+C73 nh2 h2 0.22fF
+C74 GG2 phi 0.11fF
+C75 mpp2 c0 0.21fF
+C76 mpc3 mpp3 0.22fF
+C77 vgo3 nh3 0.11fF
+C78 PP2 nh2 0.19fF
+C79 c0 h1 0.48fF
+C80 nh0 gnd 0.67fF
+C81 mpp3 vdd 0.00fF
+C82 phi GG1 0.22fF
+C83 phi c0 0.43fF
+C84 vgo3 phi 0.32fF
+C85 c0 vge0 0.11fF
+C86 mpp2 gnd 0.48fF
+C87 mpp2 vge2 0.32fF
+C88 h2 g0 0.22fF
+C89 nh3 gnd 0.46fF
+C90 h1 gnd 0.24fF
+C91 nh1 PP1 0.71fF
+C92 nh1 xb 1.64fF
+C93 nh3 PP3 0.21fF
+C94 PP1 GG3 0.11fF
+C95 mpc3 nh3 0.11fF
+C96 GG2 nh2 0.30fF
+C97 nh0 vdd 0.00fF
+C98 phi gnd 1.53fF
+C99 vge0 gnd 0.15fF
+C100 nh3 mpp3 1.96fF
+C101 PP2 g0 0.11fF
+C102 mpp2 vdd 0.00fF
+C103 phi vge2 0.43fF
+C104 PP3 phi 0.11fF
+C105 mpc3 phi 0.32fF
+C106 vgo1 GG1 0.11fF
+C107 vgo1 c0 1.57fF
+C108 mpp3 phi 0.43fF
+* C109 vdd h1 -0.00fF   (negative well-cap artifact removed)
+* C110 phi vdd -0.00fF   (negative well-cap artifact removed)
+C111 h3 PP1 0.22fF
+C112 vgo1 gnd 0.36fF
+C113 GG2 g0 0.11fF
+C114 nh0 phi 2.00fF
+C115 nh0 vge0 0.86fF
+C116 mpp2 phi 0.43fF
+C117 nh2 gnd 0.58fF
+C118 h0 gnd 0.24fF
+C119 nh2 vge2 0.11fF
+C120 nh1 c0 0.11fF
+C121 nh1 GG1 0.21fF
+C122 h2 c0 0.70fF
+C123 nh3 phi 0.54fF
+C124 GG3 GG1 0.11fF
+C125 c0 GG3 0.11fF
+C126 c0 g0 2.96fF
+C127 vgo3 GG3 0.16fF
+C128 phi h1 0.22fF
+C129 PP1 GG1 0.22fF
+C130 vgo3 PP1 0.22fF
+C131 xb c0 0.30fF
+C132 phi vge0 0.32fF
+C133 PP2 c0 0.11fF
+* C134 vdd h0 -0.00fF   (negative well-cap artifact removed)
+C135 vgo3 Gnd 0.73fF
+C136 g0 Gnd 0.65fF
+C137 PP1 Gnd 0.60fF
+C138 GG3 Gnd 0.65fF
+C139 GG2 Gnd 0.57fF
+C140 GG1 Gnd 0.68fF
+* C141 vge0 Gnd -1.70fF   (negative well-cap artifact removed)
+C142 c0 Gnd 0.59fF
+C143 xb Gnd 0.51fF
+C144 vgo1 Gnd 0.55fF
+C145 vge2 Gnd 0.70fF
+C146 mpp2 Gnd 0.51fF
+* C147 PP2 Gnd -0.36fF   (negative well-cap artifact removed)
+C148 h3 Gnd 0.62fF
+C149 nh1 Gnd 0.65fF
+C150 nh3 Gnd 0.85fF
+C151 nh2 Gnd 1.07fF
+C152 phi Gnd 0.57fF
+C153 mpp3 Gnd 0.60fF
+C154 PP3 Gnd 0.71fF
+C155 mpc3 Gnd 0.63fF
+C156 h1 Gnd 0.45fF
+C157 h2 Gnd 0.49fF
+C158 gnd Gnd 0.03fF
+C159 vdd Gnd 0.03fF
+C160 h0 Gnd 0.82fF
+C161 nh0 Gnd 1.07fF
+.ends
+
+.subckt inv_24_12 in out vdd gnd
+M1000 out in gnd Gnd CMOSN w=1.08u l=0.18u
++  ad=0.6804p pd=3.42u as=0.6804p ps=3.42u
+M1001 out in vdd vdd CMOSP w=2.16u l=0.18u
++  ad=1.3608p pd=5.58u as=1.3608p ps=5.58u
+C0 vdd in 0.08fF
+C1 in out 0.05fF
+C2 vdd out 0.03fF
+C3 out gnd 0.04fF
+C4 gnd Gnd 0.11fF
+C5 out Gnd 0.13fF
+C6 in Gnd 0.27fF
+* C7 vdd Gnd -0.97fF   (negative well-cap artifact removed)
+.ends
+
+.subckt cla4_top_post a0 a1 a2 a3 b0 b1 b2 b3 cin clk s0 s1 s2 s3 c4 q0 q1 q2 q3 qc vdd gnd
+Xtspc_9 cinn clk rc0b tspc_9/qb vdd gnd tspc_9/a_53_82# tspc_9/a_88_10# tspc_9/a_27_10#
++ tspc_9/a_96_10# tspc_cell
+Xinv_6_3_5 a3 a3n vdd gnd inv_6_3
+Xtspc_14 b1 clk rb1 tspc_14/qb vdd gnd tspc_14/a_53_82# tspc_14/a_88_10# tspc_14/a_27_10#
++ tspc_14/a_96_10# tspc_cell
+Xinv_6_3_6 a2 a2n vdd gnd inv_6_3
+Xtspc_15 b0 clk rb0 tspc_15/qb vdd gnd tspc_15/a_53_82# tspc_15/a_88_10# tspc_15/a_27_10#
++ tspc_15/a_96_10# tspc_cell
+Xtspc_16 a1n clk rab1 tspc_16/qb vdd gnd tspc_16/a_53_82# tspc_16/a_88_10# tspc_16/a_27_10#
++ tspc_16/a_96_10# tspc_cell
+Xinv_6_3_7 a1 a1n vdd gnd inv_6_3
+Xtspc_17 a0n clk rab0 tspc_17/qb vdd gnd tspc_17/a_53_82# tspc_17/a_88_10# tspc_17/a_27_10#
++ tspc_17/a_96_10# tspc_cell
+Xinv_6_3_8 a0 a0n vdd gnd inv_6_3
+Xtspc_18 s0 clk q0 tspc_18/qb vdd gnd tspc_18/a_53_82# tspc_18/a_88_10# tspc_18/a_27_10#
++ tspc_18/a_96_10# tspc_cell
+Xtspc_19 s1 clk q1 tspc_19/qb vdd gnd tspc_19/a_53_82# tspc_19/a_88_10# tspc_19/a_27_10#
++ tspc_19/a_96_10# tspc_cell
+Xpg_block_0 ra0 ra1 ra2 ra3 rab0 rab1 rab2 rab3 rb0 rb1 rb2 rb3 rbb0 rbb1 rbb2 rbb3
++ g0 GG1 GG2 GG3 PP1 PP2 PP3 p0 p1 p2 p3 pbs0 x1 x2 x3 tb3 vdd gnd pg_block_0/nand2_8_8_2/a
++ pg_block_0/pb1 pg_block_0/nab2 pg_block_0/aoi22_16_8_2/a_6_74# pg_block_0/nab3 pg_block_0/tb1
++ pg_block_0/tb0 pg_block_0/aoi22_16_8_1/a_6_74# pg_block_0/pb2 pg_block_0/tb2 pg_block_0/nand2_6_6_3/a_15_10#
++ pg_block_0/inv_8_4_2/in pg_block_0/aoi22_16_8_0/a_6_74# pg_block_0/pb3 pg_block_0/nor2_16_6_0/b
++ pg_block_0/aoi22_16_8_3/a_6_74# pg_block
+Xsum_block_0 rc0 rc0b p0 p1 p2 p3 pbs0 x1 x2 x3 h0 h1 h2 nh0 nh1 nh2 nh3 tb3 s0 s1
++ s2 s3 c4 vdd gnd sum_block_0/aoi22_24_18_0/a_39_10# sum_block_0/sumaoi_1/a_6_66#
++ sum_block_0/sumaoi_2/a_39_10# sum_block_0/sumaoi_0/a_6_66# sum_block_0/sumaoi_1/a_39_10#
++ sum_block_0/sumaoi_0/a_39_10# sum_block_0/aoi22_24_18_0/a_6_66# sum_block_0/sumaoi_2/a_6_66#
++ sum_block_0/pbs1 sum_block_0/pbs2 sum_block_0/nor2_16_4_0/a_15_74# sum_block_0/pbs3
++ sum_block
+Xcarry_block_0 rc0 phi g0 GG1 GG2 GG3 PP1 PP2 PP3 nh0 nh1 nh2 nh3 h0 h1 h2 vdd gnd
++ carry_block_0/vgo1 carry_block
+Xinv_24_12_0 clk phi vdd gnd inv_24_12
+Xinv_24_12_1 clk phi vdd gnd inv_24_12
+Xtspc_0 cin clk rc0 tspc_0/qb vdd gnd tspc_0/a_53_82# tspc_0/a_88_10# tspc_0/a_27_10#
++ tspc_0/a_96_10# tspc_cell
+Xtspc_1 a3 clk ra3 tspc_1/qb vdd gnd tspc_1/a_53_82# tspc_1/a_88_10# tspc_1/a_27_10#
++ tspc_1/a_96_10# tspc_cell
+Xtspc_2 b3n clk rbb3 tspc_2/qb vdd gnd tspc_2/a_53_82# tspc_2/a_88_10# tspc_2/a_27_10#
++ tspc_2/a_96_10# tspc_cell
+Xtspc_3 a2 clk ra2 tspc_3/qb vdd gnd tspc_3/a_53_82# tspc_3/a_88_10# tspc_3/a_27_10#
++ tspc_3/a_96_10# tspc_cell
+Xinv_6_3_0 b3 b3n vdd gnd inv_6_3
+Xtspc_4 b2n clk rbb2 tspc_4/qb vdd gnd tspc_4/a_53_82# tspc_4/a_88_10# tspc_4/a_27_10#
++ tspc_4/a_96_10# tspc_cell
+Xtspc_20 s2 clk q2 tspc_20/qb vdd gnd tspc_20/a_53_82# tspc_20/a_88_10# tspc_20/a_27_10#
++ tspc_20/a_96_10# tspc_cell
+Xtspc_10 b3 clk rb3 tspc_10/qb vdd gnd tspc_10/a_53_82# tspc_10/a_88_10# tspc_10/a_27_10#
++ tspc_10/a_96_10# tspc_cell
+Xinv_6_3_1 b2 b2n vdd gnd inv_6_3
+Xtspc_5 a1 clk ra1 tspc_5/qb vdd gnd tspc_5/a_53_82# tspc_5/a_88_10# tspc_5/a_27_10#
++ tspc_5/a_96_10# tspc_cell
+Xinv_6_3_2 b1 b1n vdd gnd inv_6_3
+Xtspc_21 s3 clk q3 tspc_21/qb vdd gnd tspc_21/a_53_82# tspc_21/a_88_10# tspc_21/a_27_10#
++ tspc_21/a_96_10# tspc_cell
+Xtspc_11 a3n clk rab3 tspc_11/qb vdd gnd tspc_11/a_53_82# tspc_11/a_88_10# tspc_11/a_27_10#
++ tspc_11/a_96_10# tspc_cell
+Xtspc_12 b2 clk rb2 tspc_12/qb vdd gnd tspc_12/a_53_82# tspc_12/a_88_10# tspc_12/a_27_10#
++ tspc_12/a_96_10# tspc_cell
+Xtspc_6 a0 clk ra0 tspc_6/qb vdd gnd tspc_6/a_53_82# tspc_6/a_88_10# tspc_6/a_27_10#
++ tspc_6/a_96_10# tspc_cell
+Xinv_6_3_3 b0 b0n vdd gnd inv_6_3
+Xtspc_22 c4 clk qc tspc_22/qb vdd gnd tspc_22/a_53_82# tspc_22/a_88_10# tspc_22/a_27_10#
++ tspc_22/a_96_10# tspc_cell
+Xinv_6_3_4 cin cinn vdd gnd inv_6_3
+Xtspc_13 a2n clk rab2 tspc_13/qb vdd gnd tspc_13/a_53_82# tspc_13/a_88_10# tspc_13/a_27_10#
++ tspc_13/a_96_10# tspc_cell
+Xtspc_7 b1n clk rbb1 tspc_7/qb vdd gnd tspc_7/a_53_82# tspc_7/a_88_10# tspc_7/a_27_10#
++ tspc_7/a_96_10# tspc_cell
+Xtspc_8 b0n clk rbb0 tspc_8/qb vdd gnd tspc_8/a_53_82# tspc_8/a_88_10# tspc_8/a_27_10#
++ tspc_8/a_96_10# tspc_cell
+C0 a1n rab1 0.20fF
+C1 p2 GG2 0.11fF
+C2 p2 PP2 0.11fF
+C3 b1 b2 0.11fF
+C4 nh2 g0 0.11fF
+C5 clk q3 0.11fF
+C6 p0 rc0b 0.11fF
+C7 b0 gnd 0.44fF
+C8 b2 cin 0.11fF
+C9 nh2 x1 0.11fF
+C10 rc0b nh1 0.11fF
+C11 b1 rbb3 0.07fF
+C12 a0 rc0 0.07fF
+C13 rc0 g0 0.07fF
+C14 clk q2 0.22fF
+C15 x3 nh2 0.11fF
+C16 p2 PP3 0.22fF
+C17 clk cinn 0.55fF
+C18 rbb0 vdd 0.07fF
+C19 nh0 GG3 0.11fF
+C20 sum_block_0/sumaoi_2/a_39_10# s3 0.00fF
+C21 clk gnd 3.44fF
+C22 a1 a2 0.22fF
+C23 a3 rc0b 0.11fF
+C24 rb0 rbb0 0.09fF
+C25 rbb2 rb2 0.21fF
+C26 ra3 rb2 0.03fF
+C27 GG1 h1 0.11fF
+C28 vdd b3n 0.07fF
+C29 a2 rbb2 0.07fF
+C30 a2 ra3 0.07fF
+C31 rab1 rbb0 0.07fF
+C32 rb1 GG1 0.11fF
+C33 h1 PP1 0.11fF
+C34 ra2 GG3 0.11fF
+C35 tb3 rc0 0.07fF
+C36 a2 rb1 0.11fF
+C37 s3 s0 0.07fF
+C38 b1 rbb1 0.18fF
+C39 PP3 nh1 0.11fF
+C40 h2 GG3 0.11fF
+C41 s1 sum_block_0/sumaoi_0/a_6_66# 0.09fF
+C42 tspc_14/a_88_10# rbb0 0.00fF
+C43 rbb1 b1n 0.20fF
+C44 pg_block_0/tb2 g0 0.91fF
+C45 b0 rc0 0.07fF
+C46 pg_block_0/pb3 rbb2 0.14fF
+C47 p2 pbs0 0.11fF
+C48 pg_block_0/aoi22_16_8_2/a_6_74# rbb1 0.14fF
+C49 rbb3 rc0b 0.07fF
+C50 p1 nh0 0.11fF
+C51 rab3 g0 0.10fF
+C52 x3 pg_block_0/tb2 0.11fF
+C53 rb3 ra2 0.03fF
+C54 pg_block_0/tb0 p0 0.11fF
+C55 pg_block_0/nand2_6_6_3/a_15_10# ra0 0.00fF
+C56 a1 gnd 0.44fF
+C57 rab2 ra1 0.07fF
+C58 a0n vdd 0.07fF
+C59 clk rc0 0.28fF
+C60 x2 h1 0.11fF
+C61 rab2 vdd 0.19fF
+C62 ra0 tspc_13/a_53_82# 0.09fF
+C63 vdd b2n 0.07fF
+C64 b1 b3 0.11fF
+C65 h0 rc0b 0.07fF
+C66 gnd rbb2 0.24fF
+C67 rb0 rab2 0.11fF
+C68 gnd ra3 0.27fF
+C69 b3 cin 2.74fF
+C70 p0 pbs0 1.30fF
+* C71 tspc_19/qb vdd -0.00fF   (negative well-cap artifact removed)
+C72 ra1 g0 0.10fF
+C73 a0 ra1 0.07fF
+C74 phi vdd 0.00fF
+C75 h2 p1 0.11fF
+C76 pbs0 nh1 0.11fF
+C77 GG1 PP1 0.11fF
+C78 a0 vdd 0.21fF
+C79 p3 GG3 0.11fF
+C80 gnd rb1 0.26fF
+C81 nh3 nh0 0.11fF
+C82 pg_block_0/pb2 rbb1 0.03fF
+C83 rab2 rab1 0.06fF
+C84 clk c4 2.16fF
+C85 s2 sum_block_0/sumaoi_1/a_6_66# 0.09fF
+C86 h0 GG2 0.11fF
+C87 PP2 h0 0.11fF
+C88 pg_block_0/pb3 rb2 0.03fF
+C89 p2 g0 0.11fF
+C90 pg_block_0/aoi22_16_8_1/a_6_74# rab2 0.16fF
+C91 nh3 h2 0.11fF
+C92 pg_block_0/nab2 rab2 0.03fF
+C93 b1 ra0 0.07fF
+C94 nh2 h1 0.22fF
+C95 p2 x1 0.11fF
+C96 h0 PP3 0.11fF
+C97 x2 GG1 1.96fF
+C98 a1 rc0 0.07fF
+C99 b0 ra1 0.07fF
+C100 gnd rb2 0.26fF
+C101 b0 vdd 0.21fF
+C102 p2 x3 0.11fF
+C103 p1 p3 0.11fF
+C104 b3 rc0b 0.11fF
+C105 clk rab3 0.11fF
+C106 h1 rc0 6.91fF
+C107 a2 gnd 0.39fF
+C108 x2 PP1 0.11fF
+C109 ra3 rc0 0.36fF
+C110 b0 rb0 0.11fF
+C111 rc0b GG3 0.18fF
+C112 rbb3 b3n 0.41fF
+C113 q2 q3 5.10fF
+C114 clk s2 0.49fF
+C115 p2 tb3 0.11fF
+C116 b0 rab1 0.11fF
+C117 nh1 x1 0.11fF
+C118 sum_block_0/aoi22_24_18_0/a_39_10# s0 0.01fF
+C119 rab0 pg_block_0/nor2_16_6_0/b 0.02fF
+C120 pg_block_0/pb1 PP1 0.11fF
+C121 clk ra1 0.18fF
+C122 q3 gnd 0.22fF
+C123 clk vdd 0.37fF
+C124 p0 x3 0.11fF
+C125 GG3 GG2 0.11fF
+C126 nh3 p3 0.11fF
+C127 PP2 GG3 4.59fF
+C128 clk rb0 0.22fF
+C129 pbs0 h0 0.11fF
+C130 a0 a3 0.11fF
+C131 pg_block_0/pb2 ra0 0.14fF
+C132 rb3 rc0b 0.20fF
+C133 q2 gnd 0.27fF
+C134 nh2 GG1 0.11fF
+C135 clk rab1 6.70fF
+C136 tb3 p0 0.11fF
+C137 rbb1 rbb0 2.33fF
+C138 rab2 b2 0.12fF
+C139 nh2 PP1 0.11fF
+C140 gnd cinn 0.24fF
+C141 PP3 GG3 2.84fF
+C142 GG1 rc0 0.11fF
+C143 a2 rc0 0.07fF
+C144 a0 b2 0.11fF
+C145 rab3 ra3 0.03fF
+C146 rc0 PP1 0.22fF
+C147 nh0 s1 0.03fF
+C148 h2 nh0 0.11fF
+C149 rbb3 g0 0.10fF
+C150 a0 rbb3 0.07fF
+C151 a1 ra1 0.18fF
+C152 a1 vdd 0.21fF
+C153 nh3 rc0b 0.11fF
+C154 pg_block_0/pb3 rc0 0.05fF
+C155 b0 a3 0.11fF
+C156 rbb2 vdd 0.20fF
+C157 vdd ra3 0.26fF
+C158 rb1 ra1 0.03fF
+C159 nh2 x2 0.11fF
+C160 q0 clk 7.17fF
+C161 rb1 vdd 0.20fF
+C162 h0 g0 0.11fF
+C163 a1 rab1 0.11fF
+C164 pg_block_0/tb2 rb2 0.34fF
+C165 clk s3 0.49fF
+C166 rb1 rb0 2.30fF
+C167 q3 c4 0.11fF
+C168 rab2 rbb1 0.07fF
+C169 h0 x1 0.29fF
+C170 tspc_11/a_53_82# ra2 0.52fF
+C171 b0 b2 0.11fF
+C172 gnd rc0 3.65fF
+C173 clk a3 0.81fF
+C174 rb1 rab1 1.86fF
+C175 rab3 rb2 0.54fF
+C176 p2 h1 0.11fF
+C177 a0 rbb1 0.18fF
+C178 q2 c4 0.11fF
+C179 tspc_14/a_96_10# rab0 0.13fF
+C180 b0 rbb3 0.07fF
+* C181 rbb0 ra0 -0.01fF   (negative well-cap artifact removed)
+C182 nh3 PP3 0.11fF
+C183 pg_block_0/aoi22_16_8_1/a_6_74# rbb2 0.14fF
+C184 pg_block_0/nab2 rbb2 0.03fF
+C185 pg_block_0/tb0 p1 0.11fF
+C186 gnd c4 0.21fF
+C187 b1 ra2 0.07fF
+C188 clk b2 0.86fF
+C189 GG1 ra1 0.11fF
+C190 pg_block_0/nab2 rb1 0.03fF
+C191 vdd rb2 0.25fF
+C192 a2 ra1 0.07fF
+C193 p0 h1 0.11fF
+C194 rab3 pg_block_0/pb3 0.02fF
+C195 p1 pbs0 1.44fF
+C196 h2 p3 0.11fF
+C197 a2 vdd 0.21fF
+C198 rb0 tspc_13/a_96_10# 0.55fF
+C199 clk rbb3 0.18fF
+C200 h1 nh1 0.37fF
+C201 vdd tspc_13/qb 0.00fF
+C202 pg_block_0/nab3 GG3 0.11fF
+C203 a0 b3 0.11fF
+C204 nh2 rc0 0.22fF
+C205 GG3 g0 0.11fF
+C206 clk a2n 0.33fF
+C207 b0 rbb1 0.07fF
+C208 a1 a3 0.11fF
+C209 q3 vdd 0.15fF
+C210 p2 GG1 2.70fF
+C211 gnd rab3 0.23fF
+C212 a3 ra3 0.07fF
+C213 nh3 pbs0 0.11fF
+C214 nh0 rc0b 6.67fF
+C215 x3 GG3 0.11fF
+C216 p2 PP1 6.30fF
+C217 q2 vdd 0.15fF
+C218 gnd s2 0.30fF
+C219 rab2 ra0 0.07fF
+C220 b1 cin 0.11fF
+C221 clk rbb1 0.28fF
+C222 a1 b2 0.11fF
+C223 rb3 g0 0.10fF
+C224 ra2 rc0b 0.10fF
+C225 vdd cinn 0.07fF
+C226 gnd ra1 1.64fF
+C227 nh0 GG2 0.11fF
+C228 tb3 GG3 0.11fF
+C229 gnd vdd 1.53fF
+C230 a0 ra0 0.18fF
+C231 rbb2 b2 0.18fF
+C232 PP2 nh0 0.11fF
+C233 b2 ra3 0.07fF
+C234 h2 rc0b 0.07fF
+C235 b0 b3 0.11fF
+C236 a1 rbb3 0.07fF
+C237 GG1 nh1 0.11fF
+C238 gnd rb0 0.26fF
+C239 rbb3 ra3 0.03fF
+C240 nh1 PP1 0.24fF
+C241 p1 x1 1.44fF
+C242 gnd rab1 0.29fF
+C243 nh0 PP3 0.11fF
+C244 q3 qc 3.30fF
+C245 h2 GG2 0.11fF
+C246 s1 s0 10.50fF
+C247 p2 x2 0.22fF
+C248 p1 x3 0.11fF
+C249 h2 PP2 0.11fF
+C250 clk b3 0.69fF
+C251 rab1 pg_block_0/pb1 0.02fF
+C252 rab3 rc0 0.07fF
+C253 rb3 tb3 0.34fF
+C254 a2n rb1 0.20fF
+C255 a2 a3 0.11fF
+C256 h0 h1 0.11fF
+C257 tb3 p1 0.11fF
+C258 ra0 tspc_13/a_88_10# 0.01fF
+C259 nh3 x1 0.11fF
+C260 pg_block_0/nand2_8_8_2/a GG1 0.11fF
+C261 h2 PP3 0.11fF
+C262 a1 rbb1 0.07fF
+C263 b0 ra0 0.07fF
+C264 p3 rc0b 0.07fF
+C265 p0 x2 1.92fF
+C266 gnd qc 1.99fF
+C267 b2 rb2 0.11fF
+C268 nh3 x3 0.11fF
+C269 x2 nh1 0.11fF
+C270 vdd rc0 0.21fF
+C271 a2 b2 11.75fF
+C272 q2 s3 0.11fF
+C273 tspc_14/a_53_82# rbb0 0.05fF
+C274 rb1 rbb1 0.10fF
+C275 s2 c4 0.07fF
+C276 a1n rab0 0.22fF
+C277 nh0 pbs0 0.11fF
+C278 q0 gnd 0.27fF
+C279 p0 pg_block_0/pb1 0.11fF
+C280 tspc_14/a_96_10# rbb0 0.00fF
+C281 p3 GG2 6.04fF
+C282 a2 rbb3 0.07fF
+C283 p2 nh2 0.11fF
+C284 PP2 p3 0.11fF
+C285 nh3 tb3 0.11fF
+C286 gnd s3 0.30fF
+C287 clk ra0 0.25fF
+C288 vdd c4 0.21fF
+C289 a1 b3 0.11fF
+C290 a3 gnd 0.27fF
+C291 GG1 h0 0.11fF
+C292 ra3 b3 0.07fF
+C293 h2 pbs0 0.11fF
+C294 p3 PP3 0.11fF
+C295 h0 PP1 0.11fF
+C296 h1 GG3 0.11fF
+C297 p0 nh2 0.11fF
+C298 nh2 nh1 8.86fF
+C299 q1 clk 0.32fF
+C300 rbb1 tspc_13/a_96_10# 0.13fF
+C301 gnd b2 0.44fF
+C302 p0 rc0 0.11fF
+C303 pg_block_0/tb0 rab0 0.14fF
+C304 nh1 rc0 0.15fF
+C305 nh2 s3 0.03fF
+C306 rab3 vdd 0.19fF
+C307 gnd rbb3 0.24fF
+C308 clk a3n 0.33fF
+C309 rc0b GG2 0.07fF
+C310 b1 rbb0 0.18fF
+C311 PP2 rc0b 0.07fF
+C312 a1 ra0 0.07fF
+C313 nh0 g0 0.11fF
+C314 s2 vdd 0.30fF
+C315 rc0b s0 0.04fF
+C316 rb3 ra3 0.03fF
+C317 a2n gnd 0.24fF
+C318 rab2 ra2 0.03fF
+C319 nh0 x1 0.11fF
+C320 vdd ra1 0.24fF
+C321 p3 pbs0 0.11fF
+C322 a3 rc0 0.18fF
+C323 p1 h1 0.11fF
+C324 rb0 ra1 0.03fF
+C325 rb1 ra0 0.21fF
+C326 q0 c4 0.11fF
+C327 rb0 vdd 0.25fF
+C328 ra2 g0 0.10fF
+C329 PP3 rc0b 0.11fF
+C330 a0 ra2 0.07fF
+C331 rb2 tspc_11/a_88_10# 0.01fF
+C332 a2 b3 0.11fF
+C333 rb2 GG3 0.11fF
+C334 GG1 GG3 0.11fF
+C335 s3 c4 6.19fF
+C336 pg_block_0/tb1 PP3 0.11fF
+C337 rab1 vdd 0.24fF
+C338 GG3 PP1 0.11fF
+C339 h2 x1 0.11fF
+C340 gnd rbb1 0.29fF
+C341 rb0 rab1 0.10fF
+C342 b2 rc0 0.07fF
+C343 PP3 GG2 0.11fF
+C344 PP2 PP3 0.11fF
+C345 h2 x3 0.11fF
+C346 nh3 h1 0.11fF
+C347 a0n rab0 0.22fF
+C348 rbb3 rc0 1.02fF
+C349 pg_block_0/pb3 GG3 0.11fF
+C350 pg_block_0/nab2 ra1 0.03fF
+C351 rb3 rb2 0.03fF
+C352 nh2 h0 0.11fF
+C353 a0 rab0 0.11fF
+C354 s2 nh1 0.03fF
+C355 vdd qc 0.15fF
+C356 b0 ra2 0.07fF
+C357 b1 a0 0.22fF
+C358 q0 s2 0.11fF
+C359 gnd b3 0.44fF
+C360 h0 rc0 0.07fF
+C361 p3 g0 0.11fF
+C362 a0 cin 0.11fF
+C363 a3 rab3 0.11fF
+C364 x2 GG3 0.22fF
+C365 s2 s3 6.60fF
+C366 pg_block_0/tb0 PP2 0.11fF
+C367 rbb3 tspc_10/qb 0.51fF
+C368 p3 x1 0.11fF
+C369 q0 vdd 0.15fF
+C370 vdd s3 0.30fF
+C371 x3 p3 0.22fF
+C372 clk ra2 0.27fF
+C373 clk s1 0.49fF
+C374 nh3 GG1 0.11fF
+C375 p2 p0 0.11fF
+C376 a3 vdd 0.21fF
+C377 p2 nh1 0.11fF
+C378 b0 rab0 0.11fF
+C379 tb3 p3 11.88fF
+C380 rab2 pg_block_0/pb2 0.02fF
+C381 rb3 gnd 0.31fF
+C382 b1 b0 18.33fF
+C383 gnd ra0 1.86fF
+C384 p1 x2 0.11fF
+C385 b0 cin 0.11fF
+C386 nh2 GG3 0.11fF
+* C387 vdd tspc_20/qb -0.00fF   (negative well-cap artifact removed)
+C388 b2 vdd 0.21fF
+C389 rc0b g0 0.07fF
+C390 b3 rc0 0.11fF
+C391 p0 nh1 0.11fF
+C392 pg_block_0/tb0 rbb0 0.02fF
+C393 clk rab0 0.32fF
+C394 GG3 rc0 0.11fF
+C395 rbb3 vdd 0.18fF
+C396 q1 q2 7.00fF
+C397 nh0 h1 0.11fF
+C398 b1 clk 1.29fF
+C399 pg_block_0/tb0 pbs0 0.11fF
+C400 x3 rc0b 0.07fF
+C401 clk b1n 0.31fF
+C402 a1 ra2 0.07fF
+C403 a2n vdd 0.07fF
+C404 GG2 g0 0.11fF
+C405 clk cin 0.75fF
+C406 q1 gnd 0.27fF
+C407 nh3 x2 0.11fF
+C408 rbb2 ra2 0.32fF
+C409 ra3 ra2 0.03fF
+C410 q0 s3 0.11fF
+C411 h2 h1 8.59fF
+C412 tb3 rc0b 0.07fF
+C413 a3n gnd 0.24fF
+C414 x3 GG2 5.51fF
+C415 p1 nh2 0.11fF
+C416 x3 PP2 8.49fF
+C417 rb3 rc0 0.05fF
+C418 PP3 g0 0.11fF
+C419 rbb1 ra1 0.03fF
+C420 rbb1 vdd 0.24fF
+C421 tb3 GG2 0.11fF
+C422 rb0 rbb1 0.10fF
+C423 tb3 PP2 0.11fF
+C424 a1 rab0 0.11fF
+C425 sum_block_0/pbs1 s1 0.03fF
+C426 x3 PP3 0.11fF
+C427 nh0 GG1 0.11fF
+C428 sum_block_0/nor2_16_4_0/a_15_74# c4 0.01fF
+C429 a1 b1 0.22fF
+C430 nh3 nh2 0.11fF
+C431 nh0 PP1 0.11fF
+C432 a1 cin 0.11fF
+C433 clk rc0b 6.77fF
+C434 b1 rbb2 0.07fF
+C435 rb1 rab0 0.12fF
+C436 b1 ra3 0.07fF
+C437 tb3 PP3 0.11fF
+C438 ra2 rb2 0.03fF
+C439 a0 rbb0 0.07fF
+C440 a3 b2 8.37fF
+* C441 vdd tspc_21/qb -0.00fF   (negative well-cap artifact removed)
+C442 nh3 rc0 0.22fF
+C443 a2 ra2 0.18fF
+C444 b1 rb1 0.11fF
+C445 pg_block_0/tb0 x1 0.11fF
+C446 vdd b3 0.21fF
+C447 h2 GG1 0.11fF
+C448 p0 h0 0.11fF
+C449 h0 nh1 0.11fF
+C450 a3 rbb3 0.07fF
+C451 h2 PP1 0.11fF
+C452 q1 c4 0.11fF
+C453 tspc_11/a_53_82# rb2 0.09fF
+C454 clk s0 0.49fF
+C455 rb3 rab3 0.03fF
+C456 a1n clk 0.34fF
+C457 pg_block_0/pb3 ra2 0.03fF
+C458 x3 pbs0 0.11fF
+* C459 tspc_18/qb vdd -0.00fF   (negative well-cap artifact removed)
+C460 clk b0n 0.31fF
+C461 rbb3 b2 0.07fF
+C462 p2 GG3 0.22fF
+C463 tb3 pbs0 0.11fF
+C464 b0 rbb0 0.18fF
+C465 rb3 vdd 0.25fF
+C466 ra1 ra0 0.14fF
+C467 vdd ra0 0.24fF
+C468 p3 GG1 0.11fF
+C469 rbb2 rc0b 0.43fF
+C470 h1 rc0b 0.07fF
+C471 a2 b1 14.54fF
+C472 ra3 rc0b 0.07fF
+C473 gnd ra2 1.68fF
+C474 gnd s1 0.30fF
+C475 rb1 pg_block_0/pb2 0.03fF
+C476 rb0 ra0 0.52fF
+C477 h2 x2 0.11fF
+C478 a2 cin 0.11fF
+C479 rab2 g0 0.10fF
+C480 pg_block_0/nab3 g0 0.49fF
+C481 p3 PP1 0.11fF
+C482 pg_block_0/tb1 rb1 0.34fF
+C483 rab1 ra0 0.03fF
+C484 q1 s2 0.11fF
+C485 GG3 nh1 0.11fF
+C486 pg_block_0/aoi22_16_8_3/a_6_74# rab0 0.16fF
+C487 clk rbb0 0.34fF
+C488 a3n rab3 0.20fF
+C489 nh2 nh0 11.56fF
+C490 q1 vdd 0.15fF
+C491 clk b3n 0.34fF
+C492 p2 p1 0.11fF
+C493 sum_block_0/aoi22_24_18_0/a_6_66# s0 0.09fF
+C494 x3 g0 0.11fF
+C495 a3 b3 7.60fF
+C496 nh0 rc0 0.22fF
+C497 x3 x1 0.11fF
+C498 gnd rab0 4.92fF
+C499 h1 PP3 0.11fF
+C500 a3n vdd 0.07fF
+C501 pg_block_0/pb2 GG1 0.11fF
+C502 p3 x2 0.11fF
+C503 b1 gnd 0.44fF
+C504 tb3 g0 8.78fF
+C505 h2 nh2 0.38fF
+C506 rb2 rc0b 1.17fF
+C507 GG1 rc0b 0.11fF
+C508 gnd b1n 0.40fF
+C509 gnd cin 0.44fF
+C510 pg_block_0/pb1 rab0 0.14fF
+C511 tb3 x1 0.11fF
+C512 rc0b PP1 0.11fF
+C513 b2 b3 0.11fF
+C514 p2 nh3 0.11fF
+C515 a0 b0 0.22fF
+C516 h2 rc0 0.18fF
+C517 p1 nh1 0.11fF
+C518 tb3 x3 0.11fF
+C519 a1 rbb0 0.07fF
+C520 ra2 tspc_11/a_27_10# 0.11fF
+C521 rbb3 b3 0.18fF
+C522 PP2 GG1 0.11fF
+C523 clk a0n 0.55fF
+C524 clk rab2 5.20fF
+C525 clk b2n 0.31fF
+C526 s1 c4 0.07fF
+C527 pg_block_0/pb3 rc0b 0.03fF
+C528 s2 sum_block_0/pbs2 0.03fF
+C529 rb1 rbb0 0.07fF
+C530 clk phi 0.31fF
+C531 tspc_10/a_96_10# ra3 0.11fF
+C532 nh3 p0 0.11fF
+C533 clk a0 24.61fF
+C534 pbs0 h1 0.11fF
+C535 nh3 nh1 6.45fF
+C536 ra0 pg_block_0/inv_8_4_2/in 0.38fF
+C537 q1 q0 9.10fF
+C538 GG1 PP3 0.18fF
+C539 nh2 p3 0.11fF
+C540 pg_block_0/tb2 ra2 0.14fF
+C541 h0 GG3 0.11fF
+C542 q1 s3 0.11fF
+C543 s2 sum_block_0/sumaoi_1/a_39_10# 0.00fF
+C544 b1 rc0 0.07fF
+C545 PP3 PP1 3.18fF
+C546 gnd rc0b 0.23fF
+C547 pg_block_0/tb1 x2 0.11fF
+C548 carry_block_0/vgo1 PP1 0.11fF
+C549 p3 rc0 0.96fF
+C550 rb3 rbb3 0.03fF
+C551 rab3 ra2 0.07fF
+C552 x2 GG2 0.11fF
+C553 PP2 x2 0.11fF
+C554 s2 s1 8.40fF
+C555 gnd s0 0.30fF
+C556 a1n gnd 0.24fF
+C557 clk b0 1.41fF
+C558 rbb2 b2n 0.20fF
+C559 pg_block_0/tb0 PP1 0.11fF
+C560 pg_block_0/aoi22_16_8_0/a_6_74# rab3 0.16fF
+C561 a1 a0 21.11fF
+C562 vdd ra2 0.22fF
+C563 vdd s1 0.30fF
+C564 PP2 pg_block_0/pb1 0.11fF
+C565 p1 h0 0.11fF
+C566 rb1 rab2 2.35fF
+C567 x2 PP3 0.22fF
+C568 rbb2 g0 0.10fF
+C569 a0 rbb2 0.07fF
+C570 gnd b0n 0.40fF
+C571 nh2 rc0b 0.11fF
+C572 ra3 g0 0.10fF
+C573 a0 ra3 0.07fF
+C574 rb1 g0 0.10fF
+C575 h1 x1 0.11fF
+C576 rbb1 ra0 1.80fF
+C577 rc0b rc0 6.88fF
+C578 pg_block_0/aoi22_16_8_3/a_6_74# rbb0 0.05fF
+C579 nh2 GG2 0.11fF
+C580 PP2 nh2 0.11fF
+C581 nh3 h0 0.11fF
+C582 p2 h2 0.11fF
+C583 p0 nh0 0.11fF
+C584 rab0 vdd 0.23fF
+C585 rc0 GG2 0.11fF
+C586 nh0 nh1 0.11fF
+C587 gnd rbb0 0.08fF
+C588 PP2 rc0 0.11fF
+C589 b1 ra1 0.07fF
+C590 a1 b0 20.61fF
+C591 rb0 rab0 2.56fF
+C592 rab2 rb2 0.21fF
+C593 sum_block_0/sumaoi_0/a_39_10# s1 0.00fF
+C594 b1 vdd 0.21fF
+C595 x2 pbs0 0.11fF
+C596 vdd b1n 0.07fF
+C597 nh2 PP3 0.11fF
+C598 gnd b3n 0.24fF
+C599 a2 rab2 0.11fF
+C600 b0 rbb2 0.07fF
+C601 vdd cin 0.21fF
+C602 b0 ra3 0.07fF
+C603 b1 rb0 0.11fF
+C604 rab1 rab0 0.11fF
+C605 pg_block_0/pb1 rbb0 0.02fF
+C606 rb2 g0 0.10fF
+C607 GG1 g0 0.11fF
+C608 p0 h2 0.11fF
+C609 a2 a0 0.11fF
+C610 PP3 rc0 0.11fF
+C611 b1 rab1 0.11fF
+C612 s0 c4 0.07fF
+C613 pg_block_0/pb1 pbs0 0.11fF
+C614 q0 s1 0.11fF
+C615 a1 clk 1.58fF
+C616 s1 s3 0.07fF
+C617 pg_block_0/pb3 rab2 0.14fF
+C618 x3 GG1 0.11fF
+C619 clk rbb2 0.18fF
+C620 p2 p3 0.11fF
+C621 pg_block_0/aoi22_16_8_2/a_6_74# rab1 0.16fF
+C622 rab3 rc0b 2.64fF
+C623 clk ra3 0.07fF
+C624 sum_block_0/sumaoi_2/a_6_66# s3 0.09fF
+C625 x3 PP1 0.11fF
+C626 clk rb1 0.22fF
+C627 tb3 GG1 0.11fF
+C628 nh3 GG3 0.11fF
+C629 pg_block_0/pb2 ra1 0.03fF
+C630 nh2 pbs0 0.11fF
+C631 a0n gnd 0.24fF
+C632 gnd rab2 0.23fF
+C633 tb3 PP1 0.11fF
+C634 gnd b2n 0.40fF
+C635 rb0 pg_block_0/pb2 0.03fF
+C636 vdd rc0b 0.26fF
+C637 pg_block_0/tb1 ra1 0.14fF
+C638 p0 p3 0.11fF
+C639 b2 ra2 0.07fF
+C640 b3n rc0 0.22fF
+C641 x2 g0 0.11fF
+C642 a2 b0 0.11fF
+C643 gnd phi 0.24fF
+C644 a0 gnd 0.44fF
+C645 pg_block_0/pb2 rab1 0.03fF
+C646 x2 x1 0.11fF
+C647 s2 s0 0.07fF
+C648 nh0 h0 0.39fF
+C649 x3 x2 0.11fF
+C650 clk rb2 0.17fF
+C651 a1 rbb2 0.07fF
+C652 b1 a3 0.11fF
+C653 vdd s0 9.04fF
+C654 a1 ra3 0.07fF
+C655 rb0 PP2 0.11fF
+C656 a1n vdd 0.07fF
+C657 a3 cin 0.11fF
+C658 a2 clk 1.16fF
+C659 p2 pg_block_0/tb1 0.11fF
+C660 nh3 p1 0.11fF
+C661 pg_block_0/aoi22_16_8_0/a_6_74# rbb3 0.14fF
+C662 sum_block_0/pbs3 s3 0.03fF
+C663 tb3 x2 0.11fF
+C664 h2 h0 11.01fF
+C665 pg_block_0/nab2 rc0b 0.03fF
+C666 vdd b0n 0.07fF
+C667 cinn Gnd 0.70fF
+C668 cin Gnd 0.03fF
+C669 qc Gnd 1.23fF
+C670 b0n Gnd 1.08fF
+C671 b2 Gnd 0.03fF
+* C672 q3 Gnd -0.62fF   (negative well-cap artifact removed)
+C673 b1n Gnd 1.43fF
+C674 b2n Gnd 1.49fF
+* C675 b3 Gnd -5.02fF   (negative well-cap artifact removed)
+C676 q2 Gnd 1.65fF
+C677 b3n Gnd 1.67fF
+* C678 g0 Gnd -6.71fF   (negative well-cap artifact removed)
+C679 PP1 Gnd 0.47fF
+C680 GG3 Gnd 0.44fF
+C681 GG2 Gnd 0.14fF
+C682 GG1 Gnd 0.13fF
+C683 rc0 Gnd 1.22fF
+C684 PP2 Gnd 0.34fF
+* C685 nh1 Gnd -3.95fF   (negative well-cap artifact removed)
+C686 nh3 Gnd 0.97fF
+C687 nh2 Gnd 0.25fF
+C688 phi Gnd 0.62fF
+C689 PP3 Gnd 0.24fF
+C690 h1 Gnd 0.37fF
+* C691 h2 Gnd -7.08fF   (negative well-cap artifact removed)
+C692 gnd Gnd 63.59fF
+C693 vdd Gnd 355.29fF
+C694 h0 Gnd 0.61fF
+C695 nh0 Gnd 0.16fF
+* C696 c4 Gnd -3.61fF   (negative well-cap artifact removed)
+* C697 s0 Gnd -5.28fF   (negative well-cap artifact removed)
+C698 pbs0 Gnd 0.13fF
+* C699 rc0b Gnd -6.44fF   (negative well-cap artifact removed)
+C700 s3 Gnd 0.41fF
+C701 x3 Gnd 0.47fF
+* C702 s2 Gnd -3.84fF   (negative well-cap artifact removed)
+C703 x2 Gnd 0.13fF
+* C704 s1 Gnd -5.16fF   (negative well-cap artifact removed)
+C705 x1 Gnd 0.13fF
+C706 ra0 Gnd 0.40fF
+C707 ra1 Gnd 0.40fF
+* C708 rb2 Gnd -2.10fF   (negative well-cap artifact removed)
+C709 ra2 Gnd 0.13fF
+C710 ra3 Gnd 1.27fF
+C711 p3 Gnd 0.31fF
+C712 rab0 Gnd 0.41fF
+* C713 rbb0 Gnd -2.92fF   (negative well-cap artifact removed)
+C714 rab1 Gnd 0.15fF
+C715 rbb1 Gnd 0.30fF
+C716 rab2 Gnd 0.14fF
+C717 rbb2 Gnd 0.27fF
+C718 rab3 Gnd 0.14fF
+C719 rbb3 Gnd 0.17fF
+* C720 rb0 Gnd -2.48fF   (negative well-cap artifact removed)
+C721 rb1 Gnd 0.14fF
+C722 tb3 Gnd 0.13fF
+C723 rb3 Gnd 1.12fF
+C724 p1 Gnd 0.31fF
+C725 p0 Gnd 0.39fF
+C726 p2 Gnd 0.23fF
+* C727 q1 Gnd -2.86fF   (negative well-cap artifact removed)
+* C728 q0 Gnd -4.01fF   (negative well-cap artifact removed)
+C729 clk Gnd 0.03fF
+C730 a0n Gnd 0.67fF
+C731 a0 Gnd 0.03fF
+C732 a1n Gnd 0.67fF
+C733 a1 Gnd 0.03fF
+C734 b0 Gnd 0.03fF
+* C735 a2n Gnd -0.24fF   (negative well-cap artifact removed)
+C736 a2 Gnd 0.03fF
+C737 b1 Gnd 0.03fF
+C738 a3n Gnd 1.71fF
+C739 a3 Gnd 0.03fF
+.ends
+

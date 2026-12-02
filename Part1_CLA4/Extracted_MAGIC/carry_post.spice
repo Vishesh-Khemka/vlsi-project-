@@ -1,0 +1,371 @@
+* POST-LAYOUT netlist of carry_block (MAGIC extraction, SCN6M_DEEP), Vishesh Khemka 2025102035
+* ngspice fixes applied by extract_post.tcl; top subckt renamed cla4_carry_post
+* NGSPICE file created from carry_block.ext - technology: scmos
+
+* .global removed (it disconnects ground in ngspice)
+
+.subckt inv_20_5 in out vdd gnd
+M1000 out in vdd vdd CMOSP w=1.8u l=0.18u
++  ad=1.134p pd=4.86u as=1.134p ps=4.86u
+M1001 out in gnd Gnd CMOSN w=0.45u l=0.18u
++  ad=0.2835p pd=2.16u as=0.2835p ps=2.16u
+C0 out vdd 0.02fF
+C1 out gnd 0.04fF
+C2 out in 0.05fF
+C3 vdd in 0.06fF
+C4 gnd Gnd 0.11fF
+C5 out Gnd 0.17fF
+C6 in Gnd 0.34fF
+* C7 vdd Gnd -0.86fF   (negative well-cap artifact removed)
+.ends
+
+.subckt nmos_24 s d g vdd gnd
+M1000 d g s Gnd CMOSN w=2.16u l=0.18u
++  ad=1.3608p pd=5.58u as=1.3608p ps=5.58u
+C0 g d 0.03fF
+C1 s gnd 0.04fF
+C2 d gnd 0.04fF
+C3 gnd Gnd 0.12fF
+C4 d Gnd 0.07fF
+C5 s Gnd 0.07fF
+C6 g Gnd 0.20fF
+* C7 vdd Gnd -1.24fF   (negative well-cap artifact removed)
+.ends
+
+.subckt pmos_vdd_3 g d vdd gnd
+M1000 d g vdd vdd CMOSP w=0.27u l=0.18u
++  ad=0.2025p pd=1.98u as=0.2025p ps=1.98u
+C0 g vdd 0.16fF
+C1 g d 0.05fF
+C2 d vdd 0.12fF
+C3 gnd 0 0.09fF
+C4 d 0 0.08fF
+C5 g 0 0.13fF
+* C6 vdd 0 -0.86fF   (negative well-cap artifact removed)
+.ends
+
+.subckt nmos_22 s d g vdd gnd
+M1000 d g s Gnd CMOSN w=1.98u l=0.18u
++  ad=1.2474p pd=5.22u as=1.2474p ps=5.22u
+C0 g d 0.03fF
+C1 s gnd 0.04fF
+C2 d gnd 0.04fF
+C3 gnd Gnd 0.12fF
+C4 d Gnd 0.07fF
+C5 s Gnd 0.07fF
+C6 g Gnd 0.21fF
+* C7 vdd Gnd -1.24fF   (negative well-cap artifact removed)
+.ends
+
+.subckt nmos_20 s d g vdd gnd
+M1000 d g s Gnd CMOSN w=1.8u l=0.18u
++  ad=1.134p pd=4.86u as=1.134p ps=4.86u
+C0 g d 0.03fF
+C1 s gnd 0.04fF
+C2 d gnd 0.04fF
+C3 gnd Gnd 0.12fF
+C4 d Gnd 0.08fF
+C5 s Gnd 0.08fF
+C6 g Gnd 0.23fF
+* C7 vdd Gnd -1.24fF   (negative well-cap artifact removed)
+.ends
+
+.subckt pmos_vdd_16 g d vdd gnd
+M1000 d g vdd vdd CMOSP w=1.44u l=0.18u
++  ad=0.9072p pd=4.14u as=0.9072p ps=4.14u
+C0 g vdd 0.09fF
+C1 g d 0.05fF
+C2 d vdd 0.04fF
+C3 gnd 0 0.09fF
+C4 d 0 0.08fF
+C5 g 0 0.13fF
+* C6 vdd 0 -0.86fF   (negative well-cap artifact removed)
+.ends
+
+.subckt inv_10_3 in out vdd gnd
+M1000 out in vdd vdd CMOSP w=0.9u l=0.18u
++  ad=0.567p pd=3.06u as=0.567p ps=3.06u
+M1001 out in gnd Gnd CMOSN w=0.27u l=0.18u
++  ad=0.2025p pd=1.98u as=0.2025p ps=1.98u
+C0 in vdd 0.12fF
+C1 in out 0.05fF
+C2 out vdd 0.06fF
+C3 out gnd 0.04fF
+C4 gnd Gnd 0.11fF
+C5 out Gnd 0.17fF
+C6 in Gnd 0.35fF
+* C7 vdd Gnd -0.86fF   (negative well-cap artifact removed)
+.ends
+
+.subckt nmos_18 s d g vdd gnd
+M1000 d g s Gnd CMOSN w=1.62u l=0.18u
++  ad=1.0206p pd=4.5u as=1.0206p ps=4.5u
+C0 g d 0.03fF
+C1 s gnd 0.04fF
+C2 d gnd 0.04fF
+C3 gnd Gnd 0.12fF
+C4 d Gnd 0.08fF
+C5 s Gnd 0.08fF
+C6 g Gnd 0.24fF
+* C7 vdd Gnd -1.24fF   (negative well-cap artifact removed)
+.ends
+
+.subckt nmos_16 s d g vdd gnd
+M1000 d g s Gnd CMOSN w=1.44u l=0.18u
++  ad=0.9072p pd=4.14u as=0.9072p ps=4.14u
+C0 g d 0.03fF
+C1 s gnd 0.04fF
+C2 d gnd 0.04fF
+C3 gnd Gnd 0.12fF
+C4 d Gnd 0.09fF
+C5 s Gnd 0.09fF
+C6 g Gnd 0.25fF
+* C7 vdd Gnd -1.24fF   (negative well-cap artifact removed)
+.ends
+
+.subckt nmos_8 s d g vdd gnd
+M1000 d g s Gnd CMOSN w=0.72u l=0.18u
++  ad=0.4536p pd=2.7u as=0.4536p ps=2.7u
+C0 g d 0.03fF
+C1 s gnd 0.04fF
+C2 d gnd 0.04fF
+C3 gnd Gnd 0.12fF
+C4 d Gnd 0.10fF
+C5 s Gnd 0.10fF
+C6 g Gnd 0.30fF
+* C7 vdd Gnd -1.24fF   (negative well-cap artifact removed)
+.ends
+
+.subckt nmos_gnd_24 g d vdd gnd
+M1000 d g gnd Gnd CMOSN w=2.16u l=0.18u
++  ad=1.3608p pd=5.58u as=1.3608p ps=5.58u
+C0 gnd d 0.04fF
+C1 d Gnd 0.07fF
+C2 gnd Gnd 0.11fF
+C3 g Gnd 0.20fF
+* C4 vdd Gnd -0.86fF   (negative well-cap artifact removed)
+.ends
+
+.subckt nmos_14 s d g vdd gnd
+M1000 d g s Gnd CMOSN w=1.26u l=0.18u
++  ad=0.7938p pd=3.78u as=0.7938p ps=3.78u
+C0 g d 0.03fF
+C1 s gnd 0.04fF
+C2 d gnd 0.04fF
+C3 gnd Gnd 0.12fF
+C4 d Gnd 0.09fF
+C5 s Gnd 0.09fF
+C6 g Gnd 0.26fF
+* C7 vdd Gnd -1.24fF   (negative well-cap artifact removed)
+.ends
+
+.subckt nmos_gnd_20 g d vdd gnd
+M1000 d g gnd Gnd CMOSN w=1.8u l=0.18u
++  ad=1.134p pd=4.86u as=1.134p ps=4.86u
+C0 gnd d 0.04fF
+C1 d Gnd 0.08fF
+C2 gnd Gnd 0.11fF
+C3 g Gnd 0.23fF
+* C4 vdd Gnd -0.86fF   (negative well-cap artifact removed)
+.ends
+
+.subckt cla4_carry_post c0 phi g0 GG1 GG2 GG3 PP1 PP2 PP3 nh0 nh1 nh2 nh3 h0 h1 h2 vdd
++ gnd
+Xinv_20_5_0 nh0 h0 vdd gnd inv_20_5
+Xnmos_24_0 vgo3 mpc3 c0 vdd gnd nmos_24
+Xinv_20_5_2 nh1 h1 vdd gnd inv_20_5
+Xinv_20_5_1 nh2 h2 vdd gnd inv_20_5
+Xpmos_vdd_3_0 h0 nh0 vdd gnd pmos_vdd_3
+Xpmos_vdd_3_1 phi mpp2 vdd gnd pmos_vdd_3
+Xnmos_22_0 mpc3 mpp3 PP1 vdd gnd nmos_22
+Xpmos_vdd_3_3 h1 nh1 vdd gnd pmos_vdd_3
+Xpmos_vdd_3_2 h2 nh2 vdd gnd pmos_vdd_3
+Xpmos_vdd_3_4 phi mpp3 vdd gnd pmos_vdd_3
+Xpmos_vdd_3_5 phi mpc3 vdd gnd pmos_vdd_3
+Xnmos_20_0 mpp3 nh3 PP3 vdd gnd nmos_20
+Xpmos_vdd_3_6 h3 nh3 vdd gnd pmos_vdd_3
+Xpmos_vdd_16_0 phi nh0 vdd gnd pmos_vdd_16
+Xpmos_vdd_16_1 phi nh2 vdd gnd pmos_vdd_16
+Xpmos_vdd_16_2 phi xb vdd gnd pmos_vdd_16
+Xpmos_vdd_16_4 phi nh3 vdd gnd pmos_vdd_16
+Xpmos_vdd_16_3 phi nh1 vdd gnd pmos_vdd_16
+Xinv_10_3_0 nh3 h3 vdd gnd inv_10_3
+Xnmos_18_0 mpp2 nh2 PP2 vdd gnd nmos_18
+Xnmos_18_1 vge2 mpp2 c0 vdd gnd nmos_18
+Xnmos_18_2 vgo1 xb c0 vdd gnd nmos_18
+Xnmos_16_0 vge0 nh0 c0 vdd gnd nmos_16
+Xnmos_8_1 vgo1 nh1 GG1 vdd gnd nmos_8
+Xnmos_16_1 vge2 mpp2 g0 vdd gnd nmos_16
+Xnmos_8_0 vge2 nh2 GG2 vdd gnd nmos_8
+Xnmos_8_2 vgo3 nh3 GG3 vdd gnd nmos_8
+Xnmos_16_2 xb nh1 PP1 vdd gnd nmos_16
+Xnmos_gnd_24_0 phi vgo3 vdd gnd nmos_gnd_24
+Xnmos_16_3 vgo3 mpp3 GG1 vdd gnd nmos_16
+Xnmos_14_0 vge0 nh0 g0 vdd gnd nmos_14
+Xnmos_gnd_20_0 phi vge0 vdd gnd nmos_gnd_20
+Xnmos_gnd_20_2 phi vgo1 vdd gnd nmos_gnd_20
+Xnmos_gnd_20_1 phi vge2 vdd gnd nmos_gnd_20
+C0 phi nh2 2.28fF
+C1 phi h1 0.22fF
+C2 vge2 gnd 0.48fF
+C3 mpp3 vdd 0.00fF
+C4 GG3 mpc3 0.11fF
+C5 vge0 nh0 0.86fF
+C6 g0 phi 0.22fF
+C7 h0 nh0 0.70fF
+C8 GG1 vgo1 0.11fF
+C9 mpp3 gnd 0.48fF
+C10 mpc3 nh3 0.11fF
+C11 PP1 gnd 0.24fF
+C12 GG1 PP3 0.11fF
+C13 c0 gnd 0.48fF
+C14 mpp2 nh2 1.67fF
+C15 vge2 phi 0.43fF
+C16 g0 mpp2 2.32fF
+C17 mpp3 phi 0.43fF
+C18 vgo3 mpc3 2.32fF
+C19 mpp3 h3 0.22fF
+C20 phi PP1 4.27fF
+C21 PP1 h3 0.22fF
+C22 GG1 gnd 0.24fF
+C23 c0 phi 0.43fF
+C24 c0 h3 0.22fF
+C25 PP3 nh3 0.21fF
+C26 vge2 mpp2 0.32fF
+C27 nh0 vdd 0.00fF
+C28 vge2 nh2 0.11fF
+C29 nh1 xb 1.64fF
+C30 nh0 gnd 0.67fF
+C31 g0 vge2 0.22fF
+C32 GG3 gnd 0.12fF
+C33 c0 mpp2 0.21fF
+C34 GG1 phi 0.22fF
+C35 GG1 h3 0.22fF
+C36 c0 h1 0.48fF
+C37 nh3 gnd 0.46fF
+C38 PP3 vgo3 0.16fF
+C39 g0 c0 2.96fF
+C40 vgo1 nh1 1.31fF
+C41 phi nh0 2.00fF
+C42 phi GG3 0.11fF
+C43 vgo1 xb 0.11fF
+C44 c0 vge2 2.35fF
+C45 phi nh3 0.54fF
+C46 vgo3 gnd 0.48fF
+C47 h3 nh3 0.22fF
+C48 PP3 mpc3 0.11fF
+C49 GG2 gnd 0.12fF
+C50 mpp3 PP1 0.62fF
+C51 nh1 vdd 0.00fF
+C52 c0 mpp3 2.65fF
+C53 gnd h2 0.24fF
+C54 nh1 gnd 0.46fF
+* C55 PP2 gnd -0.05fF   (negative well-cap artifact removed)
+C56 g0 nh0 0.30fF
+C57 phi vgo3 0.32fF
+C58 mpc3 gnd 0.36fF
+* C59 h0 vdd -0.00fF   (negative well-cap artifact removed)
+C60 xb gnd 0.36fF
+C61 GG2 phi 0.11fF
+C62 vge0 gnd 0.15fF
+C63 GG1 mpp3 0.34fF
+C64 GG1 PP1 0.22fF
+C65 h0 gnd 0.24fF
+C66 phi h2 0.22fF
+C67 GG1 c0 3.36fF
+C68 nh1 phi 0.54fF
+C69 phi PP2 0.11fF
+C70 GG2 mpp2 0.11fF
+C71 phi mpc3 0.32fF
+C72 h3 mpc3 0.70fF
+C73 mpp3 GG3 0.11fF
+C74 phi xb 1.93fF
+C75 GG2 nh2 0.30fF
+C76 GG3 PP1 0.11fF
+C77 vgo1 gnd 0.36fF
+C78 vge0 phi 0.32fF
+C79 c0 nh0 0.19fF
+C80 mpp2 h2 0.22fF
+C81 c0 GG3 0.11fF
+C82 nh2 h2 0.22fF
+C83 h0 phi 0.22fF
+C84 mpp3 nh3 1.96fF
+C85 PP3 gnd 0.12fF
+C86 g0 GG2 0.11fF
+C87 PP1 nh3 2.57fF
+C88 nh1 h1 0.70fF
+C89 PP2 mpp2 0.11fF
+C90 g0 h2 0.22fF
+C91 PP2 nh2 0.19fF
+C92 xb h1 0.22fF
+C93 vge2 GG2 0.16fF
+C94 vgo1 phi 0.32fF
+C95 g0 PP2 0.11fF
+C96 GG1 GG3 0.11fF
+C97 mpp3 vgo3 0.22fF
+C98 PP3 phi 0.11fF
+C99 vgo3 PP1 0.22fF
+C100 g0 vge0 0.89fF
+C101 c0 vgo3 0.32fF
+C102 c0 GG2 0.11fF
+C103 vge2 PP2 0.16fF
+* C104 phi vdd -0.00fF   (negative well-cap artifact removed)
+C105 nh1 PP1 0.71fF
+C106 c0 h2 0.70fF
+C107 c0 nh1 0.11fF
+C108 phi gnd 1.53fF
+C109 h3 gnd 0.24fF
+C110 GG3 nh3 0.32fF
+C111 mpp3 mpc3 0.22fF
+C112 PP1 mpc3 0.22fF
+C113 c0 PP2 0.11fF
+C114 GG1 vgo3 0.22fF
+C115 c0 mpc3 0.58fF
+C116 c0 xb 0.30fF
+C117 mpp2 vdd 0.00fF
+C118 c0 vge0 0.11fF
+* C119 h1 vdd -0.00fF   (negative well-cap artifact removed)
+C120 GG1 nh1 0.21fF
+C121 mpp2 gnd 0.48fF
+C122 nh2 gnd 0.58fF
+C123 gnd h1 0.24fF
+C124 phi h3 0.22fF
+C125 vgo3 GG3 0.16fF
+C126 GG1 mpc3 2.11fF
+C127 vgo1 PP1 0.22fF
+C128 g0 gnd 0.24fF
+C129 vgo3 nh3 0.11fF
+C130 vgo1 c0 1.57fF
+C131 PP3 mpp3 0.11fF
+C132 PP3 PP1 0.11fF
+C133 c0 PP3 0.11fF
+C134 phi mpp2 0.43fF
+C135 g0 0 0.65fF
+C136 vgo3 0 0.73fF
+C137 xb 0 0.51fF
+C138 PP1 0 0.60fF
+C139 GG3 0 0.65fF
+C140 GG2 0 0.57fF
+C141 vge2 0 0.70fF
+C142 vgo1 0 0.55fF
+C143 GG1 0 0.68fF
+* C144 vge0 0 -1.70fF   (negative well-cap artifact removed)
+C145 c0 0 0.59fF
+C146 mpp2 0 0.51fF
+* C147 PP2 0 -0.36fF   (negative well-cap artifact removed)
+C148 h3 0 0.62fF
+C149 nh1 0 0.65fF
+C150 gnd 0 0.03fF
+C151 nh3 0 0.85fF
+C152 vdd 0 0.03fF
+C153 nh2 0 1.07fF
+C154 nh0 0 1.07fF
+C155 phi 0 0.57fF
+C156 mpp3 0 0.60fF
+C157 PP3 0 0.71fF
+C158 h2 0 0.49fF
+C159 h1 0 0.45fF
+C160 mpc3 0 0.63fF
+C161 h0 0 0.82fF
+.ends
+

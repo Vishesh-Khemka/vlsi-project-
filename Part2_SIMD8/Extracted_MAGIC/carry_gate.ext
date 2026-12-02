@@ -1,0 +1,49 @@
+timestamp 1796162515
+version 8.3
+tech scmos
+style TSMC0.18um(tsmc18)from:t11b
+scale 1000 1 9
+resistclasses 6700 7500 929000 929000 1 7700 7700 80 80 80 70 70 40
+use nand2_8_8 nand_a 1 0 0 0 1 0
+use nand2_8_8 nand_b 1 0 40 0 1 0
+use inv_24_12 inv_a 1 0 80 0 1 0
+use inv_24_12 inv_b 1 0 108 0 1 0
+node "cin1" 0 132.337 98 24 v1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 25 20 25 20 0 0 0 0 0 0 0 0
+node "c4" 1 617.093 13 24 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 110 64 225 100 0 0 0 0 0 0 0 0
+node "cin1b" 3 867.004 18 36 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 728 222 465 196 0 0 0 0 0 0 0 0
+node "modeb" 1 595.61 25 50 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 110 64 225 100 0 0 0 0 0 0 0 0
+node "m1_98_66#" 1 163.903 98 66 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 208 98 0 0 0 0 0 0 0 0 0 0
+cap "modeb" "cin1b" 68.73
+cap "cin1b" "c4" 100.149
+subcap "cin1" -220.077
+subcap "cin1b" -106.068
+subcap "m1_98_66#" -251.642
+cap "nand_a/out" "inv_a/out" 61.857
+cap "nand_a/a" "nand_a/b" 12.944
+cap "nand_a/out" "nand_a/a" 206.114
+cap "nand_a/b" "nand_a/vdd" -5.68434e-14
+cap "nand_a/out" "nand_a/vdd" -2.08
+cap "nand_a/out" "nand_a/b" 547.206
+cap "nand_a/a" "nand_a/vdd" -1.13687e-13
+cap "inv_a/in" "inv_a/out" 164.952
+cap "inv_a/vdd" "inv_a/out" 81.6405
+cap "inv_b/in" "inv_a/in" -1.89
+cap "inv_b/in" "inv_a/vdd" 32.112
+cap "inv_b/in" "inv_a/out" 268.875
+merge "inv_b/out" "inv_a/out" -218.645 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -16 -50 0 0 0 0 0 0 0 0 0 0
+merge "inv_a/out" "m1_98_66#"
+merge "m1_98_66#" "cin1"
+merge "inv_b/vdd" "inv_a/vdd" -867.802 0 0 0 0 -864 -336 0 0 0 0 0 0 0 0 0 -36 0 0 0 0 0 0 0 0 0 0
+merge "inv_a/vdd" "nand_b/vdd"
+merge "nand_b/vdd" "nand_a/vdd"
+merge "inv_b/in" "inv_a/in" -197.588 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -144 -104 0 0 0 0 0 0 0 0 0 0
+merge "inv_a/in" "nand_b/out"
+merge "nand_b/out" "nand_a/out"
+merge "nand_a/out" "cin1b"
+merge "inv_b/gnd" "inv_a/gnd" -36.072 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36 0 0 0 0 0 0 0 0 0 0
+merge "inv_a/gnd" "nand_b/gnd"
+merge "nand_b/gnd" "nand_a/gnd"
+merge "nand_b/a" "nand_a/a" -131.573 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -32 -32 0 0 0 0 0 0 0 0 0 0
+merge "nand_a/a" "c4"
+merge "nand_b/b" "nand_a/b" -139.155 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -32 -32 0 0 0 0 0 0 0 0 0 0
+merge "nand_a/b" "modeb"

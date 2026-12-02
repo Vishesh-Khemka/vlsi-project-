@@ -1,0 +1,216 @@
+timestamp 1794345051
+version 8.3
+tech scmos
+style TSMC0.18um(tsmc18)from:t11b
+scale 1000 1 9
+resistclasses 6700 7500 929000 929000 1 7700 7700 80 80 80 70 70 40
+use inv_8_4 inv_8_4_2 1 0 248 0 1 0
+use inv_8_4 inv_8_4_1 1 0 156 0 1 0
+use inv_8_4 inv_8_4_0 1 0 64 0 1 0
+use aoi22_24_18 aoi22_24_18_0 1 0 0 0 1 0
+use sumaoi sumaoi_2 1 0 276 0 1 0
+use sumaoi sumaoi_1 1 0 184 0 1 0
+use sumaoi sumaoi_0 1 0 92 0 1 0
+use nor2_16_4 nor2_16_4_0 1 0 340 0 1 0
+port "gnd" 25 0 0 4 6 m1
+port "nh3" 17 371 -15 376 -10 v1
+port "c4" 23 358 -15 363 -10 v1
+port "s3" 22 318 -24 323 -19 v1
+port "nh2" 16 306 -33 311 -28 v1
+port "x3" 10 281 -24 286 -19 v1
+port "s2" 21 226 -24 231 -19 v1
+port "nh1" 15 214 -33 219 -28 v1
+port "x2" 9 189 -24 194 -19 v1
+port "s1" 20 134 -24 139 -19 v1
+port "nh0" 14 122 -33 127 -28 v1
+port "x1" 8 97 -24 102 -19 v1
+port "s0" 19 42 -15 47 -10 v1
+port "c0b" 2 30 -24 35 -19 v1
+port "p0" 3 5 -15 10 -10 v1
+port "tb3" 18 345 -15 350 -10 v1
+port "h2" 13 294 -24 299 -19 v1
+port "p3" 6 253 -15 258 -10 v1
+port "h1" 12 202 -24 207 -19 v1
+port "p2" 5 161 -15 166 -10 v1
+port "h0" 11 110 -24 115 -19 v1
+port "p1" 4 69 -15 74 -10 v1
+port "pbs0" 7 55 -15 60 -10 v1
+port "c0" 1 18 -15 23 -10 v1
+port "vdd" 24 0 94 4 100 m1
+node "gnd" 0 27.6216 0 0 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 24 20 0 0 0 0 0 0 0 0 0 0
+node "nh3" 1 592.324 371 -15 v1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 74 52 220 98 0 0 0 0 0 0 0 0
+node "c4" 1 683.274 358 -15 v1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 50 40 260 114 0 0 0 0 0 0 0 0
+node "s3" 2 772.95 318 -24 v1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 50 40 325 140 0 0 0 0 0 0 0 0
+node "nh2" 2 910.864 306 -33 v1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 66 48 390 166 0 0 0 0 0 0 0 0
+node "x3" 2 813.246 281 -24 v1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 70 50 345 148 0 0 0 0 0 0 0 0
+node "s2" 2 772.95 226 -24 v1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 50 40 325 140 0 0 0 0 0 0 0 0
+node "nh1" 2 910.864 214 -33 v1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 66 48 390 166 0 0 0 0 0 0 0 0
+node "x2" 2 813.246 189 -24 v1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 70 50 345 148 0 0 0 0 0 0 0 0
+node "s1" 2 772.95 134 -24 v1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 50 40 325 140 0 0 0 0 0 0 0 0
+node "nh0" 2 910.864 122 -33 v1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 66 48 390 166 0 0 0 0 0 0 0 0
+node "x1" 2 813.246 97 -24 v1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 70 50 345 148 0 0 0 0 0 0 0 0
+node "s0" 1 728.112 42 -15 v1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 50 40 280 122 0 0 0 0 0 0 0 0
+node "c0b" 2 866.026 30 -24 v1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 66 48 345 148 0 0 0 0 0 0 0 0
+node "p0" 2 768.408 5 -15 v1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 70 50 300 130 0 0 0 0 0 0 0 0
+node "tb3" 2 880.503 345 -15 v1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 70 50 350 150 0 0 0 0 0 0 0 0
+node "pbs3" 4 1764.67 266 -15 v1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 424 202 630 272 0 0 0 0 0 0 0 0
+node "h2" 2 877.235 294 -24 v1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 66 48 375 160 0 0 0 0 0 0 0 0
+node "p3" 2 858.084 253 -15 v1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 70 50 340 146 0 0 0 0 0 0 0 0
+node "pbs2" 4 1764.67 174 -15 v1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 424 202 630 272 0 0 0 0 0 0 0 0
+node "h1" 2 877.235 202 -24 v1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 66 48 375 160 0 0 0 0 0 0 0 0
+node "p2" 2 858.084 161 -15 v1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 70 50 340 146 0 0 0 0 0 0 0 0
+node "pbs1" 4 1764.67 82 -15 v1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 424 202 630 272 0 0 0 0 0 0 0 0
+node "h0" 2 877.235 110 -24 v1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 66 48 375 160 0 0 0 0 0 0 0 0
+node "p1" 2 858.084 69 -15 v1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 70 50 340 146 0 0 0 0 0 0 0 0
+node "pbs0" 2 838.933 55 -15 v1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 74 52 330 142 0 0 0 0 0 0 0 0
+node "c0" 2 832.397 18 -15 v1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 66 48 330 142 0 0 0 0 0 0 0 0
+node "vdd" 0 27.6216 0 94 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 24 20 0 0 0 0 0 0 0 0 0 0
+cap "s1" "nh0" 110.689
+cap "h0" "pbs1" 159.84
+cap "s0" "c0b" 97.266
+cap "nh1" "h1" 102.909
+cap "pbs3" "h2" 159.84
+cap "s3" "nh2" 110.689
+cap "nh1" "s2" 110.689
+cap "s1" "pbs1" 159.84
+cap "pbs3" "nh2" 108.293
+cap "pbs2" "h1" 159.84
+cap "c0" "c0b" 89.4857
+cap "pbs2" "nh1" 108.293
+cap "pbs2" "s2" 159.84
+cap "nh2" "h2" 102.909
+cap "pbs3" "x3" 159.84
+cap "h0" "nh0" 102.909
+cap "pbs3" "s3" 159.84
+cap "pbs2" "x2" 159.84
+cap "nh0" "pbs1" 108.293
+cap "x1" "pbs1" 159.84
+subcap "x1" -864.689
+subcap "s0" -206.9
+subcap "c0b" -87.2276
+subcap "pbs1" -984.203
+subcap "c0" -58.9604
+cap "aoi22_24_18_0/a_6_66#" "aoi22_24_18_0/d" 48.2154
+cap "aoi22_24_18_0/c" "inv_8_4_0/gnd" 119.871
+cap "aoi22_24_18_0/d" "inv_8_4_0/gnd" 219.436
+cap "aoi22_24_18_0/out" "aoi22_24_18_0/a_39_10#" 27.396
+cap "aoi22_24_18_0/b" "inv_8_4_0/gnd" 185.173
+cap "aoi22_24_18_0/out" "inv_8_4_0/gnd" 119.871
+cap "aoi22_24_18_0/out" "aoi22_24_18_0/vdd" 3.55271e-15
+cap "inv_8_4_0/out" "inv_8_4_0/gnd" 119.871
+cap "aoi22_24_18_0/a" "aoi22_24_18_0/a_6_66#" 10.44
+cap "inv_8_4_0/out" "aoi22_24_18_0/vdd" 6.012
+cap "aoi22_24_18_0/c" "aoi22_24_18_0/out" 273.808
+cap "aoi22_24_18_0/a" "inv_8_4_0/gnd" 119.871
+cap "aoi22_24_18_0/a" "aoi22_24_18_0/a_15_10#" 27.396
+cap "inv_8_4_0/in" "inv_8_4_0/gnd" 171.285
+subcap "x2" -298.582
+subcap "s1" -113.74
+subcap "nh0" -8.1964
+subcap "pbs2" -955.535
+subcap "h1" -994.847
+subcap "h0" -104.549
+cap "inv_8_4_1/gnd" "inv_8_4_0/out" 212.732
+cap "inv_8_4_1/gnd" "sumaoi_0/out" 119.871
+cap "inv_8_4_1/gnd" "inv_8_4_1/in" 171.285
+cap "sumaoi_0/out" "sumaoi_0/vdd" 3.55271e-15
+cap "inv_8_4_1/gnd" "sumaoi_0/xb" 187.157
+cap "sumaoi_0/h" "sumaoi_0/a_15_10#" 30.44
+cap "inv_8_4_1/gnd" "inv_8_4_1/out" 119.871
+cap "sumaoi_0/a_6_66#" "inv_8_4_0/out" 48.2154
+cap "sumaoi_0/out" "sumaoi_0/a_39_10#" 15.22
+cap "inv_8_4_1/out" "sumaoi_0/vdd" 6.012
+cap "inv_8_4_1/gnd" "sumaoi_1/xb" 187.157
+cap "sumaoi_0/out" "sumaoi_0/nh" 270.32
+cap "inv_8_4_1/gnd" "sumaoi_0/nh" 119.871
+cap "sumaoi_0/h" "inv_8_4_1/gnd" 119.871
+cap "sumaoi_0/h" "sumaoi_0/a_6_66#" 10.44
+subcap "s2" -113.74
+subcap "nh1" -8.1964
+subcap "x2" -228.26
+subcap "pbs3" -926.867
+subcap "h2" -660.233
+subcap "h1" -104.549
+cap "sumaoi_1/out" "sumaoi_1/vdd" 3.55271e-15
+cap "inv_8_4_2/gnd" "sumaoi_1/xb" -90.72
+cap "inv_8_4_2/out" "inv_8_4_2/gnd" 119.871
+cap "sumaoi_1/h" "sumaoi_1/a_6_66#" 10.44
+cap "sumaoi_1/out" "inv_8_4_2/gnd" 119.871
+cap "inv_8_4_2/gnd" "sumaoi_2/xb" 187.157
+cap "inv_8_4_2/in" "inv_8_4_2/gnd" 171.285
+cap "sumaoi_1/a_6_66#" "sumaoi_1/pb" 48.2154
+cap "sumaoi_1/nh" "inv_8_4_2/gnd" 119.871
+cap "sumaoi_1/out" "sumaoi_1/a_39_10#" 15.22
+cap "sumaoi_1/h" "sumaoi_1/a_15_10#" 30.44
+cap "sumaoi_1/h" "inv_8_4_2/gnd" 119.871
+cap "sumaoi_1/nh" "sumaoi_1/out" 270.32
+cap "inv_8_4_2/out" "sumaoi_1/vdd" 6.012
+cap "inv_8_4_2/gnd" "sumaoi_1/pb" 212.732
+subcap "s3" -113.74
+subcap "nh2" -8.1964
+subcap "h2" -104.549
+cap "sumaoi_2/gnd" "nor2_16_4_0/a" 171.285
+cap "sumaoi_2/gnd" "sumaoi_2/pb" 212.732
+cap "nor2_16_4_0/out" "nor2_16_4_0/b" 17.6734
+cap "sumaoi_2/gnd" "sumaoi_2/out" 119.871
+cap "sumaoi_2/h" "sumaoi_2/a_6_66#" 10.44
+cap "sumaoi_2/nh" "sumaoi_2/out" 270.32
+cap "sumaoi_2/h" "sumaoi_2/gnd" 119.871
+cap "sumaoi_2/a_39_10#" "sumaoi_2/out" 15.22
+cap "sumaoi_2/h" "sumaoi_2/a_15_10#" 30.44
+cap "sumaoi_2/nh" "sumaoi_2/gnd" 119.871
+cap "sumaoi_2/gnd" "nor2_16_4_0/b" 207.704
+cap "sumaoi_2/a_6_66#" "sumaoi_2/pb" 48.2154
+cap "nor2_16_4_0/out" "sumaoi_2/gnd" 119.871
+cap "sumaoi_2/out" "sumaoi_2/vdd" 3.55271e-15
+cap "inv_8_4_0/vdd" "inv_8_4_0/out" 7.10543e-15
+cap "inv_8_4_1/vdd" "inv_8_4_1/out" 7.10543e-15
+cap "inv_8_4_1/vdd" "sumaoi_0/pb" -1.42109e-14
+cap "inv_8_4_2/vdd" "sumaoi_1/pb" -1.42109e-14
+cap "inv_8_4_2/vdd" "inv_8_4_2/out" 7.10543e-15
+cap "sumaoi_2/pb" "sumaoi_2/vdd" -1.42109e-14
+merge "nor2_16_4_0/gnd" "sumaoi_0/gnd" -36.072 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36 0 0 0 0 0 0 0 0 0 0
+merge "sumaoi_0/gnd" "aoi22_24_18_0/gnd"
+merge "aoi22_24_18_0/gnd" "gnd"
+merge "gnd" "inv_8_4_0/gnd"
+merge "inv_8_4_0/gnd" "sumaoi_1/gnd"
+merge "sumaoi_1/gnd" "inv_8_4_1/gnd"
+merge "inv_8_4_1/gnd" "sumaoi_2/gnd"
+merge "sumaoi_2/gnd" "inv_8_4_2/gnd"
+merge "nor2_16_4_0/vdd" "sumaoi_0/vdd" -4059.54 0 0 0 0 -4032 -630 0 0 0 0 0 0 0 0 -12 -104 0 0 0 0 0 0 0 0 0 0
+merge "sumaoi_0/vdd" "aoi22_24_18_0/vdd"
+merge "aoi22_24_18_0/vdd" "inv_8_4_0/vdd"
+merge "inv_8_4_0/vdd" "sumaoi_1/vdd"
+merge "sumaoi_1/vdd" "inv_8_4_1/vdd"
+merge "inv_8_4_1/vdd" "sumaoi_2/vdd"
+merge "sumaoi_2/vdd" "inv_8_4_2/vdd"
+merge "inv_8_4_2/vdd" "vdd"
+merge "sumaoi_0/xb" "x1" -208.133 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -16 -16 0 0 0 0 0 0 0 0 0 0
+merge "sumaoi_2/xb" "x3" -213.188 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -32 -16 0 0 0 0 0 0 0 0 0 0
+merge "inv_8_4_2/in" "p3" -114.764 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -16 -16 0 0 0 0 0 0 0 0 0 0
+merge "sumaoi_1/xb" "x2" -208.133 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -16 -16 0 0 0 0 0 0 0 0 0 0
+merge "aoi22_24_18_0/out" "s0" -337.604 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -20 -18 0 0 0 0 0 0 0 0 0 0
+merge "sumaoi_2/pb" "inv_8_4_2/out" -325.738 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36 -34 0 0 0 0 0 0 0 0 0 0
+merge "inv_8_4_2/out" "pbs3"
+merge "sumaoi_0/out" "s1" -247.928 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -20 -18 0 0 0 0 0 0 0 0 0 0
+merge "sumaoi_2/nh" "nh2" -285.83 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -16 -16 0 0 0 0 0 0 0 0 0 0
+merge "sumaoi_1/out" "s2" -247.928 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -20 -18 0 0 0 0 0 0 0 0 0 0
+merge "sumaoi_2/out" "s3" -247.928 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -20 -18 0 0 0 0 0 0 0 0 0 0
+merge "aoi22_24_18_0/b" "p0" -196.462 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -16 -16 0 0 0 0 0 0 0 0 0 0
+merge "inv_8_4_0/in" "p1" -114.764 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -16 -16 0 0 0 0 0 0 0 0 0 0
+merge "sumaoi_0/pb" "inv_8_4_0/out" -313.102 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 -34 0 0 0 0 0 0 0 0 0 0
+merge "inv_8_4_0/out" "pbs1"
+merge "inv_8_4_1/in" "p2" -114.764 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -16 -16 0 0 0 0 0 0 0 0 0 0
+merge "sumaoi_1/h" "h1" -312.533 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -16 -16 0 0 0 0 0 0 0 0 0 0
+merge "sumaoi_0/h" "h0" -312.533 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -16 -16 0 0 0 0 0 0 0 0 0 0
+merge "sumaoi_1/pb" "inv_8_4_1/out" -325.738 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36 -34 0 0 0 0 0 0 0 0 0 0
+merge "inv_8_4_1/out" "pbs2"
+merge "sumaoi_2/h" "h2" -306.215 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 -16 0 0 0 0 0 0 0 0 0 0
+merge "sumaoi_0/nh" "nh0" -285.83 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -16 -16 0 0 0 0 0 0 0 0 0 0
+merge "aoi22_24_18_0/c" "c0b" -318.382 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -16 -16 0 0 0 0 0 0 0 0 0 0
+merge "nor2_16_4_0/a" "tb3" -114.764 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -16 -16 0 0 0 0 0 0 0 0 0 0
+merge "nor2_16_4_0/b" "nh3" -136.259 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -16 -16 0 0 0 0 0 0 0 0 0 0
+merge "aoi22_24_18_0/a" "c0" -290.114 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -16 -16 0 0 0 0 0 0 0 0 0 0
+merge "sumaoi_1/nh" "nh1" -285.83 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -16 -16 0 0 0 0 0 0 0 0 0 0
+merge "aoi22_24_18_0/d" "pbs0" -213.341 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -16 -16 0 0 0 0 0 0 0 0 0 0
+merge "nor2_16_4_0/out" "c4" -181.17 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -21 -20 0 0 0 0 0 0 0 0 0 0

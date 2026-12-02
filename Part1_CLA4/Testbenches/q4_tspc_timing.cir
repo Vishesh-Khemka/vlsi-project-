@@ -1,0 +1,162 @@
+* Q4 : TSPC positive-edge D flip-flop - clock-to-Q, setup time, hold time
+.include TSMC_180nm.txt
+.include cla4_lib.sp
+.param tsu=400p th=400p
+VDD vdd 0 1.8
+
+VCLKW clkw 0 PULSE(0 1.8 0.5n 20p 20p 480p 1n)
+VDW dw 0 PWL(0 0 1.25n 0 1.27n 1.8 3.25n 1.8 3.27n 0 4.25n 0 4.27n 1.8 5.25n 1.8 5.27n 0)
+XAW1 dw dwn vdd 0 inv
+XAW2 dwn dwp vdd 0 inv wp=12 wn=6
+XFW dwp clkw qw qbw vdd 0 tspc
+XLW qw lw vdd 0 inv wp=20 wn=10
+
+VCLK clk 0 PWL(0 0 0.5n 0 0.52n 1.8 0.75n 1.8 0.77n 0 1n 0 1.02n 1.8 1.5n 1.8 1.52n 0)
+VD1 d1 0 PWL(0 0 {1.01n-tsu-10p} 0 {1.01n-tsu+10p} 1.8)
+VD2 d2 0 PWL(0 1.8 {1.01n-tsu-10p} 1.8 {1.01n-tsu+10p} 0)
+VD3 d3 0 PWL(0 0 {1.01n+th-10p} 0 {1.01n+th+10p} 1.8)
+VD4 d4 0 PWL(0 0 0.6n 0 0.62n 1.8 {1.01n+th-10p} 1.8 {1.01n+th+10p} 0)
+XB1a d1 d1n vdd 0 inv
+XB1b d1n d1p vdd 0 inv wp=12 wn=6
+XB2a d2 d2n vdd 0 inv
+XB2b d2n d2p vdd 0 inv wp=12 wn=6
+XB3a d3 d3n vdd 0 inv
+XB3b d3n d3p vdd 0 inv wp=12 wn=6
+XB4a d4 d4n vdd 0 inv
+XB4b d4n d4p vdd 0 inv wp=12 wn=6
+XF1 d1p clk q1 qb1 vdd 0 tspc
+XF2 d2p clk q2 qb2 vdd 0 tspc
+XF3 d3p clk q3 qb3 vdd 0 tspc
+XF4 d4p clk q4 qb4 vdd 0 tspc
+XL1 q1 l1 vdd 0 inv wp=20 wn=10
+XL2 q2 l2 vdd 0 inv wp=20 wn=10
+XL3 q3 l3 vdd 0 inv wp=20 wn=10
+XL4 q4 l4 vdd 0 inv wp=20 wn=10
+
+.control
+set color0=white
+set color1=black
+set color2=red
+set color3=blue
+set color4=maroon
+set color5=magenta
+set color6=orange
+set color7=brown
+set xbrushwidth=2
+
+tran 1p 6n
+set curplottitle="Vishesh Khemka-2025102035-Q4-a-TSPC-waveform"
+plot v(clkw) v(dwp)+2 v(qw)+4 v(qbw)+6 ylabel 'clk, D+2, Q+4, Qbar+6 (V)'
+meas tran tcq_r_nom TRIG v(clkw) VAL=0.9 RISE=2 TARG v(qw) VAL=0.9 TD=1.5n RISE=1
+meas tran tcq_f_nom TRIG v(clkw) VAL=0.9 RISE=4 TARG v(qw) VAL=0.9 TD=3.5n FALL=1
+set tcqr = "$&tcq_r_nom"
+set tcqf = "$&tcq_f_nom"
+
+set sur_l = ""
+set tcr_l = ""
+set suf_l = ""
+set tcf_l = ""
+set setup_r = "none"
+set setup_f = "none"
+set cap_r = "none"
+set cap_f = "none"
+echo " "
+echo "---------------- SETUP SWEEP (D-pin referenced, ps) ----------------"
+foreach val 400p 250p 200p 170p 150p 140p 130p 120p 110p 100p 90p 80p 70p 60p 55p 50p 45p 40p 30p 20p 10p 0p -10p -20p -30p
+  alterparam tsu=$val
+  reset
+  tran 1p 1.45n
+  let ta = 1
+  let tb = 1
+  meas tran ta TRIG v(clk) VAL=0.9 RISE=2 TARG v(q1) VAL=0.9 TD=1n RISE=1
+  meas tran tb TRIG v(clk) VAL=0.9 RISE=2 TARG v(q2) VAL=0.9 TD=1n FALL=1
+  meas tran e1 FIND v(q1) AT=1.4n
+  meas tran e2 FIND v(q2) AT=1.4n
+  meas tran sr TRIG v(d1p) VAL=0.9 RISE=1 TARG v(clk) VAL=0.9 RISE=2
+  meas tran sf TRIG v(d2p) VAL=0.9 FALL=1 TARG v(clk) VAL=0.9 RISE=2
+  let srp = sr*1e12
+  let sfp = sf*1e12
+  let tap = ta*1e12
+  let tbp = tb*1e12
+  if e1 gt 1.6
+    let srpo = srp + 1000
+    set sur_l = "$sur_l $&srpo"
+    set tcr_l = "$tcr_l $&tap"
+    set cap_r = "$&srp"
+    if ta le 1.1*$tcqr
+      set setup_r = "$&srp"
+    end
+  end
+  if e2 lt 0.2
+    let sfpo = sfp + 1000
+    set suf_l = "$suf_l $&sfpo"
+    set tcf_l = "$tcf_l $&tbp"
+    set cap_f = "$&sfp"
+    if tb le 1.1*$tcqf
+      set setup_f = "$&sfp"
+    end
+  end
+  echo "D rise: t_su=$&srp  t_cq=$&tap  Q=$&e1  |  D fall: t_su=$&sfp  t_cq=$&tbp  Q=$&e2"
+end
+compose su_rise_o values $sur_l
+let su_rise = su_rise_o - 1000
+compose tcq_rise values $tcr_l
+compose su_fall_o values $suf_l
+let su_fall = su_fall_o - 1000
+compose tcq_fall values $tcf_l
+set curplottitle="Vishesh Khemka-2025102035-Q4-b-setup-sweep"
+plot tcq_rise vs su_rise tcq_fall vs su_fall xlabel 'setup time at D pin, t_clk - t_D (ps)' ylabel 't_clk-q (ps)'
+
+set thr_l = ""
+set qr_l = ""
+set thf_l = ""
+set qf_l = ""
+set hold_r = "none"
+set hold_f = "none"
+echo " "
+echo "---------------- HOLD SWEEP (D-pin referenced, ps) ----------------"
+foreach val 200p 150p 120p 100p 80p 60p 50p 40p 30p 20p 10p 0p -10p -20p -30p -40p -50p -60p -70p -80p -90p -100p -110p -120p -130p -150p -180p
+  alterparam th=$val
+  reset
+  tran 1p 1.45n
+  meas tran e3 FIND v(q3) AT=1.4n
+  meas tran e4 FIND v(q4) AT=1.4n
+  meas tran hr TRIG v(clk) VAL=0.9 RISE=2 TARG v(d3p) VAL=0.9 RISE=1
+  meas tran hf TRIG v(clk) VAL=0.9 RISE=2 TARG v(d4p) VAL=0.9 FALL=1
+  let hrp = hr*1e12
+  let hfp = hf*1e12
+  let hrpo = hrp + 1000
+  set thr_l = "$thr_l $&hrpo"
+  set qr_l = "$qr_l $&e3"
+  let hfpo = hfp + 1000
+  set thf_l = "$thf_l $&hfpo"
+  set qf_l = "$qf_l $&e4"
+  if e3 lt 0.2
+    set hold_r = "$&hrp"
+  end
+  if e4 gt 1.6
+    set hold_f = "$&hfp"
+  end
+  echo "D rises after edge: t_h=$&hrp  Q(must stay 0)=$&e3  |  D falls after edge: t_h=$&hfp  Q(must stay 1.8)=$&e4"
+end
+compose th_rise_o values $thr_l
+let th_rise = th_rise_o - 1000
+compose q_after_rise values $qr_l
+compose th_fall_o values $thf_l
+let th_fall = th_fall_o - 1000
+compose q_after_fall values $qf_l
+set curplottitle="Vishesh Khemka-2025102035-Q4-c-hold-sweep"
+plot q_after_rise vs th_rise q_after_fall vs th_fall xlabel 'hold time at D pin, t_D - t_clk (ps)' ylabel 'Q after the edge (V)'
+
+let pr = $tcqr*1e12
+let pf = $tcqf*1e12
+echo " "
+echo "======================= Q4 RESULTS (TSPC DFF) ======================="
+echo "clock-to-Q delay : t_clk-q(rise) = $&pr ps   t_clk-q(fall) = $&pf ps"
+echo "setup time (10% t_clk-q push-out): D rise = $setup_r ps   D fall = $setup_f ps"
+echo "capture limit (Q still correct)  : D rise = $cap_r ps   D fall = $cap_f ps"
+echo "hold time                         : D rise = $hold_r ps   D fall = $hold_f ps"
+echo "(hold = smallest t_D - t_clk that keeps Q; negative means D may change before the edge)"
+echo "======================================================================"
+.endc
+.end

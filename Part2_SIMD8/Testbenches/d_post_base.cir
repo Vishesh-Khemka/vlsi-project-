@@ -1,0 +1,214 @@
+.include TSMC_180nm.txt
+.include cla4_lib.sp
+.include simd8_lib.sp
+.include p2_delay_post.spice
+.param va0=0 va1=0 va2=0 va3=0 va4=0 va5=0 va6=0 va7=0
+.param vb0=0 vb1=0 vb2=0 vb3=0 vb4=0 vb5=0 vb6=0 vb7=0
+.param vm=0 c0r=1
+VDD vdd 0 1.8
+VCLK clk 0 PULSE(0 1.8 0 20p 20p 1980p 4n)
+VA0 a0 0 {1.8*va0}
+VA1 a1 0 {1.8*va1}
+VA2 a2 0 {1.8*va2}
+VA3 a3 0 {1.8*va3}
+VA4 a4 0 {1.8*va4}
+VA5 a5 0 {1.8*va5}
+VA6 a6 0 {1.8*va6}
+VA7 a7 0 {1.8*va7}
+VB0 b0 0 {1.8*vb0}
+VB1 b1 0 {1.8*vb1}
+VB2 b2 0 {1.8*vb2}
+VB3 b3 0 {1.8*vb3}
+VB4 b4 0 {1.8*vb4}
+VB5 b5 0 {1.8*vb5}
+VB6 b6 0 {1.8*vb6}
+VB7 b7 0 {1.8*vb7}
+VM mode 0 {1.8*vm}
+VCIN cin 0 0
+VC0 c0src 0 PWL(0 0 6.1n 0 6.13n {1.8*c0r})
+Xb1 c0src c0n vdd 0 inv wp=12 wn=6
+Xb2 c0n c0 vdd 0 inv wp=16 wn=8
+Xb3 c0 c0b vdd 0 inv wp=12 wn=6
+XTOP a0 a1 a2 a3 a4 a5 a6 a7 b0 b1 b2 b3 b4 b5 b6 b7 cin mode clk s0 s1 s2 s3 s4 s5 s6 s7 c4 c8 q0 q1 q2 q3 q4 q5 q6 q7 qc4 qc8 vdd 0 c0 c0b base8_top_post_d
+XL0 s0 l0 vdd 0 inv wp=20 wn=10
+XL1 s1 l1 vdd 0 inv wp=20 wn=10
+XL2 s2 l2 vdd 0 inv wp=20 wn=10
+XL3 s3 l3 vdd 0 inv wp=20 wn=10
+XL4 s4 l4 vdd 0 inv wp=20 wn=10
+XL5 s5 l5 vdd 0 inv wp=20 wn=10
+XL6 s6 l6 vdd 0 inv wp=20 wn=10
+XL7 s7 l7 vdd 0 inv wp=20 wn=10
+.control
+set color0=white
+set color1=black
+set color2=red
+set color3=blue
+set color4=maroon
+set color5=magenta
+set color6=orange
+set color7=brown
+set color8=violet
+set xbrushwidth=2
+alterparam va0=1
+alterparam va1=1
+alterparam va2=1
+alterparam va3=1
+alterparam va4=1
+alterparam va5=1
+alterparam va6=1
+alterparam va7=1
+alterparam vb0=0
+alterparam vb1=0
+alterparam vb2=0
+alterparam vb3=0
+alterparam vb4=0
+alterparam vb5=0
+alterparam vb6=0
+alterparam vb7=0
+alterparam vm=0
+alterparam c0r=1
+reset
+tran 1p 8n
+meas tran thl_s0 TRIG v(c0) VAL=0.9 TD=6n RISE=1 TARG v(s0) VAL=0.9 TD=6n FALL=1
+let tmp_ps = thl_s0*1e12
+set m0_ff_00_cin_thl_s0 = "$&tmp_ps"
+meas tran thl_s1 TRIG v(c0) VAL=0.9 TD=6n RISE=1 TARG v(s1) VAL=0.9 TD=6n FALL=1
+let tmp_ps = thl_s1*1e12
+set m0_ff_00_cin_thl_s1 = "$&tmp_ps"
+meas tran thl_s2 TRIG v(c0) VAL=0.9 TD=6n RISE=1 TARG v(s2) VAL=0.9 TD=6n FALL=1
+let tmp_ps = thl_s2*1e12
+set m0_ff_00_cin_thl_s2 = "$&tmp_ps"
+meas tran thl_s3 TRIG v(c0) VAL=0.9 TD=6n RISE=1 TARG v(s3) VAL=0.9 TD=6n FALL=1
+let tmp_ps = thl_s3*1e12
+set m0_ff_00_cin_thl_s3 = "$&tmp_ps"
+meas tran thl_s4 TRIG v(c0) VAL=0.9 TD=6n RISE=1 TARG v(s4) VAL=0.9 TD=6n FALL=1
+let tmp_ps = thl_s4*1e12
+set m0_ff_00_cin_thl_s4 = "$&tmp_ps"
+meas tran thl_s5 TRIG v(c0) VAL=0.9 TD=6n RISE=1 TARG v(s5) VAL=0.9 TD=6n FALL=1
+let tmp_ps = thl_s5*1e12
+set m0_ff_00_cin_thl_s5 = "$&tmp_ps"
+meas tran thl_s6 TRIG v(c0) VAL=0.9 TD=6n RISE=1 TARG v(s6) VAL=0.9 TD=6n FALL=1
+let tmp_ps = thl_s6*1e12
+set m0_ff_00_cin_thl_s6 = "$&tmp_ps"
+meas tran thl_s7 TRIG v(c0) VAL=0.9 TD=6n RISE=1 TARG v(s7) VAL=0.9 TD=6n FALL=1
+let tmp_ps = thl_s7*1e12
+set m0_ff_00_cin_thl_s7 = "$&tmp_ps"
+meas tran tlh_c4 TRIG v(c0) VAL=0.9 TD=6n RISE=1 TARG v(c4) VAL=0.9 TD=6n RISE=1
+let tmp_ps = tlh_c4*1e12
+set m0_ff_00_cin_tlh_c4 = "$&tmp_ps"
+meas tran tlh_c8 TRIG v(c0) VAL=0.9 TD=6n RISE=1 TARG v(c8) VAL=0.9 TD=6n RISE=1
+let tmp_ps = tlh_c8*1e12
+set m0_ff_00_cin_tlh_c8 = "$&tmp_ps"
+meas tran vmin_s7 MIN v(s7) from=6n to=8n
+meas tran vmax_c8 MAX v(c8) from=6n to=8n
+echo "case m0_ff_00_cin: during evaluation min v(s7) = $&vmin_s7 V, max v(c8) = $&vmax_c8 V"
+set curplottitle="Vishesh Khemka-2025102035-PartII-Q3-post-base-m0_ff_00_cin"
+plot v(c0) v(c4) v(s0) v(s3) v(s4) v(s7) v(c8) xlimit 5.9n 7.6n
+alterparam va0=1
+alterparam va1=1
+alterparam va2=1
+alterparam va3=1
+alterparam va4=1
+alterparam va5=1
+alterparam va6=1
+alterparam va7=0
+alterparam vb0=0
+alterparam vb1=0
+alterparam vb2=0
+alterparam vb3=0
+alterparam vb4=0
+alterparam vb5=0
+alterparam vb6=0
+alterparam vb7=0
+alterparam vm=0
+alterparam c0r=1
+reset
+tran 1p 8n
+meas tran tlh_s7 TRIG v(c0) VAL=0.9 TD=6n RISE=1 TARG v(s7) VAL=0.9 TD=6n RISE=1
+let tmp_ps = tlh_s7*1e12
+set m0_7f_00_cin_tlh_s7 = "$&tmp_ps"
+meas tran thl_s6 TRIG v(c0) VAL=0.9 TD=6n RISE=1 TARG v(s6) VAL=0.9 TD=6n FALL=1
+let tmp_ps = thl_s6*1e12
+set m0_7f_00_cin_thl_s6 = "$&tmp_ps"
+meas tran vmin_s7 MIN v(s7) from=6n to=8n
+meas tran vmax_c8 MAX v(c8) from=6n to=8n
+echo "case m0_7f_00_cin: during evaluation min v(s7) = $&vmin_s7 V, max v(c8) = $&vmax_c8 V"
+set curplottitle="Vishesh Khemka-2025102035-PartII-Q3-post-base-m0_7f_00_cin"
+plot v(c0) v(c4) v(s0) v(s3) v(s4) v(s7) v(c8) xlimit 5.9n 7.6n
+alterparam va0=1
+alterparam va1=1
+alterparam va2=1
+alterparam va3=1
+alterparam va4=1
+alterparam va5=1
+alterparam va6=1
+alterparam va7=1
+alterparam vb0=1
+alterparam vb1=1
+alterparam vb2=1
+alterparam vb3=1
+alterparam vb4=1
+alterparam vb5=1
+alterparam vb6=1
+alterparam vb7=1
+alterparam vm=0
+alterparam c0r=0
+reset
+tran 1p 8n
+meas tran tlh_s1 TRIG v(xtop.xcla0.phi) VAL=0.9 TD=5.9n RISE=1 TARG v(s1) VAL=0.9 TD=6n RISE=1
+let tmp_ps = tlh_s1*1e12
+set m0_ff_ff_gen_tlh_s1 = "$&tmp_ps"
+meas tran tlh_s2 TRIG v(xtop.xcla0.phi) VAL=0.9 TD=5.9n RISE=1 TARG v(s2) VAL=0.9 TD=6n RISE=1
+let tmp_ps = tlh_s2*1e12
+set m0_ff_ff_gen_tlh_s2 = "$&tmp_ps"
+meas tran tlh_s3 TRIG v(xtop.xcla0.phi) VAL=0.9 TD=5.9n RISE=1 TARG v(s3) VAL=0.9 TD=6n RISE=1
+let tmp_ps = tlh_s3*1e12
+set m0_ff_ff_gen_tlh_s3 = "$&tmp_ps"
+meas tran tlh_s4 TRIG v(xtop.xcla0.phi) VAL=0.9 TD=5.9n RISE=1 TARG v(s4) VAL=0.9 TD=6n RISE=1
+let tmp_ps = tlh_s4*1e12
+set m0_ff_ff_gen_tlh_s4 = "$&tmp_ps"
+meas tran tlh_s5 TRIG v(xtop.xcla0.phi) VAL=0.9 TD=5.9n RISE=1 TARG v(s5) VAL=0.9 TD=6n RISE=1
+let tmp_ps = tlh_s5*1e12
+set m0_ff_ff_gen_tlh_s5 = "$&tmp_ps"
+meas tran tlh_s6 TRIG v(xtop.xcla0.phi) VAL=0.9 TD=5.9n RISE=1 TARG v(s6) VAL=0.9 TD=6n RISE=1
+let tmp_ps = tlh_s6*1e12
+set m0_ff_ff_gen_tlh_s6 = "$&tmp_ps"
+meas tran tlh_s7 TRIG v(xtop.xcla0.phi) VAL=0.9 TD=5.9n RISE=1 TARG v(s7) VAL=0.9 TD=6n RISE=1
+let tmp_ps = tlh_s7*1e12
+set m0_ff_ff_gen_tlh_s7 = "$&tmp_ps"
+meas tran tlh_c4 TRIG v(xtop.xcla0.phi) VAL=0.9 TD=5.9n RISE=1 TARG v(c4) VAL=0.9 TD=6n RISE=1
+let tmp_ps = tlh_c4*1e12
+set m0_ff_ff_gen_tlh_c4 = "$&tmp_ps"
+meas tran tlh_c8 TRIG v(xtop.xcla0.phi) VAL=0.9 TD=5.9n RISE=1 TARG v(c8) VAL=0.9 TD=6n RISE=1
+let tmp_ps = tlh_c8*1e12
+set m0_ff_ff_gen_tlh_c8 = "$&tmp_ps"
+meas tran vmin_s7 MIN v(s7) from=6n to=8n
+meas tran vmax_c8 MAX v(c8) from=6n to=8n
+echo "case m0_ff_ff_gen: during evaluation min v(s7) = $&vmin_s7 V, max v(c8) = $&vmax_c8 V"
+set curplottitle="Vishesh Khemka-2025102035-PartII-Q3-post-base-m0_ff_ff_gen"
+plot v(c0) v(c4) v(s0) v(s3) v(s4) v(s7) v(c8) xlimit 5.9n 7.6n
+echo " "
+echo "================ PART II DELAYS (base, post-layout), ps ================"
+echo "m0_ff_00_cin_thl_s0      = $m0_ff_00_cin_thl_s0"
+echo "m0_ff_00_cin_thl_s1      = $m0_ff_00_cin_thl_s1"
+echo "m0_ff_00_cin_thl_s2      = $m0_ff_00_cin_thl_s2"
+echo "m0_ff_00_cin_thl_s3      = $m0_ff_00_cin_thl_s3"
+echo "m0_ff_00_cin_thl_s4      = $m0_ff_00_cin_thl_s4"
+echo "m0_ff_00_cin_thl_s5      = $m0_ff_00_cin_thl_s5"
+echo "m0_ff_00_cin_thl_s6      = $m0_ff_00_cin_thl_s6"
+echo "m0_ff_00_cin_thl_s7      = $m0_ff_00_cin_thl_s7"
+echo "m0_ff_00_cin_tlh_c4      = $m0_ff_00_cin_tlh_c4"
+echo "m0_ff_00_cin_tlh_c8      = $m0_ff_00_cin_tlh_c8"
+echo "m0_7f_00_cin_tlh_s7      = $m0_7f_00_cin_tlh_s7"
+echo "m0_7f_00_cin_thl_s6      = $m0_7f_00_cin_thl_s6"
+echo "m0_ff_ff_gen_tlh_s1      = $m0_ff_ff_gen_tlh_s1"
+echo "m0_ff_ff_gen_tlh_s2      = $m0_ff_ff_gen_tlh_s2"
+echo "m0_ff_ff_gen_tlh_s3      = $m0_ff_ff_gen_tlh_s3"
+echo "m0_ff_ff_gen_tlh_s4      = $m0_ff_ff_gen_tlh_s4"
+echo "m0_ff_ff_gen_tlh_s5      = $m0_ff_ff_gen_tlh_s5"
+echo "m0_ff_ff_gen_tlh_s6      = $m0_ff_ff_gen_tlh_s6"
+echo "m0_ff_ff_gen_tlh_s7      = $m0_ff_ff_gen_tlh_s7"
+echo "m0_ff_ff_gen_tlh_c4      = $m0_ff_ff_gen_tlh_c4"
+echo "m0_ff_ff_gen_tlh_c8      = $m0_ff_ff_gen_tlh_c8"
+.endc
+.end
